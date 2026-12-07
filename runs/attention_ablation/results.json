@@ -1,0 +1,2333 @@
+{
+  "checkpoint": "/Users/chantal.le/Downloads/EarlySepsisDetection-main/runs/graph_compare/all_hospitals_clinical.pt",
+  "threshold": 0.635,
+  "ablation": {
+    "all clinical edges": {
+      "utility": 0.30047354399057813,
+      "threshold": 0.635,
+      "auprc": 0.07194361479033076,
+      "auroc": 0.7387405698455622,
+      "hour_sensitivity": 0.4854322176739706,
+      "fp_per_100_nonseptic_hours": 8.350220786318504,
+      "patients": 6048,
+      "undirected_edges": 47,
+      "hospitals": {
+        "A": {
+          "utility": 0.30746462384200385,
+          "threshold": 0.635,
+          "auprc": 0.08040355922040758,
+          "auroc": 0.7297254901987176,
+          "hour_sensitivity": 0.5162426614481409,
+          "fp_per_100_nonseptic_hours": 11.852527762677642,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.2890062409985599,
+          "threshold": 0.635,
+          "auprc": 0.06370017012797255,
+          "auroc": 0.7350882814299656,
+          "hour_sensitivity": 0.43617021276595747,
+          "fp_per_100_nonseptic_hours": 4.872523977059135,
+          "patients": 3000
+        }
+      }
+    },
+    "without circulation": {
+      "utility": 0.2970765180681948,
+      "threshold": 0.635,
+      "auprc": 0.07100873280822222,
+      "auroc": 0.731535405227875,
+      "hour_sensitivity": 0.44184926559113896,
+      "fp_per_100_nonseptic_hours": 6.057718815443918,
+      "patients": 6048,
+      "undirected_edges": 39,
+      "hospitals": {
+        "A": {
+          "utility": 0.3162615799653879,
+          "threshold": 0.635,
+          "auprc": 0.07985309611175555,
+          "auroc": 0.7247036091582307,
+          "hour_sensitivity": 0.47984344422700587,
+          "fp_per_100_nonseptic_hours": 8.562747534363593,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.2656077146256446,
+          "threshold": 0.635,
+          "auprc": 0.06284131767046792,
+          "auroc": 0.7251201794810443,
+          "hour_sensitivity": 0.3811013767209011,
+          "fp_per_100_nonseptic_hours": 3.5702925442189986,
+          "patients": 3000
+        }
+      }
+    },
+    "without respiration": {
+      "utility": 0.28629489378859113,
+      "threshold": 0.635,
+      "auprc": 0.0698228247353585,
+      "auroc": 0.7265359131796361,
+      "hour_sensitivity": 0.40621237659523235,
+      "fp_per_100_nonseptic_hours": 4.588873143387776,
+      "patients": 6048,
+      "undirected_edges": 30,
+      "hospitals": {
+        "A": {
+          "utility": 0.302663392039093,
+          "threshold": 0.635,
+          "auprc": 0.08009235512573384,
+          "auroc": 0.7224848630893238,
+          "hour_sensitivity": 0.4309197651663405,
+          "fp_per_100_nonseptic_hours": 6.048574978644094,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.25944603310442715,
+          "threshold": 0.635,
+          "auprc": 0.06058219624135847,
+          "auroc": 0.7174884976386672,
+          "hour_sensitivity": 0.3667083854818523,
+          "fp_per_100_nonseptic_hours": 3.1394284061882503,
+          "patients": 3000
+        }
+      }
+    },
+    "without kidney": {
+      "utility": 0.3041694006783,
+      "threshold": 0.635,
+      "auprc": 0.07188305498159786,
+      "auroc": 0.7393638963393225,
+      "hour_sensitivity": 0.4733927281483265,
+      "fp_per_100_nonseptic_hours": 7.4187104918238935,
+      "patients": 6048,
+      "undirected_edges": 43,
+      "hospitals": {
+        "A": {
+          "utility": 0.3119693576300526,
+          "threshold": 0.635,
+          "auprc": 0.0804265415128819,
+          "auroc": 0.7299160551988411,
+          "hour_sensitivity": 0.5037181996086105,
+          "fp_per_100_nonseptic_hours": 10.54884678108255,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.29137531570268616,
+          "threshold": 0.635,
+          "auprc": 0.06373979363035157,
+          "auroc": 0.7362539695611302,
+          "hour_sensitivity": 0.42490613266583227,
+          "fp_per_100_nonseptic_hours": 4.310569184057063,
+          "patients": 3000
+        }
+      }
+    },
+    "without liver": {
+      "utility": 0.30448878594072576,
+      "threshold": 0.635,
+      "auprc": 0.07243389391470641,
+      "auroc": 0.739643342224228,
+      "hour_sensitivity": 0.48230195039730317,
+      "fp_per_100_nonseptic_hours": 7.948307466108212,
+      "patients": 6048,
+      "undirected_edges": 42,
+      "hospitals": {
+        "A": {
+          "utility": 0.31130510027486535,
+          "threshold": 0.635,
+          "auprc": 0.08126724584623979,
+          "auroc": 0.7311576753095627,
+          "hour_sensitivity": 0.512720156555773,
+          "fp_per_100_nonseptic_hours": 11.288537702881106,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.2933081466947754,
+          "threshold": 0.635,
+          "auprc": 0.06388567236213892,
+          "auroc": 0.7353658795676244,
+          "hour_sensitivity": 0.4336670838548185,
+          "fp_per_100_nonseptic_hours": 4.631548508361849,
+          "patients": 3000
+        }
+      }
+    },
+    "without blood": {
+      "utility": 0.3067632200991378,
+      "threshold": 0.635,
+      "auprc": 0.07185030976477039,
+      "auroc": 0.7387618955298335,
+      "hour_sensitivity": 0.45942692029857934,
+      "fp_per_100_nonseptic_hours": 6.550074723956645,
+      "patients": 6048,
+      "undirected_edges": 42,
+      "hospitals": {
+        "A": {
+          "utility": 0.32268527944619846,
+          "threshold": 0.635,
+          "auprc": 0.08058949273085984,
+          "auroc": 0.7303038425577906,
+          "hour_sensitivity": 0.4939334637964775,
+          "fp_per_100_nonseptic_hours": 9.101498796303487,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.28064664259324956,
+          "threshold": 0.635,
+          "auprc": 0.06294324286137656,
+          "auroc": 0.7340874378316942,
+          "hour_sensitivity": 0.40425531914893614,
+          "fp_per_100_nonseptic_hours": 4.016579112246373,
+          "patients": 3000
+        }
+      }
+    },
+    "without electrolytes": {
+      "utility": 0.29987430134474036,
+      "threshold": 0.635,
+      "auprc": 0.07189069062679802,
+      "auroc": 0.7378293634673925,
+      "hour_sensitivity": 0.4546111244883217,
+      "fp_per_100_nonseptic_hours": 6.650673966560425,
+      "patients": 6048,
+      "undirected_edges": 44,
+      "hospitals": {
+        "A": {
+          "utility": 0.31529573450066245,
+          "threshold": 0.635,
+          "auprc": 0.0808456953348893,
+          "auroc": 0.7290299552035637,
+          "hour_sensitivity": 0.487279843444227,
+          "fp_per_100_nonseptic_hours": 9.1713908519065,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.27457888914400197,
+          "threshold": 0.635,
+          "auprc": 0.06318251920634302,
+          "auroc": 0.7346565032852759,
+          "hour_sensitivity": 0.402377972465582,
+          "fp_per_100_nonseptic_hours": 4.147669767217697,
+          "patients": 3000
+        }
+      }
+    },
+    "without shock": {
+      "utility": 0.30127437881938324,
+      "threshold": 0.635,
+      "auprc": 0.07138065127272264,
+      "auroc": 0.735038832479479,
+      "hour_sensitivity": 0.47531904647242956,
+      "fp_per_100_nonseptic_hours": 7.711318865743539,
+      "patients": 6048,
+      "undirected_edges": 42,
+      "hospitals": {
+        "A": {
+          "utility": 0.3072953781940352,
+          "threshold": 0.635,
+          "auprc": 0.08054558556715222,
+          "auroc": 0.7270142560514372,
+          "hour_sensitivity": 0.5021526418786693,
+          "fp_per_100_nonseptic_hours": 10.872097538246486,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.29139827589805656,
+          "threshold": 0.635,
+          "auprc": 0.06160332690579102,
+          "auroc": 0.729956038968484,
+          "hour_sensitivity": 0.43241551939924905,
+          "fp_per_100_nonseptic_hours": 4.572750493999711,
+          "patients": 3000
+        }
+      }
+    },
+    "no edges (self-loops only)": {
+      "utility": 0.2289976520439874,
+      "threshold": 0.635,
+      "auprc": 0.06539486115967781,
+      "auroc": 0.6990118517832669,
+      "hour_sensitivity": 0.28148326510955934,
+      "fp_per_100_nonseptic_hours": 1.1070753188463975,
+      "patients": 6048,
+      "undirected_edges": 0,
+      "hospitals": {
+        "A": {
+          "utility": 0.25749643693372803,
+          "threshold": 0.635,
+          "auprc": 0.07764346807154973,
+          "auroc": 0.6982308738012948,
+          "hour_sensitivity": 0.30606653620352253,
+          "fp_per_100_nonseptic_hours": 0.7649297196551992,
+          "patients": 3048
+        },
+        "B": {
+          "utility": 0.1822517689786888,
+          "threshold": 0.635,
+          "auprc": 0.05298389955411022,
+          "auroc": 0.6851875325801684,
+          "hour_sensitivity": 0.24217772215269087,
+          "fp_per_100_nonseptic_hours": 1.4468167140585089,
+          "patients": 3000
+        }
+      }
+    }
+  },
+  "attention": {
+    "hours_septic": 4153,
+    "hours_other": 228599,
+    "layer1_edges": [
+      {
+        "target": "SaO2",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.24408814350742727,
+        "other": 0.1646910388905309,
+        "difference": 0.07939710461689636
+      },
+      {
+        "target": "SBP",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.27998043095565783,
+        "other": 0.20162264973441704,
+        "difference": 0.07835778122124079
+      },
+      {
+        "target": "Resp",
+        "source": "SaO2",
+        "group": "respiration",
+        "septic": 0.22523863222337157,
+        "other": 0.30335623322513044,
+        "difference": -0.07811760100175888
+      },
+      {
+        "target": "TroponinI",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.39938932536504024,
+        "other": 0.3216035586620292,
+        "difference": 0.07778576670301102
+      },
+      {
+        "target": "TroponinI",
+        "source": "TroponinI",
+        "group": "self",
+        "septic": 0.6006106772022077,
+        "other": 0.6783964418468027,
+        "difference": -0.07778576464459497
+      },
+      {
+        "target": "O2Sat",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.24551226126009681,
+        "other": 0.16813242838145911,
+        "difference": 0.0773798328786377
+      },
+      {
+        "target": "EtCO2",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.2620644623358964,
+        "other": 0.18876624401320208,
+        "difference": 0.07329821832269434
+      },
+      {
+        "target": "DBP",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.3709927037800735,
+        "other": 0.3018567533665094,
+        "difference": 0.06913595041356407
+      },
+      {
+        "target": "Resp",
+        "source": "Temp",
+        "group": "respiration",
+        "septic": 0.20131184162886037,
+        "other": 0.1341846525230302,
+        "difference": 0.06712718910583018
+      },
+      {
+        "target": "HR",
+        "source": "Temp",
+        "group": "circulation",
+        "septic": 0.2250056294140166,
+        "other": 0.16054323977626844,
+        "difference": 0.06446238963774817
+      },
+      {
+        "target": "MAP",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.23216498428680124,
+        "other": 0.16837679418365226,
+        "difference": 0.06378819010314898
+      },
+      {
+        "target": "WBC",
+        "source": "Temp",
+        "group": "blood",
+        "septic": 0.49161168424667806,
+        "other": 0.4337678660793106,
+        "difference": 0.057843818167367445
+      },
+      {
+        "target": "WBC",
+        "source": "WBC",
+        "group": "self",
+        "septic": 0.508388313788866,
+        "other": 0.5662321316986728,
+        "difference": -0.05784381790980686
+      },
+      {
+        "target": "PaCO2",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.18320030262273568,
+        "other": 0.12604623582175747,
+        "difference": 0.057154066800978204
+      },
+      {
+        "target": "SaO2",
+        "source": "FiO2",
+        "group": "respiration",
+        "septic": 0.18671531456434323,
+        "other": 0.2396419909581,
+        "difference": -0.052926676393756755
+      },
+      {
+        "target": "O2Sat",
+        "source": "FiO2",
+        "group": "respiration",
+        "septic": 0.17859130132083037,
+        "other": 0.22674551755006073,
+        "difference": -0.04815421622923036
+      },
+      {
+        "target": "Resp",
+        "source": "Resp",
+        "group": "self",
+        "septic": 0.15595025033690035,
+        "other": 0.1084901985454154,
+        "difference": 0.04746005179148495
+      },
+      {
+        "target": "SBP",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.2895478312062472,
+        "other": 0.3358675306900155,
+        "difference": -0.046319699483768295
+      },
+      {
+        "target": "Lactate",
+        "source": "HR",
+        "group": "shock",
+        "septic": 0.15184639495660351,
+        "other": 0.10610418344998827,
+        "difference": 0.04574221150661524
+      },
+      {
+        "target": "FiO2",
+        "source": "FiO2",
+        "group": "self",
+        "septic": 0.24762100168873166,
+        "other": 0.2924388723482149,
+        "difference": -0.044817870659483255
+      },
+      {
+        "target": "Temp",
+        "source": "WBC",
+        "group": "blood",
+        "septic": 0.2981454180031887,
+        "other": 0.3425770351432645,
+        "difference": -0.04443161714007576
+      },
+      {
+        "target": "EtCO2",
+        "source": "EtCO2",
+        "group": "self",
+        "septic": 0.41970906009713255,
+        "other": 0.46258298819290306,
+        "difference": -0.04287392809577051
+      },
+      {
+        "target": "MAP",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.2033041106722722,
+        "other": 0.24587554417532592,
+        "difference": -0.04257143350305373
+      },
+      {
+        "target": "Phosphate",
+        "source": "Phosphate",
+        "group": "self",
+        "septic": 0.3697604755109659,
+        "other": 0.4089561971549676,
+        "difference": -0.0391957216440017
+      },
+      {
+        "target": "O2Sat",
+        "source": "SaO2",
+        "group": "respiration",
+        "septic": 0.4127179232070029,
+        "other": 0.4514322919036495,
+        "difference": -0.03871436869664657
+      },
+      {
+        "target": "HR",
+        "source": "HR",
+        "group": "self",
+        "septic": 0.1652955702675603,
+        "other": 0.1281477423459321,
+        "difference": 0.03714782792162821
+      },
+      {
+        "target": "DBP",
+        "source": "MAP",
+        "group": "circulation",
+        "septic": 0.1525126202782096,
+        "other": 0.18958228985409348,
+        "difference": -0.03706966957588387
+      },
+      {
+        "target": "SaO2",
+        "source": "SaO2",
+        "group": "self",
+        "septic": 0.4099448808340897,
+        "other": 0.4469081391012007,
+        "difference": -0.036963258267111
+      },
+      {
+        "target": "BUN",
+        "source": "Phosphate",
+        "group": "kidney",
+        "septic": 0.38911523177678,
+        "other": 0.4257097638045243,
+        "difference": -0.03659453202774432
+      },
+      {
+        "target": "Temp",
+        "source": "Temp",
+        "group": "self",
+        "septic": 0.2679462644723198,
+        "other": 0.2331548733305342,
+        "difference": 0.03479139114178559
+      },
+      {
+        "target": "Phosphate",
+        "source": "BUN",
+        "group": "kidney",
+        "septic": 0.3384729281351304,
+        "other": 0.3060122073379365,
+        "difference": 0.03246072079719392
+      },
+      {
+        "target": "HR",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.14836531534164157,
+        "other": 0.1799013788515904,
+        "difference": -0.031536063509948836
+      },
+      {
+        "target": "DBP",
+        "source": "DBP",
+        "group": "self",
+        "septic": 0.24012978573298577,
+        "other": 0.27075527145476913,
+        "difference": -0.030625485721783363
+      },
+      {
+        "target": "Creatinine",
+        "source": "BUN",
+        "group": "kidney",
+        "septic": 0.18172891746097294,
+        "other": 0.1511516855568445,
+        "difference": 0.03057723190412845
+      },
+      {
+        "target": "EtCO2",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.31822647435450524,
+        "other": 0.3486507645872246,
+        "difference": -0.030424290232719364
+      },
+      {
+        "target": "FiO2",
+        "source": "O2Sat",
+        "group": "respiration",
+        "septic": 0.20507118759540915,
+        "other": 0.1762444432746221,
+        "difference": 0.02882674432078705
+      },
+      {
+        "target": "PaCO2",
+        "source": "EtCO2",
+        "group": "respiration",
+        "septic": 0.21201876288136032,
+        "other": 0.24049688113351755,
+        "difference": -0.028478118252157236
+      },
+      {
+        "target": "Calcium",
+        "source": "Calcium",
+        "group": "self",
+        "septic": 0.5276868879891952,
+        "other": 0.5557687137300069,
+        "difference": -0.02808182574081175
+      },
+      {
+        "target": "Calcium",
+        "source": "Magnesium",
+        "group": "electrolytes",
+        "septic": 0.47231311904696593,
+        "other": 0.4442312993880915,
+        "difference": 0.028081819658874407
+      },
+      {
+        "target": "BUN",
+        "source": "BUN",
+        "group": "self",
+        "septic": 0.3195023254067326,
+        "other": 0.2916458809565783,
+        "difference": 0.02785644445015434
+      },
+      {
+        "target": "Resp",
+        "source": "EtCO2",
+        "group": "respiration",
+        "septic": 0.15741017543987273,
+        "other": 0.1841759588318289,
+        "difference": -0.026765783391956177
+      },
+      {
+        "target": "PTT",
+        "source": "Fibrinogen",
+        "group": "blood",
+        "septic": 0.3931680120430867,
+        "other": 0.36732409518329806,
+        "difference": 0.02584391685978865
+      },
+      {
+        "target": "Potassium",
+        "source": "Potassium",
+        "group": "self",
+        "septic": 0.2938499254152778,
+        "other": 0.31907401543984926,
+        "difference": -0.025224090024571433
+      },
+      {
+        "target": "Platelets",
+        "source": "Fibrinogen",
+        "group": "blood",
+        "septic": 0.3948747784842515,
+        "other": 0.3697013226784974,
+        "difference": 0.025173455805754086
+      },
+      {
+        "target": "Fibrinogen",
+        "source": "Fibrinogen",
+        "group": "self",
+        "septic": 0.3908689416594697,
+        "other": 0.36570132295861424,
+        "difference": 0.025167618700855487
+      },
+      {
+        "target": "Magnesium",
+        "source": "Magnesium",
+        "group": "self",
+        "septic": 0.31763328196237106,
+        "other": 0.2929463609706519,
+        "difference": 0.024686920991719152
+      },
+      {
+        "target": "Fibrinogen",
+        "source": "Platelets",
+        "group": "blood",
+        "septic": 0.32269259767399194,
+        "other": 0.3473793303391854,
+        "difference": -0.024686732665193445
+      },
+      {
+        "target": "HR",
+        "source": "MAP",
+        "group": "circulation",
+        "septic": 0.07095462780307002,
+        "other": 0.09560934419006914,
+        "difference": -0.02465471638699912
+      },
+      {
+        "target": "SBP",
+        "source": "MAP",
+        "group": "circulation",
+        "septic": 0.10412974182776806,
+        "other": 0.1276956219924375,
+        "difference": -0.023565880164669442
+      },
+      {
+        "target": "Platelets",
+        "source": "Platelets",
+        "group": "self",
+        "septic": 0.3120017311682213,
+        "other": 0.3353297129020645,
+        "difference": -0.023327981733843206
+      },
+      {
+        "target": "PTT",
+        "source": "Platelets",
+        "group": "blood",
+        "septic": 0.327028766288468,
+        "other": 0.34995086360222016,
+        "difference": -0.022922097313752166
+      },
+      {
+        "target": "Lactate",
+        "source": "BaseExcess",
+        "group": "respiration",
+        "septic": 0.1498200559930088,
+        "other": 0.1724497740084795,
+        "difference": -0.0226297180154707
+      },
+      {
+        "target": "Magnesium",
+        "source": "Calcium",
+        "group": "electrolytes",
+        "septic": 0.4001355024582538,
+        "other": 0.4214285254846791,
+        "difference": -0.021293023026425273
+      },
+      {
+        "target": "Potassium",
+        "source": "Creatinine",
+        "group": "kidney",
+        "septic": 0.32446853990664104,
+        "other": 0.30339799356478275,
+        "difference": 0.021070546341858287
+      },
+      {
+        "target": "MAP",
+        "source": "MAP",
+        "group": "self",
+        "septic": 0.08276890703765578,
+        "other": 0.10379003663861013,
+        "difference": -0.02102112960095434
+      },
+      {
+        "target": "BaseExcess",
+        "source": "BaseExcess",
+        "group": "self",
+        "septic": 0.26186064334704895,
+        "other": 0.2828335320360897,
+        "difference": -0.020972888689040736
+      },
+      {
+        "target": "HR",
+        "source": "DBP",
+        "group": "circulation",
+        "septic": 0.1079223199694579,
+        "other": 0.1278652381586246,
+        "difference": -0.0199429181891667
+      },
+      {
+        "target": "Lactate",
+        "source": "Creatinine",
+        "group": "shock",
+        "septic": 0.13629313684577674,
+        "other": 0.1167351645514125,
+        "difference": 0.019557972294364234
+      },
+      {
+        "target": "pH",
+        "source": "BaseExcess",
+        "group": "respiration",
+        "septic": 0.2111094781030637,
+        "other": 0.23000623407268395,
+        "difference": -0.018896755969620233
+      },
+      {
+        "target": "HR",
+        "source": "TroponinI",
+        "group": "circulation",
+        "septic": 0.17457208979500263,
+        "other": 0.193390265870183,
+        "difference": -0.018818176075180354
+      },
+      {
+        "target": "Lactate",
+        "source": "MAP",
+        "group": "shock",
+        "septic": 0.0626702951491965,
+        "other": 0.0809411016845793,
+        "difference": -0.018270806535382794
+      },
+      {
+        "target": "HCO3",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.19444810853691274,
+        "other": 0.17768680751918872,
+        "difference": 0.016761301017724023
+      },
+      {
+        "target": "FiO2",
+        "source": "SaO2",
+        "group": "respiration",
+        "septic": 0.5473078123295836,
+        "other": 0.5313166872978783,
+        "difference": 0.0159911250317053
+      },
+      {
+        "target": "Creatinine",
+        "source": "Potassium",
+        "group": "kidney",
+        "septic": 0.1750081547260349,
+        "other": 0.19046092621509517,
+        "difference": -0.015452771489060269
+      },
+      {
+        "target": "MAP",
+        "source": "DBP",
+        "group": "circulation",
+        "septic": 0.13363288573170826,
+        "other": 0.14886904497421882,
+        "difference": -0.015236159242510566
+      },
+      {
+        "target": "PaCO2",
+        "source": "PaCO2",
+        "group": "self",
+        "septic": 0.1780476412730161,
+        "other": 0.19323193647896975,
+        "difference": -0.015184295205953657
+      },
+      {
+        "target": "BaseExcess",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.26885303359937535,
+        "other": 0.2542022272233884,
+        "difference": 0.014650806375986924
+      },
+      {
+        "target": "Chloride",
+        "source": "Chloride",
+        "group": "self",
+        "septic": 0.4808662336381579,
+        "other": 0.49523725548849556,
+        "difference": -0.014371021850337673
+      },
+      {
+        "target": "Chloride",
+        "source": "HCO3",
+        "group": "electrolytes",
+        "septic": 0.5191337777538929,
+        "other": 0.5047627596956326,
+        "difference": 0.014371018058260354
+      },
+      {
+        "target": "SBP",
+        "source": "DBP",
+        "group": "circulation",
+        "septic": 0.1679195782781686,
+        "other": 0.18201129183893844,
+        "difference": -0.014091713560769825
+      },
+      {
+        "target": "Lactate",
+        "source": "Lactate",
+        "group": "self",
+        "septic": 0.11604660034174978,
+        "other": 0.12983056515407285,
+        "difference": -0.013783964812323066
+      },
+      {
+        "target": "pH",
+        "source": "pH",
+        "group": "self",
+        "septic": 0.2239757143226765,
+        "other": 0.21057298571786692,
+        "difference": 0.013402728604809566
+      },
+      {
+        "target": "HCO3",
+        "source": "BaseExcess",
+        "group": "respiration",
+        "septic": 0.17368523887836027,
+        "other": 0.18678118523712564,
+        "difference": -0.013095946358765376
+      },
+      {
+        "target": "MAP",
+        "source": "Creatinine",
+        "group": "shock",
+        "septic": 0.21503263649968227,
+        "other": 0.2023812214046614,
+        "difference": 0.01265141509502088
+      },
+      {
+        "target": "Bilirubin_direct",
+        "source": "Bilirubin_direct",
+        "group": "self",
+        "septic": 0.35461350222172694,
+        "other": 0.3420743563665419,
+        "difference": 0.012539145855185063
+      },
+      {
+        "target": "Creatinine",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.17602002250912288,
+        "other": 0.1885179123187789,
+        "difference": -0.012497889809656021
+      },
+      {
+        "target": "SaO2",
+        "source": "O2Sat",
+        "group": "respiration",
+        "septic": 0.15925165901132105,
+        "other": 0.14875882648423552,
+        "difference": 0.010492832527085522
+      },
+      {
+        "target": "PaCO2",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.19740610968637703,
+        "other": 0.20780944161768214,
+        "difference": -0.010403331931305104
+      },
+      {
+        "target": "Creatinine",
+        "source": "MAP",
+        "group": "shock",
+        "septic": 0.14428421004257994,
+        "other": 0.1540101922034233,
+        "difference": -0.00972598216084336
+      },
+      {
+        "target": "O2Sat",
+        "source": "O2Sat",
+        "group": "self",
+        "septic": 0.1631785121965022,
+        "other": 0.15368975903594334,
+        "difference": 0.00948875316055886
+      },
+      {
+        "target": "AST",
+        "source": "AST",
+        "group": "self",
+        "septic": 0.2356082336237538,
+        "other": 0.24489991959574034,
+        "difference": -0.00929168597198654
+      },
+      {
+        "target": "Creatinine",
+        "source": "Creatinine",
+        "group": "self",
+        "septic": 0.13154102961892472,
+        "other": 0.12235137268185853,
+        "difference": 0.009189656937066193
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "AST",
+        "group": "liver",
+        "septic": 0.23706638094377738,
+        "other": 0.24615050770588065,
+        "difference": -0.009084126762103267
+      },
+      {
+        "target": "pH",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.1967993643152324,
+        "other": 0.18780478754289176,
+        "difference": 0.00899457677234064
+      },
+      {
+        "target": "BUN",
+        "source": "Creatinine",
+        "group": "kidney",
+        "septic": 0.29138243801366154,
+        "other": 0.28264434899005414,
+        "difference": 0.008738089023607398
+      },
+      {
+        "target": "Lactate",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.14299567194753285,
+        "other": 0.15133423967613888,
+        "difference": -0.008338567728606028
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "Alkalinephos",
+        "group": "liver",
+        "septic": 0.2747490624677414,
+        "other": 0.2665443618071913,
+        "difference": 0.008204700660550068
+      },
+      {
+        "target": "Bilirubin_direct",
+        "source": "AST",
+        "group": "liver",
+        "septic": 0.33001709565021997,
+        "other": 0.33786982294202333,
+        "difference": -0.007852727291803363
+      },
+      {
+        "target": "AST",
+        "source": "Alkalinephos",
+        "group": "liver",
+        "septic": 0.27409678925741027,
+        "other": 0.266540293361985,
+        "difference": 0.007556495895425286
+      },
+      {
+        "target": "Alkalinephos",
+        "source": "AST",
+        "group": "liver",
+        "septic": 0.32492037578769584,
+        "other": 0.3320934485148503,
+        "difference": -0.00717307272715445
+      },
+      {
+        "target": "Phosphate",
+        "source": "Creatinine",
+        "group": "kidney",
+        "septic": 0.29176659163427576,
+        "other": 0.28503158944914253,
+        "difference": 0.006735002185133232
+      },
+      {
+        "target": "HR",
+        "source": "SBP",
+        "group": "circulation",
+        "septic": 0.10788444656776226,
+        "other": 0.1145427892965699,
+        "difference": -0.006658342728807637
+      },
+      {
+        "target": "Resp",
+        "source": "O2Sat",
+        "group": "respiration",
+        "septic": 0.09405562818081248,
+        "other": 0.10043943008636377,
+        "difference": -0.006383801905551295
+      },
+      {
+        "target": "AST",
+        "source": "Bilirubin_direct",
+        "group": "liver",
+        "septic": 0.25988086852561904,
+        "other": 0.25384990623267994,
+        "difference": 0.0060309622929390905
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "Bilirubin_direct",
+        "group": "liver",
+        "septic": 0.2599696202520725,
+        "other": 0.2540231926583699,
+        "difference": 0.0059464275937025635
+      },
+      {
+        "target": "Temp",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.21937852819707418,
+        "other": 0.21351412938129788,
+        "difference": 0.0058643988157763005
+      },
+      {
+        "target": "Alkalinephos",
+        "source": "Alkalinephos",
+        "group": "self",
+        "septic": 0.35430480227907707,
+        "other": 0.34846375426413634,
+        "difference": 0.005841048014940731
+      },
+      {
+        "target": "SBP",
+        "source": "SBP",
+        "group": "self",
+        "septic": 0.1584224189440353,
+        "other": 0.1528029058412347,
+        "difference": 0.005619513102800594
+      },
+      {
+        "target": "HCO3",
+        "source": "Lactate",
+        "group": "respiration",
+        "septic": 0.1327908159919816,
+        "other": 0.13790269113818507,
+        "difference": -0.005111875146203482
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "Bilirubin_total",
+        "group": "self",
+        "septic": 0.22821495055819552,
+        "other": 0.23328195847408587,
+        "difference": -0.005067007915890348
+      },
+      {
+        "target": "Bilirubin_direct",
+        "source": "Bilirubin_total",
+        "group": "liver",
+        "septic": 0.3153694159654143,
+        "other": 0.320055841260446,
+        "difference": -0.004686425295031715
+      },
+      {
+        "target": "HCO3",
+        "source": "HCO3",
+        "group": "self",
+        "septic": 0.15115483292311763,
+        "other": 0.15580762799306633,
+        "difference": -0.004652795069948701
+      },
+      {
+        "target": "AST",
+        "source": "Bilirubin_total",
+        "group": "liver",
+        "septic": 0.23041412282879528,
+        "other": 0.23470990146748721,
+        "difference": -0.004295778638691933
+      },
+      {
+        "target": "Potassium",
+        "source": "Magnesium",
+        "group": "electrolytes",
+        "septic": 0.38168153658692244,
+        "other": 0.37752799609273646,
+        "difference": 0.004153540494185981
+      },
+      {
+        "target": "BaseExcess",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.24358935872451198,
+        "other": 0.2395842686863544,
+        "difference": 0.004005090038157577
+      },
+      {
+        "target": "Lactate",
+        "source": "SBP",
+        "group": "shock",
+        "septic": 0.08046184138213612,
+        "other": 0.0843438506757062,
+        "difference": -0.0038820092935700767
+      },
+      {
+        "target": "HCO3",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.15345861961221807,
+        "other": 0.14961025949560325,
+        "difference": 0.003848360116614824
+      },
+      {
+        "target": "Temp",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.21452978873209577,
+        "other": 0.21075396087212778,
+        "difference": 0.003775827859967995
+      },
+      {
+        "target": "pH",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.19019168474434636,
+        "other": 0.19388270238341243,
+        "difference": -0.0036910176390660687
+      },
+      {
+        "target": "Magnesium",
+        "source": "Potassium",
+        "group": "electrolytes",
+        "septic": 0.28223121613434515,
+        "other": 0.28562511412850755,
+        "difference": -0.003393897994162398
+      },
+      {
+        "target": "Resp",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.1660334711276632,
+        "other": 0.16935352466658762,
+        "difference": -0.0033200535389244223
+      },
+      {
+        "target": "PaCO2",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.2293271840329649,
+        "other": 0.2324155043135618,
+        "difference": -0.0030883202805969123
+      },
+      {
+        "target": "PTT",
+        "source": "PTT",
+        "group": "self",
+        "septic": 0.2798032216224734,
+        "other": 0.28272504096437107,
+        "difference": -0.002921819341897669
+      },
+      {
+        "target": "MAP",
+        "source": "SBP",
+        "group": "circulation",
+        "septic": 0.13309647582804163,
+        "other": 0.13070735880813325,
+        "difference": 0.0023891170199083767
+      },
+      {
+        "target": "BaseExcess",
+        "source": "Lactate",
+        "group": "respiration",
+        "septic": 0.22569697560635305,
+        "other": 0.2233799963758019,
+        "difference": 0.0023169792305511583
+      },
+      {
+        "target": "HCO3",
+        "source": "Chloride",
+        "group": "electrolytes",
+        "septic": 0.19446237250869766,
+        "other": 0.1922114044986964,
+        "difference": 0.0022509680100012697
+      },
+      {
+        "target": "Creatinine",
+        "source": "Phosphate",
+        "group": "kidney",
+        "septic": 0.19141766540608607,
+        "other": 0.19350791151572327,
+        "difference": -0.002090246109637206
+      },
+      {
+        "target": "Platelets",
+        "source": "PTT",
+        "group": "blood",
+        "septic": 0.29312349478695104,
+        "other": 0.2949689721120001,
+        "difference": -0.001845477325049083
+      },
+      {
+        "target": "Hct",
+        "source": "Hct",
+        "group": "self",
+        "septic": 0.5026098161508828,
+        "other": 0.5043138673042906,
+        "difference": -0.0017040511534077707
+      },
+      {
+        "target": "Hct",
+        "source": "Hgb",
+        "group": "blood",
+        "septic": 0.49739018369662513,
+        "other": 0.4956861326236151,
+        "difference": 0.0017040510730100267
+      },
+      {
+        "target": "Lactate",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.1598660018239379,
+        "other": 0.158261117803395,
+        "difference": 0.0016048840205429016
+      },
+      {
+        "target": "DBP",
+        "source": "SBP",
+        "group": "circulation",
+        "septic": 0.23636489039317918,
+        "other": 0.2378056853741233,
+        "difference": -0.0014407949809441267
+      },
+      {
+        "target": "Alkalinephos",
+        "source": "Bilirubin_total",
+        "group": "liver",
+        "septic": 0.32077480671676617,
+        "other": 0.3194427764108657,
+        "difference": 0.0013320303059004557
+      },
+      {
+        "target": "Fibrinogen",
+        "source": "PTT",
+        "group": "blood",
+        "septic": 0.2864384561309099,
+        "other": 0.2869193415615006,
+        "difference": -0.0004808854305907162
+      },
+      {
+        "target": "pH",
+        "source": "Lactate",
+        "group": "respiration",
+        "septic": 0.17792375000071384,
+        "other": 0.17773327184887927,
+        "difference": 0.00019047815183456662
+      },
+      {
+        "target": "Hgb",
+        "source": "Hgb",
+        "group": "self",
+        "septic": 0.4873804878447965,
+        "other": 0.48723016862068164,
+        "difference": 0.00015031922411484766
+      },
+      {
+        "target": "Hgb",
+        "source": "Hct",
+        "group": "blood",
+        "septic": 0.5126195126395899,
+        "other": 0.5127698313493008,
+        "difference": -0.00015031870971082828
+      },
+      {
+        "target": "Glucose",
+        "source": "Glucose",
+        "group": "self",
+        "septic": 1.0,
+        "other": 1.0,
+        "difference": 0.0
+      }
+    ],
+    "layer2_edges": [
+      {
+        "target": "Temp",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.31071727863310433,
+        "other": 0.3859130736243749,
+        "difference": -0.07519579499127055
+      },
+      {
+        "target": "TroponinI",
+        "source": "TroponinI",
+        "group": "self",
+        "septic": 0.478251208854334,
+        "other": 0.5214296381120007,
+        "difference": -0.04317842925766674
+      },
+      {
+        "target": "TroponinI",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.5217487905694761,
+        "other": 0.4785703613266373,
+        "difference": 0.04317842924283882
+      },
+      {
+        "target": "SBP",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.35804239188785364,
+        "other": 0.396580292022157,
+        "difference": -0.03853790013430336
+      },
+      {
+        "target": "HR",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.25391652532631176,
+        "other": 0.28833432477143117,
+        "difference": -0.03441779944511941
+      },
+      {
+        "target": "Temp",
+        "source": "Temp",
+        "group": "self",
+        "septic": 0.19660538978557476,
+        "other": 0.16421357504898393,
+        "difference": 0.032391814736590835
+      },
+      {
+        "target": "MAP",
+        "source": "Creatinine",
+        "group": "shock",
+        "septic": 0.23135385985998402,
+        "other": 0.262535076821792,
+        "difference": -0.031181216961807978
+      },
+      {
+        "target": "SaO2",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.2824400569862367,
+        "other": 0.25519222582269324,
+        "difference": 0.027247831163543457
+      },
+      {
+        "target": "Resp",
+        "source": "Temp",
+        "group": "respiration",
+        "septic": 0.14271232152262164,
+        "other": 0.11828559938579954,
+        "difference": 0.024426722136822107
+      },
+      {
+        "target": "Potassium",
+        "source": "Magnesium",
+        "group": "electrolytes",
+        "septic": 0.3990205710109015,
+        "other": 0.422462113812076,
+        "difference": -0.023441542801174498
+      },
+      {
+        "target": "WBC",
+        "source": "Temp",
+        "group": "blood",
+        "septic": 0.4141205784288618,
+        "other": 0.3917474503839994,
+        "difference": 0.02237312804486241
+      },
+      {
+        "target": "WBC",
+        "source": "WBC",
+        "group": "self",
+        "septic": 0.5858794214969105,
+        "other": 0.6082525494756746,
+        "difference": -0.022373127978764118
+      },
+      {
+        "target": "SBP",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.22144914493774298,
+        "other": 0.1990956150680299,
+        "difference": 0.02235352986971309
+      },
+      {
+        "target": "MAP",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.17449001902212044,
+        "other": 0.15253053440906983,
+        "difference": 0.02195948461305061
+      },
+      {
+        "target": "Temp",
+        "source": "WBC",
+        "group": "blood",
+        "septic": 0.26980086750974147,
+        "other": 0.2482204283037251,
+        "difference": 0.021580439206016377
+      },
+      {
+        "target": "Temp",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.2228764642143024,
+        "other": 0.20165292264369572,
+        "difference": 0.021223541570606685
+      },
+      {
+        "target": "O2Sat",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.2748443200581481,
+        "other": 0.25364443021674926,
+        "difference": 0.02119988984139881
+      },
+      {
+        "target": "Lactate",
+        "source": "HR",
+        "group": "shock",
+        "septic": 0.10581425071767736,
+        "other": 0.08679859271457273,
+        "difference": 0.019015658003104632
+      },
+      {
+        "target": "Magnesium",
+        "source": "Potassium",
+        "group": "electrolytes",
+        "septic": 0.31374051222654387,
+        "other": 0.29561049768768594,
+        "difference": 0.01813001453885793
+      },
+      {
+        "target": "Lactate",
+        "source": "BaseExcess",
+        "group": "respiration",
+        "septic": 0.1547336324122899,
+        "other": 0.17146510426453676,
+        "difference": -0.016731471852246854
+      },
+      {
+        "target": "BaseExcess",
+        "source": "Lactate",
+        "group": "respiration",
+        "septic": 0.19101674022725032,
+        "other": 0.1746648333866268,
+        "difference": 0.016351906840623515
+      },
+      {
+        "target": "MAP",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.2627389739489987,
+        "other": 0.278966254519376,
+        "difference": -0.01622728057037731
+      },
+      {
+        "target": "DBP",
+        "source": "SBP",
+        "group": "circulation",
+        "septic": 0.2123011521537844,
+        "other": 0.227033059984694,
+        "difference": -0.014731907830909607
+      },
+      {
+        "target": "Lactate",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.15697172947725851,
+        "other": 0.17114684427804755,
+        "difference": -0.014175114800789035
+      },
+      {
+        "target": "Potassium",
+        "source": "Potassium",
+        "group": "self",
+        "septic": 0.30144975280886527,
+        "other": 0.2874162365088809,
+        "difference": 0.014033516299984394
+      },
+      {
+        "target": "pH",
+        "source": "Lactate",
+        "group": "respiration",
+        "septic": 0.15930523919855027,
+        "other": 0.14538621149421752,
+        "difference": 0.01391902770433276
+      },
+      {
+        "target": "Lactate",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.17257455015436618,
+        "other": 0.18645165340806688,
+        "difference": -0.013877103253700701
+      },
+      {
+        "target": "MAP",
+        "source": "DBP",
+        "group": "circulation",
+        "septic": 0.09529130689680455,
+        "other": 0.08208909304100583,
+        "difference": 0.013202213855798728
+      },
+      {
+        "target": "Lactate",
+        "source": "MAP",
+        "group": "shock",
+        "septic": 0.08667538753320936,
+        "other": 0.07367255170871607,
+        "difference": 0.013002835824493283
+      },
+      {
+        "target": "HR",
+        "source": "DBP",
+        "group": "circulation",
+        "septic": 0.08971501812484453,
+        "other": 0.07728830780415634,
+        "difference": 0.012426710320688192
+      },
+      {
+        "target": "Resp",
+        "source": "O2Sat",
+        "group": "respiration",
+        "septic": 0.16127978202012516,
+        "other": 0.173673036500688,
+        "difference": -0.012393254480562832
+      },
+      {
+        "target": "SBP",
+        "source": "DBP",
+        "group": "circulation",
+        "septic": 0.11334838422519199,
+        "other": 0.10135963166849674,
+        "difference": 0.01198875255669525
+      },
+      {
+        "target": "Resp",
+        "source": "SaO2",
+        "group": "respiration",
+        "septic": 0.15797079849764867,
+        "other": 0.1697738552733445,
+        "difference": -0.01180305677569582
+      },
+      {
+        "target": "HCO3",
+        "source": "Lactate",
+        "group": "respiration",
+        "septic": 0.1382878899363468,
+        "other": 0.1264911907872881,
+        "difference": 0.011796699149058704
+      },
+      {
+        "target": "BaseExcess",
+        "source": "BaseExcess",
+        "group": "self",
+        "septic": 0.25489293178905054,
+        "other": 0.2661868946865343,
+        "difference": -0.011293962897483745
+      },
+      {
+        "target": "DBP",
+        "source": "HR",
+        "group": "circulation",
+        "septic": 0.33501210469373643,
+        "other": 0.3241109484616024,
+        "difference": 0.010901156232134057
+      },
+      {
+        "target": "Lactate",
+        "source": "SBP",
+        "group": "shock",
+        "septic": 0.07797245560141602,
+        "other": 0.06708384495588579,
+        "difference": 0.010888610645530233
+      },
+      {
+        "target": "EtCO2",
+        "source": "EtCO2",
+        "group": "self",
+        "septic": 0.2793225168110189,
+        "other": 0.29004613694474873,
+        "difference": -0.01072362013372985
+      },
+      {
+        "target": "Chloride",
+        "source": "Chloride",
+        "group": "self",
+        "septic": 0.4495481343485224,
+        "other": 0.4601588159195089,
+        "difference": -0.010610681570986491
+      },
+      {
+        "target": "Chloride",
+        "source": "HCO3",
+        "group": "electrolytes",
+        "septic": 0.5504518717333635,
+        "other": 0.5398411959894297,
+        "difference": 0.010610675743933817
+      },
+      {
+        "target": "SaO2",
+        "source": "O2Sat",
+        "group": "respiration",
+        "septic": 0.22542676470522083,
+        "other": 0.23602656403506891,
+        "difference": -0.010599799329848086
+      },
+      {
+        "target": "SaO2",
+        "source": "SaO2",
+        "group": "self",
+        "septic": 0.22007727766081658,
+        "other": 0.23057189031610914,
+        "difference": -0.010494612655292557
+      },
+      {
+        "target": "DBP",
+        "source": "DBP",
+        "group": "self",
+        "septic": 0.16924105490370359,
+        "other": 0.15914558009985008,
+        "difference": 0.010095474803853505
+      },
+      {
+        "target": "HR",
+        "source": "Temp",
+        "group": "circulation",
+        "septic": 0.14351697778578734,
+        "other": 0.1335701312834244,
+        "difference": 0.009946846502362938
+      },
+      {
+        "target": "Magnesium",
+        "source": "Calcium",
+        "group": "electrolytes",
+        "septic": 0.34723978599341926,
+        "other": 0.35694137451962366,
+        "difference": -0.009701588526204397
+      },
+      {
+        "target": "Potassium",
+        "source": "Creatinine",
+        "group": "kidney",
+        "septic": 0.299529675829908,
+        "other": 0.290121649329792,
+        "difference": 0.009408026500116018
+      },
+      {
+        "target": "HR",
+        "source": "TroponinI",
+        "group": "circulation",
+        "septic": 0.1369578915965985,
+        "other": 0.14614459118382803,
+        "difference": -0.009186699587229535
+      },
+      {
+        "target": "HR",
+        "source": "HR",
+        "group": "self",
+        "septic": 0.13373690610437555,
+        "other": 0.1250355391261113,
+        "difference": 0.008701366978264263
+      },
+      {
+        "target": "Magnesium",
+        "source": "Magnesium",
+        "group": "self",
+        "septic": 0.3390197013335492,
+        "other": 0.34744812752267085,
+        "difference": -0.008428426189121652
+      },
+      {
+        "target": "O2Sat",
+        "source": "O2Sat",
+        "group": "self",
+        "septic": 0.22961548128348744,
+        "other": 0.2380124126516578,
+        "difference": -0.008396931368170352
+      },
+      {
+        "target": "O2Sat",
+        "source": "SaO2",
+        "group": "respiration",
+        "septic": 0.22511607192354913,
+        "other": 0.2334496230929129,
+        "difference": -0.008333551169363768
+      },
+      {
+        "target": "HR",
+        "source": "MAP",
+        "group": "circulation",
+        "septic": 0.13531326865705612,
+        "other": 0.12732036253421944,
+        "difference": 0.00799290612283668
+      },
+      {
+        "target": "EtCO2",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.3879024180967801,
+        "other": 0.38085631934189335,
+        "difference": 0.007046098754886765
+      },
+      {
+        "target": "MAP",
+        "source": "MAP",
+        "group": "self",
+        "septic": 0.12491905180689834,
+        "other": 0.11797712388540696,
+        "difference": 0.006941927921491384
+      },
+      {
+        "target": "Bilirubin_direct",
+        "source": "Bilirubin_direct",
+        "group": "self",
+        "septic": 0.31499650365770104,
+        "other": 0.3216965053496412,
+        "difference": -0.006700001691940183
+      },
+      {
+        "target": "BUN",
+        "source": "Creatinine",
+        "group": "kidney",
+        "septic": 0.3307489691014688,
+        "other": 0.33713248547143937,
+        "difference": -0.006383516369970588
+      },
+      {
+        "target": "DBP",
+        "source": "MAP",
+        "group": "circulation",
+        "septic": 0.28344568909086915,
+        "other": 0.28971041249125346,
+        "difference": -0.006264723400384309
+      },
+      {
+        "target": "Creatinine",
+        "source": "MAP",
+        "group": "shock",
+        "septic": 0.11012602546771456,
+        "other": 0.10395952915100493,
+        "difference": 0.006166496316709638
+      },
+      {
+        "target": "SaO2",
+        "source": "FiO2",
+        "group": "respiration",
+        "septic": 0.27205590156229953,
+        "other": 0.27820932012412697,
+        "difference": -0.0061534185618274395
+      },
+      {
+        "target": "Phosphate",
+        "source": "Creatinine",
+        "group": "kidney",
+        "septic": 0.331167541059035,
+        "other": 0.33727407108456603,
+        "difference": -0.006106530025531021
+      },
+      {
+        "target": "FiO2",
+        "source": "FiO2",
+        "group": "self",
+        "septic": 0.3845965744880264,
+        "other": 0.37849526520193283,
+        "difference": 0.0061013092860935925
+      },
+      {
+        "target": "PaCO2",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.18858961090515036,
+        "other": 0.1829640588416015,
+        "difference": 0.0056255520635488665
+      },
+      {
+        "target": "pH",
+        "source": "BaseExcess",
+        "group": "respiration",
+        "septic": 0.21513000378626707,
+        "other": 0.2206089461286645,
+        "difference": -0.00547894234239743
+      },
+      {
+        "target": "pH",
+        "source": "pH",
+        "group": "self",
+        "septic": 0.20884245092384723,
+        "other": 0.21419923543541705,
+        "difference": -0.005356784511569818
+      },
+      {
+        "target": "BaseExcess",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.26027208960103465,
+        "other": 0.26560640052454604,
+        "difference": -0.005334310923511387
+      },
+      {
+        "target": "MAP",
+        "source": "SBP",
+        "group": "circulation",
+        "septic": 0.11120678822366646,
+        "other": 0.10590191860705364,
+        "difference": 0.00530486961661282
+      },
+      {
+        "target": "SBP",
+        "source": "MAP",
+        "group": "circulation",
+        "septic": 0.17332589125258244,
+        "other": 0.16805340611483136,
+        "difference": 0.005272485137751082
+      },
+      {
+        "target": "Creatinine",
+        "source": "BUN",
+        "group": "kidney",
+        "septic": 0.16602516011812896,
+        "other": 0.17084075965965873,
+        "difference": -0.004815599541529769
+      },
+      {
+        "target": "Alkalinephos",
+        "source": "Alkalinephos",
+        "group": "self",
+        "septic": 0.3258684306335293,
+        "other": 0.3306724269092377,
+        "difference": -0.004803996275708378
+      },
+      {
+        "target": "HCO3",
+        "source": "BaseExcess",
+        "group": "respiration",
+        "septic": 0.18002162467146302,
+        "other": 0.18482066972269098,
+        "difference": -0.004799045051227968
+      },
+      {
+        "target": "BUN",
+        "source": "Phosphate",
+        "group": "kidney",
+        "septic": 0.3360821665079097,
+        "other": 0.33145951640836907,
+        "difference": 0.004622650099540604
+      },
+      {
+        "target": "HR",
+        "source": "SBP",
+        "group": "circulation",
+        "septic": 0.10684341230483417,
+        "other": 0.10230674437081255,
+        "difference": 0.004536667934021618
+      },
+      {
+        "target": "O2Sat",
+        "source": "FiO2",
+        "group": "respiration",
+        "septic": 0.270424127259245,
+        "other": 0.27489353463940785,
+        "difference": -0.004469407380162882
+      },
+      {
+        "target": "Phosphate",
+        "source": "Phosphate",
+        "group": "self",
+        "septic": 0.33500833278692327,
+        "other": 0.3305615934694374,
+        "difference": 0.004446739317485848
+      },
+      {
+        "target": "Creatinine",
+        "source": "Lactate",
+        "group": "shock",
+        "septic": 0.21058064781686853,
+        "other": 0.20646513464526572,
+        "difference": 0.004115513171602803
+      },
+      {
+        "target": "HCO3",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.17657866704365377,
+        "other": 0.18058713616664343,
+        "difference": -0.004008469122989661
+      },
+      {
+        "target": "EtCO2",
+        "source": "Resp",
+        "group": "respiration",
+        "septic": 0.33277506543497865,
+        "other": 0.3290975432421228,
+        "difference": 0.003677522192855831
+      },
+      {
+        "target": "Bilirubin_direct",
+        "source": "AST",
+        "group": "liver",
+        "septic": 0.34268757194646604,
+        "other": 0.3391586818875848,
+        "difference": 0.00352889005888124
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "Alkalinephos",
+        "group": "liver",
+        "septic": 0.24624548575143687,
+        "other": 0.2497669409294656,
+        "difference": -0.0035214551780287373
+      },
+      {
+        "target": "AST",
+        "source": "Alkalinephos",
+        "group": "liver",
+        "septic": 0.2462561847260834,
+        "other": 0.24976055076082426,
+        "difference": -0.003504366034740858
+      },
+      {
+        "target": "Creatinine",
+        "source": "Phosphate",
+        "group": "kidney",
+        "septic": 0.16644703008829276,
+        "other": 0.16978065391976696,
+        "difference": -0.003333623831474203
+      },
+      {
+        "target": "Bilirubin_direct",
+        "source": "Bilirubin_total",
+        "group": "liver",
+        "septic": 0.3423159244137731,
+        "other": 0.3391448127465664,
+        "difference": 0.0031711116672067385
+      },
+      {
+        "target": "FiO2",
+        "source": "O2Sat",
+        "group": "respiration",
+        "septic": 0.3111745838157504,
+        "other": 0.3142756867458248,
+        "difference": -0.003101102930074373
+      },
+      {
+        "target": "Lactate",
+        "source": "Lactate",
+        "group": "self",
+        "septic": 0.11455986873925543,
+        "other": 0.11154070832200658,
+        "difference": 0.0030191604172488534
+      },
+      {
+        "target": "Creatinine",
+        "source": "Creatinine",
+        "group": "self",
+        "septic": 0.1483901020842713,
+        "other": 0.15140411737608744,
+        "difference": -0.0030140152918161356
+      },
+      {
+        "target": "FiO2",
+        "source": "SaO2",
+        "group": "respiration",
+        "septic": 0.30422884183326976,
+        "other": 0.307229047372761,
+        "difference": -0.003000205539491263
+      },
+      {
+        "target": "HCO3",
+        "source": "HCO3",
+        "group": "self",
+        "septic": 0.18082785882938643,
+        "other": 0.18341422349979675,
+        "difference": -0.0025863646704103183
+      },
+      {
+        "target": "Alkalinephos",
+        "source": "AST",
+        "group": "liver",
+        "septic": 0.3372159745286753,
+        "other": 0.3346812383025979,
+        "difference": 0.0025347362260774164
+      },
+      {
+        "target": "pH",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.17818110675927518,
+        "other": 0.18071052562244638,
+        "difference": -0.0025294188631712067
+      },
+      {
+        "target": "Alkalinephos",
+        "source": "Bilirubin_total",
+        "group": "liver",
+        "septic": 0.3369156240972013,
+        "other": 0.3346463762367225,
+        "difference": 0.002269247860478829
+      },
+      {
+        "target": "AST",
+        "source": "AST",
+        "group": "self",
+        "septic": 0.2550541686489299,
+        "other": 0.2529295078448439,
+        "difference": 0.002124660804085965
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "AST",
+        "group": "liver",
+        "septic": 0.255068990108825,
+        "other": 0.25296138280877933,
+        "difference": 0.0021076073000456663
+      },
+      {
+        "target": "PTT",
+        "source": "PTT",
+        "group": "self",
+        "septic": 0.3304081557763935,
+        "other": 0.33237396404058495,
+        "difference": -0.00196580826419146
+      },
+      {
+        "target": "PaCO2",
+        "source": "PaCO2",
+        "group": "self",
+        "septic": 0.17921819151445323,
+        "other": 0.1810941156417379,
+        "difference": -0.0018759241272846838
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "Bilirubin_total",
+        "group": "self",
+        "septic": 0.2547163623117149,
+        "other": 0.25290574430823526,
+        "difference": 0.001810618003479647
+      },
+      {
+        "target": "AST",
+        "source": "Bilirubin_total",
+        "group": "liver",
+        "septic": 0.2547274930324148,
+        "other": 0.25294046382182755,
+        "difference": 0.0017870292105872654
+      },
+      {
+        "target": "BUN",
+        "source": "BUN",
+        "group": "self",
+        "septic": 0.33316886388756606,
+        "other": 0.33140799788515585,
+        "difference": 0.0017608660024102107
+      },
+      {
+        "target": "Phosphate",
+        "source": "BUN",
+        "group": "kidney",
+        "septic": 0.3338241257319416,
+        "other": 0.3321643351489803,
+        "difference": 0.0016597905829612847
+      },
+      {
+        "target": "PaCO2",
+        "source": "pH",
+        "group": "respiration",
+        "septic": 0.22445276537840586,
+        "other": 0.22607070129516452,
+        "difference": -0.001617935916758656
+      },
+      {
+        "target": "Fibrinogen",
+        "source": "PTT",
+        "group": "blood",
+        "septic": 0.33112434250976047,
+        "other": 0.33268612337027736,
+        "difference": -0.0015617808605168926
+      },
+      {
+        "target": "Platelets",
+        "source": "PTT",
+        "group": "blood",
+        "septic": 0.3314123069618571,
+        "other": 0.3329176074865116,
+        "difference": -0.0015053005246545292
+      },
+      {
+        "target": "PTT",
+        "source": "Platelets",
+        "group": "blood",
+        "septic": 0.33456345230104145,
+        "other": 0.33326005459227326,
+        "difference": 0.0013033977087681947
+      },
+      {
+        "target": "PaCO2",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.24395670472984463,
+        "other": 0.2451433264314418,
+        "difference": -0.001186621701597168
+      },
+      {
+        "target": "Lactate",
+        "source": "Creatinine",
+        "group": "shock",
+        "septic": 0.13069812511301349,
+        "other": 0.13184070247732346,
+        "difference": -0.0011425773643099768
+      },
+      {
+        "target": "HCO3",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.15180970006605554,
+        "other": 0.15292625414894767,
+        "difference": -0.0011165540828921294
+      },
+      {
+        "target": "SBP",
+        "source": "SBP",
+        "group": "self",
+        "septic": 0.13383418806047764,
+        "other": 0.1349110551890696,
+        "difference": -0.0010768671285919518
+      },
+      {
+        "target": "Fibrinogen",
+        "source": "Platelets",
+        "group": "blood",
+        "septic": 0.33426936690904363,
+        "other": 0.33320017570124705,
+        "difference": 0.0010691912077965826
+      },
+      {
+        "target": "Platelets",
+        "source": "Platelets",
+        "group": "self",
+        "septic": 0.3335787685139048,
+        "other": 0.33253903199689105,
+        "difference": 0.001039736517013723
+      },
+      {
+        "target": "PaCO2",
+        "source": "EtCO2",
+        "group": "respiration",
+        "septic": 0.1637827264118779,
+        "other": 0.16472779441869514,
+        "difference": -0.0009450680068172346
+      },
+      {
+        "target": "Creatinine",
+        "source": "Potassium",
+        "group": "kidney",
+        "septic": 0.19843103584926283,
+        "other": 0.1975498070847248,
+        "difference": 0.0008812287645380279
+      },
+      {
+        "target": "HCO3",
+        "source": "Chloride",
+        "group": "electrolytes",
+        "septic": 0.1724742606210249,
+        "other": 0.17176053232156838,
+        "difference": 0.000713728299456512
+      },
+      {
+        "target": "PTT",
+        "source": "Fibrinogen",
+        "group": "blood",
+        "septic": 0.3350284010523519,
+        "other": 0.33436599307156295,
+        "difference": 0.000662407980788926
+      },
+      {
+        "target": "pH",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.23854120153916497,
+        "other": 0.23909508705637825,
+        "difference": -0.0005538855172132762
+      },
+      {
+        "target": "Resp",
+        "source": "Resp",
+        "group": "self",
+        "septic": 0.17171281740321,
+        "other": 0.17222221025150986,
+        "difference": -0.0005093928482998444
+      },
+      {
+        "target": "Fibrinogen",
+        "source": "Fibrinogen",
+        "group": "self",
+        "septic": 0.33460629922839036,
+        "other": 0.3341137126658965,
+        "difference": 0.0004925865624938464
+      },
+      {
+        "target": "Resp",
+        "source": "PaCO2",
+        "group": "respiration",
+        "septic": 0.20093605868462738,
+        "other": 0.20046448878489193,
+        "difference": 0.0004715698997354578
+      },
+      {
+        "target": "Platelets",
+        "source": "Fibrinogen",
+        "group": "blood",
+        "septic": 0.33500893341900784,
+        "other": 0.3345433721803595,
+        "difference": 0.00046556123864832655
+      },
+      {
+        "target": "Hct",
+        "source": "Hgb",
+        "group": "blood",
+        "septic": 0.5000440159024545,
+        "other": 0.5004741968583986,
+        "difference": -0.00043018095594404837
+      },
+      {
+        "target": "Hct",
+        "source": "Hct",
+        "group": "self",
+        "septic": 0.49995598402937264,
+        "other": 0.49952580353394826,
+        "difference": 0.0004301804954243704
+      },
+      {
+        "target": "AST",
+        "source": "Bilirubin_direct",
+        "group": "liver",
+        "septic": 0.24396215306400765,
+        "other": 0.24436947738655776,
+        "difference": -0.0004073243225501122
+      },
+      {
+        "target": "Bilirubin_total",
+        "source": "Bilirubin_direct",
+        "group": "liver",
+        "septic": 0.2439691613280512,
+        "other": 0.24436593175932234,
+        "difference": -0.0003967704312711484
+      },
+      {
+        "target": "Hgb",
+        "source": "Hgb",
+        "group": "self",
+        "septic": 0.4997549590154811,
+        "other": 0.5001283207833286,
+        "difference": -0.00037336176784746877
+      },
+      {
+        "target": "Hgb",
+        "source": "Hct",
+        "group": "blood",
+        "septic": 0.5002450410203994,
+        "other": 0.4998716795831399,
+        "difference": 0.00037336143725946735
+      },
+      {
+        "target": "Calcium",
+        "source": "Calcium",
+        "group": "self",
+        "septic": 0.4938427544884135,
+        "other": 0.4941586342520631,
+        "difference": -0.0003158797636495514
+      },
+      {
+        "target": "Calcium",
+        "source": "Magnesium",
+        "group": "electrolytes",
+        "septic": 0.5061572452277383,
+        "other": 0.5058413657078331,
+        "difference": 0.00031587951990519336
+      },
+      {
+        "target": "BaseExcess",
+        "source": "HCO3",
+        "group": "respiration",
+        "septic": 0.29381824052959227,
+        "other": 0.2935418764924058,
+        "difference": 0.00027636403718644953
+      },
+      {
+        "target": "Resp",
+        "source": "EtCO2",
+        "group": "respiration",
+        "septic": 0.16538822189082864,
+        "other": 0.16558081090520227,
+        "difference": -0.00019258901437363418
+      },
+      {
+        "target": "Glucose",
+        "source": "Glucose",
+        "group": "self",
+        "septic": 1.0,
+        "other": 1.0,
+        "difference": 0.0
+      }
+    ]
+  },
+  "note": "Ablation removes edges from the trained model at test time; attention is averaged over heads."
+}

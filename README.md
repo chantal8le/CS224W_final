@@ -1,10 +1,12 @@
 # Graph Construction for Early Sepsis Prediction
 
-CS224W project. Hourly early warning of sepsis on the PhysioNet/Computing in Cardiology Challenge 2019 training set, using a graph attention network (GAT) over physiological variables. We compare how the choice of graph affects prediction and whether clinically informed graphs transfer across hospitals better than graphs estimated from data. The score is the official normalized utility: a perfect alarm sequence is 1, never alarming is 0, and false alarms can push the score below 0.
+Stanford CS224W project by Nick Allen, Chantal Le, and Tyler Yamori-Little.
+
+We predict sepsis hour by hour on the PhysioNet/Computing in Cardiology Challenge 2019 data with graph neural networks over physiological variables. Each patient-hour is a graph with one node per variable, and we ask how the choice of edges affects prediction, and whether clinically informed edges transfer between hospitals better than edges estimated from data. The score is the official normalized utility: a perfect alarm sequence scores 1, never alarming scores 0, and false alarms can push the score below 0.
 
 ## Split
 
-40,336 stays from hospitals A and B, split 70/15/15 by patient. The split is stratified on hospital, whether the stay is ever septic, and stay length, so those distributions match across the three sets.
+40,336 stays from hospitals A and B, split 70/15/15 by patient, stratified on hospital, whether the stay is ever septic, and stay length.
 
 | Split | Patients | Septic stays | Hospital A | Median length | Positive hours |
 |---|---:|---:|---:|---:|---:|
@@ -12,86 +14,136 @@ CS224W project. Hourly early warning of sepsis on the PhysioNet/Computing in Car
 | Dev | 6,053 | 7.29% | 50.42% | 39 h | 1.81% |
 | Test | 6,048 | 7.26% | 50.40% | 39 h | 1.78% |
 
-Files live in `data/train`, `data/dev`, and `data/test`, with one pipe-separated file per stay. Patient lists are in `data/manifests`. The public dataset and generated splits are kept locally and ignored by Git. The alarm threshold and checkpoint epoch for every model are chosen on dev and then frozen. `SepsisLabel` is already positive from six hours before onset and is not shifted again.
+The alarm threshold and checkpoint epoch for every model are chosen on dev and then frozen. `SepsisLabel` is already positive from six hours before onset and is not shifted again.
 
 ## Graphs
 
-Each patient-hour is a graph with 34 nodes, one per physiological variable. The topology is shared across patients and hours; only node features change. Each node sees its most recent observed value (forward-filled from past hours only, or the training median before the first measurement), whether it was measured this hour, and the hours since its last measurement, capped at 24. Age, sex, ICU unit, hospital-to-ICU admission time, and current ICU hour skip the graph and join the prediction head.
+Each patient-hour is a graph with 34 nodes, one per physiological variable. The edges are shared across patients and hours; only node features change. Each node sees its most recent observed value (forward-filled from past hours only, or the training median before the first measurement), whether it was measured this hour, and the hours since its last measurement, capped at 24. Age, sex, ICU unit, hospital-to-ICU admission time, and current ICU hour skip the graph and join the prediction head.
 
 | Graph | Edges | How edges are chosen |
 |---|---:|---|
-| Self-loops only | 0 | No edges between variables. This is the model without message passing. |
-| Clinical | 47 | Hand-built from physiology: circulation, respiration and acid-base, kidney, liver, blood, electrolytes, and shock. Listed in `compare_graphs.py`. |
-| Correlation | 91 | Pearson \|r\| ≥ 0.15 on jointly observed training values, with at least 500 joint observations. The threshold was chosen on dev. |
-| Hybrid | — | Not yet run. Union of clinical and correlation edges. |
-| Fully connected | 561 | Not yet run. |
+| Self-loops only | 0 | No edges between variables, so no message passing. |
+| Clinical | 47 | Hand-built from physiology in seven groups: circulation, respiration and acid-base, kidney, liver, blood, electrolytes, and shock. Listed in `compare_graphs.py`. |
+| Correlation | 91 | Pearson \|r\| ≥ 0.15 on jointly observed training values, with at least 500 joint observations. |
+| Hybrid | 112 | Union of clinical and correlation edges (26 edges are in both). |
+| Fully connected | 561 | Every pair of the 34 variables. |
 
 Every node also keeps a self-loop.
 
+## Model
+
+`model.py` implements the GAT as a dense attention layer over the fixed 34-node graph (`DenseGAT` inside `PhysioGAT`), in plain PyTorch. With the same weights it gives the same outputs as PyTorch Geometric's `GATConv`. One configuration is used for every graph, so only the edges change: 2 layers (4 heads, then 1), 64 hidden units, SiLU, dropout 0.307, mean pooling over nodes, Adam at 1.7e-3, batches of 64 stays, 10 epochs. It is the best trial of a 36-trial random search (`search_gat.py`).
+
+`architecture_graphs.py` swaps the attention layer for GCN or GraphSAGE (dense versions that match PyG's `GCNConv` and `SAGEConv`) and keeps everything else the same.
+
 ## Results
 
-One GAT configuration is used for every graph, so only the topology changes: 2 layers (4 heads, then 1), 64 hidden units, SiLU, dropout 0.307, mean pooling, Adam at 1.7e-3, batches of 64 length-grouped stays, 10 epochs. It is the best trial of a 36-trial random search on the correlation graph. All numbers are from a single seed (230).
+Mean ± standard deviation over seeds. Utility is the official normalized utility on the test set.
 
-### Pooled (train on A and B)
+### Pooled: train on both hospitals (GAT, 5 seeds, `runs/graph_compare_seeds/`)
 
-| Graph | Dev | Test | Test A | Test B | Test AUPRC | Test AUROC | False alarms / 100 non-septic h |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Self-loops only | 0.297 | 0.292 | 0.306 | 0.269 | 0.069 | 0.714 | 4.73 |
-| Clinical | 0.308 | 0.300 | 0.307 | 0.289 | 0.072 | 0.739 | 8.35 |
-| Correlation | 0.318 | 0.284 | 0.299 | 0.260 | 0.071 | 0.739 | 8.70 |
+| Graph | Dev utility | Test utility | Test AUROC | Test A | Test B |
+|---|---:|---:|---:|---:|---:|
+| Self-loops only | 0.299 ± 0.001 | 0.291 ± 0.001 | 0.715 ± 0.003 | 0.303 | 0.272 |
+| Clinical | 0.309 ± 0.001 | 0.302 ± 0.002 | 0.739 ± 0.002 | 0.310 | 0.289 |
+| Correlation | 0.316 ± 0.001 | 0.285 ± 0.005 | 0.736 ± 0.001 | 0.298 | 0.265 |
+| Hybrid | 0.311 ± 0.003 | 0.300 ± 0.002 | 0.742 ± 0.003 | 0.313 | 0.279 |
+| Fully connected | 0.285 ± 0.014 | 0.279 ± 0.007 | 0.730 ± 0.001 | 0.291 | 0.259 |
 
-### Transfer (train on A only)
+### Source-only hospital transfer (GAT, 3 seeds, `runs/graph_source_only/`)
 
-Epoch and threshold are chosen on dev patients from hospital A. Test hospital B is scored once.
+Normalization, imputation medians, class weight, and correlation edges are fit on the source hospital only; epoch and threshold are chosen on source dev patients. The target hospital is scored once. Correlation edges are rebuilt per source (98 from A, 86 from B).
 
-| Graph | Dev A | Test A | Test B | Test B AUROC |
+| Graph | A→B target utility | A→B target AUROC | B→A target utility | B→A target AUROC |
 |---|---:|---:|---:|---:|
-| Self-loops only | 0.277 | 0.289 | 0.192 | 0.675 |
-| Clinical | 0.279 | 0.283 | 0.194 | 0.716 |
-| Correlation | 0.276 | 0.274 | 0.198 | 0.698 |
+| Self-loops only | 0.192 ± 0.020 | 0.687 | 0.216 ± 0.011 | 0.690 |
+| Clinical | 0.199 ± 0.010 | 0.706 | 0.251 ± 0.017 | 0.710 |
+| Correlation | 0.197 ± 0.014 | 0.706 | 0.245 ± 0.009 | 0.708 |
+| Hybrid | 0.187 ± 0.013 | 0.713 | 0.250 ± 0.003 | 0.710 |
+| Fully connected | 0.124 ± 0.045 | 0.695 | 0.216 ± 0.007 | 0.683 |
 
-The transfer runs are not yet fully source-only. Normalization statistics, imputation medians, and correlation edges are still fit on training patients from both hospitals. Fitting them on hospital A alone, and adding the B to A direction, is planned.
+`runs/graph_compare_seeds/` also has a train-on-A regime that keeps preprocessing fit on both hospitals; the source-only runs above are the stricter test.
 
-For reference, a window-feature XGBoost model from the shared CS230 repository reaches 0.397 test utility on the same split. Its features are richer than our node features, so it is a reference point, not a controlled comparison.
+### GCN and GraphSAGE (pooled, 3 seeds, `runs/graph_arch/`)
 
-Saved metrics are in `runs/graph_compare/metrics.json` and `runs/gat_search/search.json`.
+| Layer | Clinical | Correlation | Hybrid |
+|---|---:|---:|---:|
+| GAT (same seeds) | 0.301 | 0.287 | 0.300 |
+| GCN | 0.284 ± 0.005 | 0.284 ± 0.004 | 0.284 ± 0.006 |
+| GraphSAGE | 0.319 ± 0.002 | 0.301 ± 0.000 | 0.298 ± 0.001 |
 
-## Run
+Test utility. GCN gives every neighbor a fixed weight and does no better than the GAT with no edges. GraphSAGE on the clinical graph is the best GNN we trained (test AUROC 0.742).
+
+### GraphSAGE source-only transfer (3 seeds, `runs/graph_source_only_sage/`)
+
+| Graph | A→B source utility | A→B target utility | B→A target utility |
+|---|---:|---:|---:|
+| Clinical | 0.306 | 0.272 ± 0.011 | 0.233 ± 0.007 |
+| Correlation | 0.327 | 0.235 ± 0.007 | 0.237 ± 0.007 |
+| Hybrid | 0.319 | 0.220 ± 0.012 | 0.238 ± 0.007 |
+
+From A to B, the correlation graph is best at home and worst on the new hospital, while the clinical graph holds up best. From B to A the three graphs are tied.
+
+### Attention and edge-group ablation (`runs/attention_ablation/`)
+
+Uses the seed-230 pooled clinical GAT (`runs/graph_compare/all_hospitals_clinical.pt`, test utility 0.300, AUROC 0.739). Each group of clinical edges is removed at test time, with no retraining.
+
+| Edges removed | Edges left | Test utility | Test AUROC |
+|---|---:|---:|---:|
+| None | 47 | 0.300 | 0.739 |
+| Circulation | 39 | 0.297 | 0.732 |
+| Respiration and acid-base | 30 | 0.286 | 0.727 |
+| Shock | 42 | 0.301 | 0.735 |
+| Kidney, liver, blood, or electrolytes (each) | 42 to 44 | 0.300 to 0.307 | 0.738 to 0.740 |
+| All edges | 0 | 0.229 | 0.699 |
+
+`attention_heatmap.png` compares mean attention in septic and non-septic hours; `ablation_bars.png` plots the table above.
+
+### Other experiments
+
+- Trend features (`trend_graphs.py`, `runs/graph_trend/`, 3 seeds, pooled): adding 6 h and 24 h changes and 24 h mean, min, and max to each node did not help (test utility self 0.286, clinical 0.301, hybrid 0.289).
+- Masked-value reconstruction (`train_gat_reconstruct.py`, `runs/gat_reconstruct/`): adding a loss for predicting hidden values gave test utility 0.298 vs 0.300 without it.
+
+For reference, window-feature XGBoost from the team's CS230 project reaches 0.397 test utility on the same split. It sees a window of past hours, while these GNNs see one hour at a time, so it is a reference point rather than a controlled comparison.
+
+## Reproduce
+
+Requires Python 3.10+, PyTorch, NumPy, scikit-learn, numba, and matplotlib (for the figures). A GPU is optional; a free Colab T4 runs one training run in about 2 to 3 minutes, a laptop CPU in about 17 to 35.
 
 ```bash
-python make_split.py /path/to/PhysioNet_2019_Full_Training_Data.zip
-python train_gat.py          # builds the training correlation matrix and picks the edge threshold
-python search_gat.py         # optional: GAT hyperparameter search (--smoke for a one-epoch test)
-python compare_graphs.py     # trains every graph, pooled and train-on-A, and writes runs/graph_compare/
+python make_split.py /path/to/PhysioNet_2019_Full_Training_Data.zip   # writes data/
+python train_gat.py              # correlation matrix and edge rule (cached in runs/gat/)
+python search_gat.py             # optional: GAT hyperparameter search
+python compare_graphs.py         # first graph comparison, seed 230 (checkpoints used by attention_ablation.py)
+python compare_graphs_seeds.py   # 5 graphs x 2 regimes x 5 seeds
+python source_only_graphs.py     # source-only transfer, both directions, GAT
+python source_only_graphs.py --arch sage   # same with GraphSAGE
+python architecture_graphs.py    # GCN and GraphSAGE, pooled
+python trend_graphs.py           # trend features
+python attention_ablation.py     # attention maps and edge-group ablation
 ```
 
-`dataset.py` builds and caches the processed features on first use. `train_gat.py` caches the correlation matrix in `runs/gat/`. `compare_graphs.py` uses the fixed configuration above and reads that cache.
+Every multi-run script saves after each run and skips finished runs when restarted, and `--summary` prints mean ± std of the saved runs without training. `dataset.py` builds and caches processed features on first use; `source_only_graphs.py` caches its own copies in `data/processed_source_A` and `data/processed_source_B`.
 
 | File | Purpose |
 |---|---|
-| `compare_graphs.py` | Graph comparison and the clinical edge list |
-| `train_gat.py` | Correlation matrix, edge rule, and threshold selection |
+| `compare_graphs.py` | Single-seed graph comparison, clinical edge list, shared training loop |
+| `compare_graphs_seeds.py` | All five graphs over several seeds |
+| `source_only_graphs.py` | Source-only hospital transfer (GAT, GCN, or GraphSAGE) |
+| `architecture_graphs.py` | Dense GCN and GraphSAGE layers and their comparison |
+| `trend_graphs.py` | GAT with trend node features |
+| `attention_ablation.py` | Attention weights and edge-group ablation |
+| `train_gat_reconstruct.py` | GAT with an auxiliary reconstruction loss |
+| `train_gat.py` | Correlation matrix, edge rule, threshold selection |
 | `search_gat.py` | Random search over GAT hyperparameters |
 | `model.py` | `PhysioGAT` and its dense attention layer |
 | `dataset.py` | Causal preprocessing and node features |
 | `utility.py` | Official normalized utility and threshold choice |
 | `make_split.py` | Patient split from the PhysioNet ZIP |
 | `train_cnn_baseline.py`, `train_lstm.py`, `winner_data.py` | Shared helpers for metrics, seeding, per-hospital scoring, and raw data loading |
-
-Checkpoints for the six comparison runs are in `runs/graph_compare/`, and the best search trial is `runs/gat_search/best.pt`.
-
-## Milestone
-
-The CS224W milestone is in `224w_milestone/`. Compile `224w_milestone.tex` with `neurips_2022.sty` in the same folder.
+| `logs/` | Console output of the multi-seed and attention runs |
+| `224w_milestone/` | Project milestone (compile the `.tex` with `neurips_2022.sty`) |
 
 ## Data
 
-PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0. Reyna et al., DOI 10.13026/v64v-d857. License: CC BY 4.0. [Dataset and license](https://physionet.org/content/challenge-2019/1.0.0/). The 40,336 public PSV files and generated `data/` directory are not tracked in Git. Download them from PhysioNet. Do not commit the extracted patient files.
-
-To reproduce the split used in the reported runs, obtain `PhysioNet_2019_Full_Training_Data.zip` and run:
-
-```bash
-python make_split.py /path/to/PhysioNet_2019_Full_Training_Data.zip
-```
-
-The script creates `data/train`, `data/dev`, `data/test`, and `data/manifests`.
+PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0. Reyna et al., DOI 10.13026/v64v-d857. License: CC BY 4.0. [Dataset and license](https://physionet.org/content/challenge-2019/1.0.0/). Patient files and the generated `data/` folder are not tracked in Git; download the data from PhysioNet and run `make_split.py`.

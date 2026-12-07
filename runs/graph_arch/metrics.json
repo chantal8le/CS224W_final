@@ -1,0 +1,2612 @@
+{
+  "results": {
+    "gcn/all_hospitals": {
+      "clinical": {
+        "230": {
+          "parameters": 17544,
+          "undirected_edges": 47,
+          "best_epoch": 10,
+          "threshold": 0.63,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4066830222711149,
+              "dev_utility": 0.2352937043831264,
+              "threshold": 0.615
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.341850796559443,
+              "dev_utility": 0.2532953436634019,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3078385946719626,
+              "dev_utility": 0.2652371101830548,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3090356426429977,
+              "dev_utility": 0.2769142500292738,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3433882388491494,
+              "dev_utility": 0.281210725576676,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3221834921177378,
+              "dev_utility": 0.2838242067054385,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3310942530015792,
+              "dev_utility": 0.28833691112759174,
+              "threshold": 0.635
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.372870983760158,
+              "dev_utility": 0.28850708403263037,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.340341470341416,
+              "dev_utility": 0.28728542992076955,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3816685257342436,
+              "dev_utility": 0.29299402833613175,
+              "threshold": 0.63
+            }
+          ],
+          "seed": 230,
+          "splits": {
+            "dev": {
+              "utility": 0.29299402833613175,
+              "threshold": 0.63,
+              "auprc": 0.07131873790306081,
+              "auroc": 0.7054915926455687,
+              "hour_sensitivity": 0.43166151652008555,
+              "fp_per_100_nonseptic_hours": 5.352445635060965,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.28821673926620595,
+              "threshold": 0.63,
+              "auprc": 0.06746185633780949,
+              "auroc": 0.7101246431051252,
+              "hour_sensitivity": 0.42547555983626295,
+              "fp_per_100_nonseptic_hours": 5.436228302242686,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.3000962939499528,
+                "threshold": 0.63,
+                "auprc": 0.07799535704287847,
+                "auroc": 0.6894142156568667,
+                "hour_sensitivity": 0.4518633540372671,
+                "fp_per_100_nonseptic_hours": 7.21858040420938,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2815961773078488,
+                "threshold": 0.63,
+                "auprc": 0.06361568444496866,
+                "auroc": 0.7162066758836864,
+                "hour_sensitivity": 0.39975475168608215,
+                "fp_per_100_nonseptic_hours": 3.500593566320178,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3016351929145886,
+                "threshold": 0.63,
+                "auprc": 0.07916221619808969,
+                "auroc": 0.7061444476576907,
+                "hour_sensitivity": 0.4461839530332681,
+                "fp_per_100_nonseptic_hours": 6.981439776345422,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.26620676699576284,
+                "threshold": 0.63,
+                "auprc": 0.05465640772771612,
+                "auroc": 0.7013686056065834,
+                "hour_sensitivity": 0.3923654568210263,
+                "fp_per_100_nonseptic_hours": 3.901874789146465,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.77
+        },
+        "231": {
+          "parameters": 17544,
+          "undirected_edges": 47,
+          "best_epoch": 9,
+          "threshold": 0.6,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4274503323969074,
+              "dev_utility": 0.21476445103626005,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3395816024257658,
+              "dev_utility": 0.24795128995745847,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3127865080344137,
+              "dev_utility": 0.259480894578667,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.301670322001916,
+              "dev_utility": 0.277548885679717,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3099402018848605,
+              "dev_utility": 0.2765286288591402,
+              "threshold": 0.495
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3403156020074871,
+              "dev_utility": 0.2787869325943585,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3379523599839651,
+              "dev_utility": 0.2874891690410221,
+              "threshold": 0.61
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3349834010797155,
+              "dev_utility": 0.28590375082939856,
+              "threshold": 0.58
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3313823671992204,
+              "dev_utility": 0.28997775262480124,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.351171832552482,
+              "dev_utility": 0.28330744311307204,
+              "threshold": 0.37
+            }
+          ],
+          "seed": 231,
+          "splits": {
+            "dev": {
+              "utility": 0.28997775262480124,
+              "threshold": 0.6,
+              "auprc": 0.0712688768571312,
+              "auroc": 0.7073642915968792,
+              "hour_sensitivity": 0.43403850724982174,
+              "fp_per_100_nonseptic_hours": 5.705109262748936,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.286117808890612,
+              "threshold": 0.6,
+              "auprc": 0.06770562319743954,
+              "auroc": 0.7115081871620292,
+              "hour_sensitivity": 0.42932819648446907,
+              "fp_per_100_nonseptic_hours": 5.783972799512481,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.2961685144124173,
+                "threshold": 0.6,
+                "auprc": 0.0778036765228009,
+                "auroc": 0.6908249794360477,
+                "hour_sensitivity": 0.4561335403726708,
+                "fp_per_100_nonseptic_hours": 7.86340913069696,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.28004270028466843,
+                "threshold": 0.6,
+                "auprc": 0.06376893272490511,
+                "auroc": 0.7187210636864606,
+                "hour_sensitivity": 0.39914163090128757,
+                "fp_per_100_nonseptic_hours": 3.5633282180463466,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3011554514913983,
+                "threshold": 0.6,
+                "auprc": 0.07922459241519483,
+                "auroc": 0.7070127374939531,
+                "hour_sensitivity": 0.4547945205479452,
+                "fp_per_100_nonseptic_hours": 7.606585384794595,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.261451919263604,
+                "threshold": 0.6,
+                "auprc": 0.05491501961333798,
+                "auroc": 0.7034941122119683,
+                "hour_sensitivity": 0.3886107634543179,
+                "fp_per_100_nonseptic_hours": 3.974167429755651,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.64
+        },
+        "232": {
+          "parameters": 17544,
+          "undirected_edges": 47,
+          "best_epoch": 8,
+          "threshold": 0.59,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4382023983377978,
+              "dev_utility": 0.14703641544045562,
+              "threshold": 0.375
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3310842107866254,
+              "dev_utility": 0.23562858592561006,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.316769561192345,
+              "dev_utility": 0.27066234729323735,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3120162658006713,
+              "dev_utility": 0.2652355489637413,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2982027361935,
+              "dev_utility": 0.28076109441473895,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3162985327974457,
+              "dev_utility": 0.2794660629952003,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.359458255366324,
+              "dev_utility": 0.2791069825533752,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.310914176105211,
+              "dev_utility": 0.29025643027204306,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3729418074440012,
+              "dev_utility": 0.28874751180672165,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3474042781224782,
+              "dev_utility": 0.2843472151750524,
+              "threshold": 0.55
+            }
+          ],
+          "seed": 232,
+          "splits": {
+            "dev": {
+              "utility": 0.29025643027204306,
+              "threshold": 0.59,
+              "auprc": 0.07138770304150338,
+              "auroc": 0.7081576724609862,
+              "hour_sensitivity": 0.3922034704064654,
+              "fp_per_100_nonseptic_hours": 3.2345261566931005,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.27733155194358666,
+              "threshold": 0.59,
+              "auprc": 0.0680716359837733,
+              "auroc": 0.7116618856640449,
+              "hour_sensitivity": 0.3773176017336865,
+              "fp_per_100_nonseptic_hours": 3.3666890757928236,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.30351726322458045,
+                "threshold": 0.59,
+                "auprc": 0.07752457671771716,
+                "auroc": 0.6902677579892786,
+                "hour_sensitivity": 0.4157608695652174,
+                "fp_per_100_nonseptic_hours": 4.397090003695851,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.26897519316795443,
+                "threshold": 0.59,
+                "auprc": 0.06434620128209997,
+                "auroc": 0.7212062127388214,
+                "hour_sensitivity": 0.35499693439607605,
+                "fp_per_100_nonseptic_hours": 2.0808601403325904,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.30092512470731975,
+                "threshold": 0.59,
+                "auprc": 0.07975072695274583,
+                "auroc": 0.7067199954130344,
+                "hour_sensitivity": 0.4050880626223092,
+                "fp_per_100_nonseptic_hours": 4.104216820688048,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.23863157235592503,
+                "threshold": 0.59,
+                "auprc": 0.05483952005152836,
+                "auroc": 0.7039073340259246,
+                "hour_sensitivity": 0.33291614518147683,
+                "fp_per_100_nonseptic_hours": 2.634343823798737,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.64
+        }
+      },
+      "correlation": {
+        "230": {
+          "parameters": 17544,
+          "undirected_edges": 91,
+          "best_epoch": 10,
+          "threshold": 0.63,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4076826285389732,
+              "dev_utility": 0.2398852503805503,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3407844673479974,
+              "dev_utility": 0.255921314546662,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3074065061047477,
+              "dev_utility": 0.2648257288942685,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3093413386130661,
+              "dev_utility": 0.27639124155965894,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3428509002646514,
+              "dev_utility": 0.28028804496311716,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3219185761532977,
+              "dev_utility": 0.28297880644783713,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3305366424512852,
+              "dev_utility": 0.28955700402014073,
+              "threshold": 0.63
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3728454379065957,
+              "dev_utility": 0.2897349830217409,
+              "threshold": 0.635
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3404973973709962,
+              "dev_utility": 0.2887646852191574,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3823891082902986,
+              "dev_utility": 0.29263104484602603,
+              "threshold": 0.63
+            }
+          ],
+          "seed": 230,
+          "splits": {
+            "dev": {
+              "utility": 0.29263104484602603,
+              "threshold": 0.63,
+              "auprc": 0.07163281989102974,
+              "auroc": 0.7058674655084731,
+              "hour_sensitivity": 0.4321369146660328,
+              "fp_per_100_nonseptic_hours": 5.346632498340834,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.2890120401919487,
+              "threshold": 0.63,
+              "auprc": 0.06760875507031669,
+              "auroc": 0.7085822255443869,
+              "hour_sensitivity": 0.4266795087888274,
+              "fp_per_100_nonseptic_hours": 5.472502067604625,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.2984339562876155,
+                "threshold": 0.63,
+                "auprc": 0.07804514922396352,
+                "auroc": 0.6886734334401192,
+                "hour_sensitivity": 0.453027950310559,
+                "fp_per_100_nonseptic_hours": 7.399482580871053,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2833184221228142,
+                "threshold": 0.63,
+                "auprc": 0.06423069922804524,
+                "auroc": 0.7175943081462266,
+                "hour_sensitivity": 0.39914163090128757,
+                "fp_per_100_nonseptic_hours": 3.3094941656773895,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3011121856866537,
+                "threshold": 0.63,
+                "auprc": 0.07936868240815918,
+                "auroc": 0.7049262368188882,
+                "hour_sensitivity": 0.4481409001956947,
+                "fp_per_100_nonseptic_hours": 7.205676788071756,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.2691644576175666,
+                "threshold": 0.63,
+                "auprc": 0.05459671762851925,
+                "auroc": 0.6987214401099289,
+                "hour_sensitivity": 0.3923654568210263,
+                "fp_per_100_nonseptic_hours": 3.751506096679358,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.65
+        },
+        "231": {
+          "parameters": 17544,
+          "undirected_edges": 91,
+          "best_epoch": 9,
+          "threshold": 0.595,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4275661399361046,
+              "dev_utility": 0.21384177042270144,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3394115643899254,
+              "dev_utility": 0.2466156668358015,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3123496690041487,
+              "dev_utility": 0.2575910386011486,
+              "threshold": 0.42
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.301769463130123,
+              "dev_utility": 0.27851684165333307,
+              "threshold": 0.58
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.309541795684642,
+              "dev_utility": 0.27572460091331447,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.339515604244319,
+              "dev_utility": 0.278117950119045,
+              "threshold": 0.65
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3380342760140904,
+              "dev_utility": 0.28914171968307345,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3345429809748277,
+              "dev_utility": 0.28828851332891087,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3306350767153785,
+              "dev_utility": 0.28962803949885,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3509916907239194,
+              "dev_utility": 0.2814519339604239,
+              "threshold": 0.385
+            }
+          ],
+          "seed": 231,
+          "splits": {
+            "dev": {
+              "utility": 0.28962803949885,
+              "threshold": 0.595,
+              "auprc": 0.0715829195648976,
+              "auroc": 0.7076465568429091,
+              "hour_sensitivity": 0.43522700261468983,
+              "fp_per_100_nonseptic_hours": 5.760334061590184,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.28469322413098097,
+              "threshold": 0.595,
+              "auprc": 0.06807313568685437,
+              "auroc": 0.7097941092188527,
+              "hour_sensitivity": 0.4298097760654948,
+              "fp_per_100_nonseptic_hours": 5.893277745803125,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.2944580297751035,
+                "threshold": 0.595,
+                "auprc": 0.07783707690503587,
+                "auroc": 0.6900065558013009,
+                "hour_sensitivity": 0.45846273291925466,
+                "fp_per_100_nonseptic_hours": 8.16296757377113,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.28187677917852777,
+                "threshold": 0.595,
+                "auprc": 0.06447669817625017,
+                "auroc": 0.7200051929025671,
+                "hour_sensitivity": 0.39852851011649293,
+                "fp_per_100_nonseptic_hours": 3.376089411355937,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.29672197902881026,
+                "threshold": 0.595,
+                "auprc": 0.07984456584997696,
+                "auroc": 0.705600150960698,
+                "hour_sensitivity": 0.4551859099804305,
+                "fp_per_100_nonseptic_hours": 7.993903859594626,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.2649627418647855,
+                "threshold": 0.595,
+                "auprc": 0.05476623285032092,
+                "auroc": 0.7007109050408771,
+                "hour_sensitivity": 0.38923654568210264,
+                "fp_per_100_nonseptic_hours": 3.8074124054171286,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.63
+        },
+        "232": {
+          "parameters": 17544,
+          "undirected_edges": 91,
+          "best_epoch": 8,
+          "threshold": 0.5750000000000001,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4384299913549252,
+              "dev_utility": 0.1434783966277617,
+              "threshold": 0.37
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3301420109309718,
+              "dev_utility": 0.23556457593380573,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3160755113745894,
+              "dev_utility": 0.27212599039850266,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.310473918048195,
+              "dev_utility": 0.26519495726162223,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2969296698850123,
+              "dev_utility": 0.281565902970221,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3158362088062863,
+              "dev_utility": 0.27816088365013203,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.358079319596376,
+              "dev_utility": 0.28090004293353216,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3098930167005158,
+              "dev_utility": 0.2912602942898412,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3718013141797747,
+              "dev_utility": 0.2901198235822185,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3468227025283737,
+              "dev_utility": 0.28580539401272537,
+              "threshold": 0.505
+            }
+          ],
+          "seed": 232,
+          "splits": {
+            "dev": {
+              "utility": 0.2912602942898412,
+              "threshold": 0.5750000000000001,
+              "auprc": 0.07172669902469823,
+              "auroc": 0.7088280174126014,
+              "hour_sensitivity": 0.40171143332541004,
+              "fp_per_100_nonseptic_hours": 3.6685736984629096,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.27947791577399633,
+              "threshold": 0.5750000000000001,
+              "auprc": 0.06802506712332955,
+              "auroc": 0.710258335216535,
+              "hour_sensitivity": 0.38767156272574044,
+              "fp_per_100_nonseptic_hours": 3.816483766280875,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.2997136522014575,
+                "threshold": 0.5750000000000001,
+                "auprc": 0.0775798780500601,
+                "auroc": 0.6896786174225001,
+                "hour_sensitivity": 0.4231366459627329,
+                "fp_per_100_nonseptic_hours": 5.1518216654671365,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2776941846278976,
+                "threshold": 0.5750000000000001,
+                "auprc": 0.06508262140199744,
+                "auroc": 0.7230517822174873,
+                "hour_sensitivity": 0.3678724708767627,
+                "fp_per_100_nonseptic_hours": 2.1966779589039773,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.30196223149750623,
+                "threshold": 0.5750000000000001,
+                "auprc": 0.07965842079631599,
+                "auroc": 0.7055538001312192,
+                "hour_sensitivity": 0.41761252446183955,
+                "fp_per_100_nonseptic_hours": 4.914770521084104,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.24259742428353775,
+                "threshold": 0.5750000000000001,
+                "auprc": 0.05487404290988324,
+                "auroc": 0.7015823224819306,
+                "hour_sensitivity": 0.3397997496871089,
+                "fp_per_100_nonseptic_hours": 2.725914501903706,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.65
+        }
+      },
+      "hybrid": {
+        "230": {
+          "parameters": 17544,
+          "undirected_edges": 112,
+          "best_epoch": 10,
+          "threshold": 0.625,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4043957502948028,
+              "dev_utility": 0.2380586237851794,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3388296607392103,
+              "dev_utility": 0.25296514577885376,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3058181329124894,
+              "dev_utility": 0.2632028414191502,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3081550931507604,
+              "dev_utility": 0.27658951641231905,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3423916307364074,
+              "dev_utility": 0.2793466297178106,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.321029284145018,
+              "dev_utility": 0.2841598688575788,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.32959354575481,
+              "dev_utility": 0.28733148589048146,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3721813727925014,
+              "dev_utility": 0.28984192654463237,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3399536070984248,
+              "dev_utility": 0.2878560555794087,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3816127062347583,
+              "dev_utility": 0.2907177705788229,
+              "threshold": 0.625
+            }
+          ],
+          "seed": 230,
+          "splits": {
+            "dev": {
+              "utility": 0.2907177705788229,
+              "threshold": 0.625,
+              "auprc": 0.07170697588620827,
+              "auroc": 0.7066391044441268,
+              "hour_sensitivity": 0.43522700261468983,
+              "fp_per_100_nonseptic_hours": 5.6527910322677535,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.2884270275825553,
+              "threshold": 0.625,
+              "auprc": 0.06746553692284563,
+              "auroc": 0.7103553456974053,
+              "hour_sensitivity": 0.43366241271370093,
+              "fp_per_100_nonseptic_hours": 5.810573560777903,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.29500918593601533,
+                "threshold": 0.625,
+                "auprc": 0.0783133671061449,
+                "auroc": 0.6904343893272755,
+                "hour_sensitivity": 0.4580745341614907,
+                "fp_per_100_nonseptic_hours": 8.007352798148185,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.28383082553883693,
+                "threshold": 0.625,
+                "auprc": 0.0642304334105803,
+                "auroc": 0.716534918883563,
+                "hour_sensitivity": 0.39914163090128757,
+                "fp_per_100_nonseptic_hours": 3.316250205094054,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3004441107604604,
+                "threshold": 0.625,
+                "auprc": 0.07906467988431815,
+                "auroc": 0.7065799418812753,
+                "hour_sensitivity": 0.4583170254403131,
+                "fp_per_100_nonseptic_hours": 7.829851673526442,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.2687156901625998,
+                "threshold": 0.625,
+                "auprc": 0.054727138389974964,
+                "auroc": 0.7005744147151041,
+                "hour_sensitivity": 0.39424280350438046,
+                "fp_per_100_nonseptic_hours": 3.8054846016675503,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.66
+        },
+        "231": {
+          "parameters": 17544,
+          "undirected_edges": 112,
+          "best_epoch": 9,
+          "threshold": 0.58,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4252472035262758,
+              "dev_utility": 0.21326646110612532,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3372234124359978,
+              "dev_utility": 0.24450255649662544,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3108555555457295,
+              "dev_utility": 0.25775965028687564,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2997152675190826,
+              "dev_utility": 0.27723351937863594,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3093871972802877,
+              "dev_utility": 0.27540298973498445,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3376594768716425,
+              "dev_utility": 0.2770961320791563,
+              "threshold": 0.635
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3372167540929278,
+              "dev_utility": 0.28785137192147164,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3343901357967385,
+              "dev_utility": 0.28618789274423395,
+              "threshold": 0.585
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3298474294333906,
+              "dev_utility": 0.2900940634635665,
+              "threshold": 0.58
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.350412515310248,
+              "dev_utility": 0.2815245306584444,
+              "threshold": 0.36
+            }
+          ],
+          "seed": 231,
+          "splits": {
+            "dev": {
+              "utility": 0.2900940634635665,
+              "threshold": 0.58,
+              "auprc": 0.07162717345965612,
+              "auroc": 0.708515203624378,
+              "hour_sensitivity": 0.4532921321606846,
+              "fp_per_100_nonseptic_hours": 6.781023984033252,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.2877210596633822,
+              "threshold": 0.58,
+              "auprc": 0.06764117940052604,
+              "auroc": 0.7117752817195729,
+              "hour_sensitivity": 0.45196243679268,
+              "fp_per_100_nonseptic_hours": 6.971817702564797,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.29402724105163164,
+                "threshold": 0.58,
+                "auprc": 0.07805152829669086,
+                "auroc": 0.6916756504808033,
+                "hour_sensitivity": 0.4813664596273292,
+                "fp_per_100_nonseptic_hours": 9.805676048940846,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2837820252135014,
+                "threshold": 0.58,
+                "auprc": 0.06445888484728661,
+                "auroc": 0.7193653238633316,
+                "hour_sensitivity": 0.4089515634580012,
+                "fp_per_100_nonseptic_hours": 3.7795214793796026,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3006731650208703,
+                "threshold": 0.58,
+                "auprc": 0.0790337412851973,
+                "auroc": 0.7074101348688003,
+                "hour_sensitivity": 0.48336594911937375,
+                "fp_per_100_nonseptic_hours": 9.671313194066942,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.26647602746874277,
+                "threshold": 0.58,
+                "auprc": 0.05495362865162437,
+                "auroc": 0.7029208807102643,
+                "hour_sensitivity": 0.40175219023779724,
+                "fp_per_100_nonseptic_hours": 4.29129114656128,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.64
+        },
+        "232": {
+          "parameters": 17544,
+          "undirected_edges": 112,
+          "best_epoch": 8,
+          "threshold": 0.585,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4354539003274103,
+              "dev_utility": 0.14903321494086444,
+              "threshold": 0.375
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3274567906698584,
+              "dev_utility": 0.2340603411264217,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3142854985165964,
+              "dev_utility": 0.27137426329963843,
+              "threshold": 0.615
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.309384152855834,
+              "dev_utility": 0.26482885133289213,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2955810495856206,
+              "dev_utility": 0.2799047656219521,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.315510587164386,
+              "dev_utility": 0.2790257991491366,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3570578662505335,
+              "dev_utility": 0.2809609304867118,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3093091461221147,
+              "dev_utility": 0.290602240349714,
+              "threshold": 0.585
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.371189986211294,
+              "dev_utility": 0.28851723195816004,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3464128250752534,
+              "dev_utility": 0.28565317512977767,
+              "threshold": 0.505
+            }
+          ],
+          "seed": 232,
+          "splits": {
+            "dev": {
+              "utility": 0.290602240349714,
+              "threshold": 0.585,
+              "auprc": 0.07165503137348063,
+              "auroc": 0.709331757900852,
+              "hour_sensitivity": 0.39600665557404324,
+              "fp_per_100_nonseptic_hours": 3.435079373537633,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.2755575407334802,
+              "threshold": 0.585,
+              "auprc": 0.06815997203967189,
+              "auroc": 0.7122577882294814,
+              "hour_sensitivity": 0.38044786901035393,
+              "fp_per_100_nonseptic_hours": 3.6452715937725197,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.3015331010452966,
+                "threshold": 0.585,
+                "auprc": 0.07785227302203747,
+                "auroc": 0.6917263571208601,
+                "hour_sensitivity": 0.42080745341614906,
+                "fp_per_100_nonseptic_hours": 4.910618763251571,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2730601870679138,
+                "threshold": 0.585,
+                "auprc": 0.06479845135626057,
+                "auroc": 0.7210884248410371,
+                "hour_sensitivity": 0.35683629675045986,
+                "fp_per_100_nonseptic_hours": 1.9708332126897723,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3005560928433269,
+                "threshold": 0.585,
+                "auprc": 0.0798265894429715,
+                "auroc": 0.7076203001289394,
+                "hour_sensitivity": 0.41252446183953034,
+                "fp_per_100_nonseptic_hours": 4.707035800264037,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.23455300674194843,
+                "threshold": 0.585,
+                "auprc": 0.054894540655837445,
+                "auroc": 0.7035856120046747,
+                "hour_sensitivity": 0.32916145181476847,
+                "fp_per_100_nonseptic_hours": 2.590968239433226,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.64
+        }
+      }
+    },
+    "sage/all_hospitals": {
+      "clinical": {
+        "230": {
+          "parameters": 34696,
+          "undirected_edges": 47,
+          "best_epoch": 10,
+          "threshold": 0.645,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4215370869628905,
+              "dev_utility": 0.272007337730769,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3605875930005509,
+              "dev_utility": 0.28388743608758615,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3169302884946887,
+              "dev_utility": 0.2950642051442197,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3332668103637995,
+              "dev_utility": 0.3043979548027026,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3573258246182889,
+              "dev_utility": 0.3135388938761187,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3272193130669474,
+              "dev_utility": 0.31418992232934095,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3393209677437783,
+              "dev_utility": 0.3139034385855371,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.378920062515107,
+              "dev_utility": 0.3216049334530288,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.335052241183751,
+              "dev_utility": 0.32085086452519607,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3814064227004947,
+              "dev_utility": 0.3226860778267844,
+              "threshold": 0.645
+            }
+          ],
+          "seed": 230,
+          "splits": {
+            "dev": {
+              "utility": 0.3226860778267844,
+              "threshold": 0.645,
+              "auprc": 0.07654828561058635,
+              "auroc": 0.7340452734144408,
+              "hour_sensitivity": 0.4872830995959116,
+              "fp_per_100_nonseptic_hours": 6.681716231731007,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.32040745337686855,
+              "threshold": 0.645,
+              "auprc": 0.07453962252044344,
+              "auroc": 0.7449644485749004,
+              "hour_sensitivity": 0.47869010353960995,
+              "fp_per_100_nonseptic_hours": 6.665183472705201,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.3189889135254995,
+                "threshold": 0.645,
+                "auprc": 0.08035865057578144,
+                "auroc": 0.7070137008581534,
+                "hour_sensitivity": 0.4906832298136646,
+                "fp_per_100_nonseptic_hours": 8.560757843957283,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.32861935746238347,
+                "threshold": 0.645,
+                "auprc": 0.0731608444786865,
+                "auroc": 0.7617847757073528,
+                "hour_sensitivity": 0.4819129368485592,
+                "fp_per_100_nonseptic_hours": 4.817056104081613,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.31985900437748194,
+                "threshold": 0.645,
+                "auprc": 0.08403738572229204,
+                "auroc": 0.7322610437665057,
+                "hour_sensitivity": 0.48101761252446185,
+                "fp_per_100_nonseptic_hours": 8.361807874504931,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.3213070613037209,
+                "threshold": 0.645,
+                "auprc": 0.06378214436274714,
+                "auroc": 0.7509946237859578,
+                "hour_sensitivity": 0.47496871088861076,
+                "fp_per_100_nonseptic_hours": 4.98048098703552,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.98
+        },
+        "231": {
+          "parameters": 34696,
+          "undirected_edges": 47,
+          "best_epoch": 9,
+          "threshold": 0.64,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4002462845589148,
+              "dev_utility": 0.26232465555599066,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3406761669397123,
+              "dev_utility": 0.288511767690568,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3306028755021853,
+              "dev_utility": 0.29918426290933386,
+              "threshold": 0.41500000000000004
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3092118064402511,
+              "dev_utility": 0.2980375473244621,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3201629144414728,
+              "dev_utility": 0.3032192342219293,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3447119511476955,
+              "dev_utility": 0.30562117013387613,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3500181968482843,
+              "dev_utility": 0.3171226728074642,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3438040308161376,
+              "dev_utility": 0.32296475547402714,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3349036441503264,
+              "dev_utility": 0.3266586003668878,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3435642001093464,
+              "dev_utility": 0.3117552008118357,
+              "threshold": 0.36
+            }
+          ],
+          "seed": 231,
+          "splits": {
+            "dev": {
+              "utility": 0.3266586003668878,
+              "threshold": 0.64,
+              "auprc": 0.07630198459476314,
+              "auroc": 0.7315251841744346,
+              "hour_sensitivity": 0.4780128357499406,
+              "fp_per_100_nonseptic_hours": 5.920195321393797,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.3198429952645618,
+              "threshold": 0.64,
+              "auprc": 0.07404504273618534,
+              "auroc": 0.7409687272870495,
+              "hour_sensitivity": 0.46616903443294005,
+              "fp_per_100_nonseptic_hours": 5.948413869153273,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.32375292999683297,
+                "threshold": 0.64,
+                "auprc": 0.08028825779296131,
+                "auroc": 0.7049276645482796,
+                "hour_sensitivity": 0.484083850931677,
+                "fp_per_100_nonseptic_hours": 7.794355074014278,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.3313216754778369,
+                "threshold": 0.64,
+                "auprc": 0.07241819508665867,
+                "auroc": 0.7572324057655856,
+                "hour_sensitivity": 0.46842427958307786,
+                "fp_per_100_nonseptic_hours": 4.060379689415217,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.32184668634836644,
+                "threshold": 0.64,
+                "auprc": 0.08414831099853019,
+                "auroc": 0.7304680506760769,
+                "hour_sensitivity": 0.475146771037182,
+                "fp_per_100_nonseptic_hours": 7.6289120136677795,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.31655638815253856,
+                "threshold": 0.64,
+                "auprc": 0.06263181561583274,
+                "auroc": 0.742251994848747,
+                "hour_sensitivity": 0.4518147684605757,
+                "fp_per_100_nonseptic_hours": 4.27972432406381,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.99
+        },
+        "232": {
+          "parameters": 34696,
+          "undirected_edges": 47,
+          "best_epoch": 9,
+          "threshold": 0.495,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4624920663707863,
+              "dev_utility": 0.2251231411732569,
+              "threshold": 0.395
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3282287677762945,
+              "dev_utility": 0.2742406619569899,
+              "threshold": 0.58
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.313957852903325,
+              "dev_utility": 0.3051871511650613,
+              "threshold": 0.625
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3144910052710062,
+              "dev_utility": 0.2959259982045992,
+              "threshold": 0.41500000000000004
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2957706903765955,
+              "dev_utility": 0.3090886382264567,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3250834974699572,
+              "dev_utility": 0.31476523164591724,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3595335252348755,
+              "dev_utility": 0.30885367471995784,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3054604687783322,
+              "dev_utility": 0.3192115842472991,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3712743106018457,
+              "dev_utility": 0.3245509542953061,
+              "threshold": 0.495
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3398952164385998,
+              "dev_utility": 0.3192646657039167,
+              "threshold": 0.495
+            }
+          ],
+          "seed": 232,
+          "splits": {
+            "dev": {
+              "utility": 0.3245509542953061,
+              "threshold": 0.495,
+              "auprc": 0.07653158698436902,
+              "auroc": 0.7298478664101177,
+              "hour_sensitivity": 0.4723080579985738,
+              "fp_per_100_nonseptic_hours": 5.701233838268847,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.3166364937190214,
+              "threshold": 0.495,
+              "auprc": 0.07376462650627684,
+              "auroc": 0.7397109406196538,
+              "hour_sensitivity": 0.4587045509270407,
+              "fp_per_100_nonseptic_hours": 5.735124128825069,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.32207792207792263,
+                "threshold": 0.495,
+                "auprc": 0.08104846356615024,
+                "auroc": 0.7039243986460455,
+                "hour_sensitivity": 0.4763198757763975,
+                "fp_per_100_nonseptic_hours": 7.363496664008248,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.32851972346482317,
+                "threshold": 0.495,
+                "auprc": 0.07215121199510376,
+                "auroc": 0.7554344560991646,
+                "hour_sensitivity": 0.46597179644389947,
+                "fp_per_100_nonseptic_hours": 4.051693353022363,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.3186348366079614,
+                "threshold": 0.495,
+                "auprc": 0.08385183023445021,
+                "auroc": 0.7284004924325583,
+                "hour_sensitivity": 0.4649706457925636,
+                "fp_per_100_nonseptic_hours": 7.198881727110352,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.31335865912458993,
+                "threshold": 0.495,
+                "auprc": 0.06238978734361872,
+                "auroc": 0.7428507465301863,
+                "hour_sensitivity": 0.44868585732165206,
+                "fp_per_100_nonseptic_hours": 4.2816521278133886,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.99
+        }
+      },
+      "correlation": {
+        "230": {
+          "parameters": 34696,
+          "undirected_edges": 91,
+          "best_epoch": 8,
+          "threshold": 0.53,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4331461766093416,
+              "dev_utility": 0.2759017993052587,
+              "threshold": 0.63
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3732690823247493,
+              "dev_utility": 0.2786948206549328,
+              "threshold": 0.375
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.344773930173744,
+              "dev_utility": 0.2904687560985146,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.356214285743482,
+              "dev_utility": 0.29938956324889854,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3805833390045346,
+              "dev_utility": 0.3070286093438985,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3434463412690245,
+              "dev_utility": 0.31288630420358454,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3681599743756783,
+              "dev_utility": 0.3133499863393325,
+              "threshold": 0.615
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.4122464849024965,
+              "dev_utility": 0.3208547675734765,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3634771582031817,
+              "dev_utility": 0.31921236485695437,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.410876016090008,
+              "dev_utility": 0.3199024237929838,
+              "threshold": 0.67
+            }
+          ],
+          "seed": 230,
+          "splits": {
+            "dev": {
+              "utility": 0.3208547675734765,
+              "threshold": 0.53,
+              "auprc": 0.07543605830934973,
+              "auroc": 0.7294136451197786,
+              "hour_sensitivity": 0.49988115046351317,
+              "fp_per_100_nonseptic_hours": 7.629741945172432,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.30153368170570855,
+              "threshold": 0.53,
+              "auprc": 0.07234486769369342,
+              "auroc": 0.7328337381872538,
+              "hour_sensitivity": 0.4772453647965326,
+              "fp_per_100_nonseptic_hours": 7.592824565561203,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.3062413683877105,
+                "threshold": 0.53,
+                "auprc": 0.07715940207248524,
+                "auroc": 0.6999774346452935,
+                "hour_sensitivity": 0.49107142857142855,
+                "fp_per_100_nonseptic_hours": 9.668540527923126,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.3443066287108581,
+                "threshold": 0.53,
+                "auprc": 0.07442135290314747,
+                "auroc": 0.7586920084462767,
+                "hour_sensitivity": 0.5137952176578786,
+                "fp_per_100_nonseptic_hours": 5.6065475673432354,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.31708744782653026,
+                "threshold": 0.53,
+                "auprc": 0.0809845625905581,
+                "auroc": 0.7231570577920144,
+                "hour_sensitivity": 0.4900195694716243,
+                "fp_per_100_nonseptic_hours": 9.046167585617768,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.27602120687135995,
+                "threshold": 0.53,
+                "auprc": 0.06439778210243817,
+                "auroc": 0.7337192567105811,
+                "hour_sensitivity": 0.4568210262828536,
+                "fp_per_100_nonseptic_hours": 6.149693961154754,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 2.0
+        },
+        "231": {
+          "parameters": 34696,
+          "undirected_edges": 91,
+          "best_epoch": 9,
+          "threshold": 0.625,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.400948105743795,
+              "dev_utility": 0.2642113890948842,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3609386018855345,
+              "dev_utility": 0.28402013972912993,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3453550512299053,
+              "dev_utility": 0.2926310448460262,
+              "threshold": 0.4
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3240369808658927,
+              "dev_utility": 0.29852777018851817,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3388549784626047,
+              "dev_utility": 0.2991491354748071,
+              "threshold": 0.42
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3723717040896202,
+              "dev_utility": 0.3046610202568215,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3723799734662694,
+              "dev_utility": 0.31329612427305825,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3738658316491716,
+              "dev_utility": 0.31592443698528727,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3695439350774266,
+              "dev_utility": 0.318461418367747,
+              "threshold": 0.625
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3679145774684345,
+              "dev_utility": 0.3154826119199109,
+              "threshold": 0.385
+            }
+          ],
+          "seed": 231,
+          "splits": {
+            "dev": {
+              "utility": 0.318461418367747,
+              "threshold": 0.625,
+              "auprc": 0.07505077928854574,
+              "auroc": 0.7228747445496172,
+              "hour_sensitivity": 0.4768243403850725,
+              "fp_per_100_nonseptic_hours": 6.358118287643694,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.30090123564149923,
+              "threshold": 0.625,
+              "auprc": 0.07185880026396566,
+              "auroc": 0.7260759921346166,
+              "hour_sensitivity": 0.4575006019744763,
+              "fp_per_100_nonseptic_hours": 6.342105135881525,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.3100893253088383,
+                "threshold": 0.625,
+                "auprc": 0.07973841433133254,
+                "auroc": 0.6995481529771403,
+                "hour_sensitivity": 0.4708850931677019,
+                "fp_per_100_nonseptic_hours": 7.799218035752495,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.33189711264741767,
+                "threshold": 0.625,
+                "auprc": 0.07030791425424646,
+                "auroc": 0.7446984959698204,
+                "hour_sensitivity": 0.4862047823421214,
+                "fp_per_100_nonseptic_hours": 4.928048180212525,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.30919398350809346,
+                "threshold": 0.625,
+                "auprc": 0.08244076139624563,
+                "auroc": 0.7200478138669132,
+                "hour_sensitivity": 0.46105675146771036,
+                "fp_per_100_nonseptic_hours": 7.268773782713365,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.2872988373791979,
+                "threshold": 0.625,
+                "auprc": 0.06256445648012582,
+                "auroc": 0.7225420923569006,
+                "hour_sensitivity": 0.4518147684605757,
+                "fp_per_100_nonseptic_hours": 5.421948045688949,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.98
+        },
+        "232": {
+          "parameters": 34696,
+          "undirected_edges": 91,
+          "best_epoch": 8,
+          "threshold": 0.52,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4706014253065274,
+              "dev_utility": 0.21556691776277334,
+              "threshold": 0.375
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.341824420507625,
+              "dev_utility": 0.27473869091760766,
+              "threshold": 0.555
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3330871451232005,
+              "dev_utility": 0.28986456422466117,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.338458445333655,
+              "dev_utility": 0.29236719878225004,
+              "threshold": 0.41000000000000003
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3288938902770018,
+              "dev_utility": 0.303123999843879,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3440086950886632,
+              "dev_utility": 0.3101206041918749,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3887423525981903,
+              "dev_utility": 0.3074805823348044,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3250099450836788,
+              "dev_utility": 0.31908902853128457,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.392548345578913,
+              "dev_utility": 0.3174583349596045,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3641170153610422,
+              "dev_utility": 0.3179782209905952,
+              "threshold": 0.51
+            }
+          ],
+          "seed": 232,
+          "splits": {
+            "dev": {
+              "utility": 0.31908902853128457,
+              "threshold": 0.52,
+              "auprc": 0.07521206796859284,
+              "auroc": 0.7277472300149763,
+              "hour_sensitivity": 0.487045400522938,
+              "fp_per_100_nonseptic_hours": 7.0222691579187035,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.30096052746001906,
+              "threshold": 0.52,
+              "auprc": 0.07235133217334698,
+              "auroc": 0.7304827742554229,
+              "hour_sensitivity": 0.4666506140139658,
+              "fp_per_100_nonseptic_hours": 7.013895270384647,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.30858156477668747,
+                "threshold": 0.52,
+                "auprc": 0.07850073204001642,
+                "auroc": 0.7009134894193966,
+                "hour_sensitivity": 0.484083850931677,
+                "fp_per_100_nonseptic_hours": 8.994534031006244,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.33595160634404253,
+                "threshold": 0.52,
+                "auprc": 0.0720133098784109,
+                "auroc": 0.7532936809235545,
+                "hour_sensitivity": 0.4917228694052728,
+                "fp_per_100_nonseptic_hours": 5.065099265522001,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.31350274865112543,
+                "threshold": 0.52,
+                "auprc": 0.08157316941782224,
+                "auroc": 0.7216477149537381,
+                "hour_sensitivity": 0.4786692759295499,
+                "fp_per_100_nonseptic_hours": 8.455968004970101,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.2803878185727105,
+                "threshold": 0.52,
+                "auprc": 0.0643478567533146,
+                "auroc": 0.7298982632656614,
+                "hour_sensitivity": 0.4474342928660826,
+                "fp_per_100_nonseptic_hours": 5.581955756903947,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.98
+        }
+      },
+      "hybrid": {
+        "230": {
+          "parameters": 34696,
+          "undirected_edges": 112,
+          "best_epoch": 10,
+          "threshold": 0.6950000000000001,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4214218154063167,
+              "dev_utility": 0.2750204910034752,
+              "threshold": 0.625
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3665319914031537,
+              "dev_utility": 0.2730478904024057,
+              "threshold": 0.41500000000000004
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3341410069364112,
+              "dev_utility": 0.2770961320791551,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3444796890686546,
+              "dev_utility": 0.2913734826899821,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3622144200200588,
+              "dev_utility": 0.2972928457125024,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.333605474649367,
+              "dev_utility": 0.3010343077943884,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.349969054448417,
+              "dev_utility": 0.29516256196089274,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3918198427058508,
+              "dev_utility": 0.30419577690176103,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3389599374713526,
+              "dev_utility": 0.30249326724171655,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3892407134318125,
+              "dev_utility": 0.30420826665625944,
+              "threshold": 0.6950000000000001
+            }
+          ],
+          "seed": 230,
+          "splits": {
+            "dev": {
+              "utility": 0.30420826665625944,
+              "threshold": 0.6950000000000001,
+              "auprc": 0.07394935397650132,
+              "auroc": 0.7294139537591414,
+              "hour_sensitivity": 0.43784169241739956,
+              "fp_per_100_nonseptic_hours": 5.03805182411386,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.29980631339283714,
+              "threshold": 0.6950000000000001,
+              "auprc": 0.07282613404052729,
+              "auroc": 0.7402883030274445,
+              "hour_sensitivity": 0.43173609438959787,
+              "fp_per_100_nonseptic_hours": 5.087032854358414,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.31574532784288917,
+                "threshold": 0.6950000000000001,
+                "auprc": 0.07919191227084953,
+                "auroc": 0.7109245896208367,
+                "hour_sensitivity": 0.46816770186335405,
+                "fp_per_100_nonseptic_hours": 7.358633702270031,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2856933712891423,
+                "threshold": 0.6950000000000001,
+                "auprc": 0.06958734763566171,
+                "auroc": 0.7387613829593056,
+                "hour_sensitivity": 0.38994481912936846,
+                "fp_per_100_nonseptic_hours": 2.7352308152609277,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.312424921103533,
+                "threshold": 0.6950000000000001,
+                "auprc": 0.08479304978947297,
+                "auroc": 0.7352413768656061,
+                "hour_sensitivity": 0.46105675146771036,
+                "fp_per_100_nonseptic_hours": 7.086277859749941,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.27910830950343346,
+                "threshold": 0.6950000000000001,
+                "auprc": 0.059665438893685245,
+                "auroc": 0.7312030388843717,
+                "hour_sensitivity": 0.3848560700876095,
+                "fp_per_100_nonseptic_hours": 3.1018362330714733,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.98
+        },
+        "231": {
+          "parameters": 34696,
+          "undirected_edges": 112,
+          "best_epoch": 8,
+          "threshold": 0.595,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3946560251743476,
+              "dev_utility": 0.25819210803637804,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3495639591711306,
+              "dev_utility": 0.27704617306116214,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.339599607090582,
+              "dev_utility": 0.28554857343585466,
+              "threshold": 0.395
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3099161972360887,
+              "dev_utility": 0.2974474064244186,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3280284410623675,
+              "dev_utility": 0.2925053666913876,
+              "threshold": 0.41000000000000003
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.343537168001306,
+              "dev_utility": 0.296597322508881,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3529902875304773,
+              "dev_utility": 0.3040123336325681,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.347338094580955,
+              "dev_utility": 0.30558760391866147,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3376581738335076,
+              "dev_utility": 0.30549783380820505,
+              "threshold": 0.665
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.342838692490661,
+              "dev_utility": 0.29750907458725423,
+              "threshold": 0.295
+            }
+          ],
+          "seed": 231,
+          "splits": {
+            "dev": {
+              "utility": 0.30558760391866147,
+              "threshold": 0.595,
+              "auprc": 0.07268386999328648,
+              "auroc": 0.7325884925039787,
+              "hour_sensitivity": 0.4475873544093178,
+              "fp_per_100_nonseptic_hours": 5.555905420265564,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.2967476461148062,
+              "threshold": 0.595,
+              "auprc": 0.07230771612477155,
+              "auroc": 0.743402337462054,
+              "hour_sensitivity": 0.43342162292318803,
+              "fp_per_100_nonseptic_hours": 5.512161384400346,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.3178422553056705,
+                "threshold": 0.595,
+                "auprc": 0.07660694456623741,
+                "auroc": 0.7124965587875735,
+                "hour_sensitivity": 0.48097826086956524,
+                "fp_per_100_nonseptic_hours": 8.140597949775332,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.2859211061407077,
+                "threshold": 0.595,
+                "auprc": 0.07039801163731176,
+                "auroc": 0.7444344132801111,
+                "hour_sensitivity": 0.3948497854077253,
+                "fp_per_100_nonseptic_hours": 2.990995164606075,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.30545912653975393,
+                "threshold": 0.595,
+                "auprc": 0.08326271512221416,
+                "auroc": 0.7359867066157539,
+                "hour_sensitivity": 0.46223091976516634,
+                "fp_per_100_nonseptic_hours": 7.845383241438223,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.28245841073702177,
+                "threshold": 0.595,
+                "auprc": 0.059859428864837416,
+                "auroc": 0.7380284162491906,
+                "hour_sensitivity": 0.38735919899874843,
+                "fp_per_100_nonseptic_hours": 3.1953347149260205,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 2.0
+        },
+        "232": {
+          "parameters": 34696,
+          "undirected_edges": 112,
+          "best_epoch": 9,
+          "threshold": 0.545,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4625722158818268,
+              "dev_utility": 0.2151812965926383,
+              "threshold": 0.38
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.333131812429325,
+              "dev_utility": 0.2649888763124009,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3194624135692186,
+              "dev_utility": 0.29253112681004,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.327122667295541,
+              "dev_utility": 0.28148471956598237,
+              "threshold": 0.405
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3043245126409009,
+              "dev_utility": 0.297979782209907,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.329033729342567,
+              "dev_utility": 0.3027547714765245,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3626974695392855,
+              "dev_utility": 0.29722727450138686,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3101972322951962,
+              "dev_utility": 0.30602786776472524,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3731192762205169,
+              "dev_utility": 0.3067530541352805,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3461788866902267,
+              "dev_utility": 0.2978541040552683,
+              "threshold": 0.56
+            }
+          ],
+          "seed": 232,
+          "splits": {
+            "dev": {
+              "utility": 0.3067530541352805,
+              "threshold": 0.545,
+              "auprc": 0.07392697216581307,
+              "auroc": 0.7277918595786088,
+              "hour_sensitivity": 0.44378416924173997,
+              "fp_per_100_nonseptic_hours": 5.197913083917473,
+              "patients": 6053
+            },
+            "test": {
+              "utility": 0.29694212327955,
+              "threshold": 0.545,
+              "auprc": 0.0723429732299508,
+              "auroc": 0.7377834172880033,
+              "hour_sensitivity": 0.43077293522754634,
+              "fp_per_100_nonseptic_hours": 5.255343125637814,
+              "patients": 6048
+            }
+          },
+          "hospitals": {
+            "dev": {
+              "A": {
+                "utility": 0.31834273044029177,
+                "threshold": 0.545,
+                "auprc": 0.07902871981291594,
+                "auroc": 0.7089181428051498,
+                "hour_sensitivity": 0.4767080745341615,
+                "fp_per_100_nonseptic_hours": 7.69223287751172,
+                "patients": 3052
+              },
+              "B": {
+                "utility": 0.28815372102480713,
+                "threshold": 0.545,
+                "auprc": 0.06920559761373982,
+                "auroc": 0.7373964873957419,
+                "hour_sensitivity": 0.3917841814837523,
+                "fp_per_100_nonseptic_hours": 2.7226838849156945,
+                "patients": 3001
+              }
+            },
+            "test": {
+              "A": {
+                "utility": 0.30569836098951475,
+                "threshold": 0.545,
+                "auprc": 0.0842232597476258,
+                "auroc": 0.73220246843151,
+                "hour_sensitivity": 0.45870841487279845,
+                "fp_per_100_nonseptic_hours": 7.442533198726411,
+                "patients": 3048
+              },
+              "B": {
+                "utility": 0.28257947358533875,
+                "threshold": 0.545,
+                "auprc": 0.059518100573656314,
+                "auroc": 0.729148185111156,
+                "hour_sensitivity": 0.386107634543179,
+                "fp_per_100_nonseptic_hours": 3.0835220974504796,
+                "patients": 3000
+              }
+            }
+          },
+          "minutes": 1.99
+        }
+      }
+    }
+  },
+  "config": {
+    "hidden": 64,
+    "heads": 4,
+    "n_layers": 2,
+    "dropout": 0.307,
+    "lr": 0.0017077672618510144,
+    "weight_decay": 0.0,
+    "batch_size": 64,
+    "noise_std": 0.0,
+    "pos_weight_scale": 1.0,
+    "negative_slope": 0.2,
+    "pool": "mean",
+    "activation": "silu"
+  },
+  "epochs": 10,
+  "layers": "gcn: D^-1/2 (A+I) D^-1/2 X W; sage: W_self x_i + W_neigh mean_j x_j; widths 3->256->64",
+  "edge_counts": {
+    "self": 0,
+    "clinical": 47,
+    "correlation": 91,
+    "hybrid": 112,
+    "fully_connected": 561
+  },
+  "compare_with": "runs/graph_compare_seeds/metrics.json (GAT, same seeds and graphs)",
+  "summary": {
+    "gcn/all_hospitals": {
+      "clinical": {
+        "n_seeds": 3,
+        "dev_utility": {
+          "mean": 0.291076070410992,
+          "std": 0.001666834502799479
+        },
+        "test_utility": {
+          "mean": 0.2838887000334682,
+          "std": 0.005774817788023755
+        },
+        "test_A_utility": {
+          "mean": 0.30123858970443557,
+          "std": 0.00036226121320641347
+        },
+        "test_B_utility": {
+          "mean": 0.2554300862050973,
+          "std": 0.014740919065466316
+        },
+        "test_auroc": {
+          "mean": 0.711098238643733,
+          "std": 0.0008466534190436662
+        },
+        "test_auprc": {
+          "mean": 0.06774637183967412,
+          "std": 0.0003069253053120735
+        },
+        "test_B_auroc": {
+          "mean": 0.7029233506148255,
+          "std": 0.0013622085366684856
+        }
+      },
+      "correlation": {
+        "n_seeds": 3,
+        "dev_utility": {
+          "mean": 0.29117312621157243,
+          "std": 0.001503399143339431
+        },
+        "test_utility": {
+          "mean": 0.28439439336564204,
+          "std": 0.00477408179380954
+        },
+        "test_A_utility": {
+          "mean": 0.29993213207099007,
+          "std": 0.0028123755769454387
+        },
+        "test_B_utility": {
+          "mean": 0.2589082079219633,
+          "std": 0.014280926125130667
+        },
+        "test_auroc": {
+          "mean": 0.7095448899932583,
+          "std": 0.0008654008175819906
+        },
+        "test_auprc": {
+          "mean": 0.06790231929350021,
+          "std": 0.00025536760082250063
+        },
+        "test_B_auroc": {
+          "mean": 0.7003382225442456,
+          "std": 0.0014664007532319608
+        }
+      },
+      "hybrid": {
+        "n_seeds": 3,
+        "dev_utility": {
+          "mean": 0.2904713581307011,
+          "std": 0.0003318135890009284
+        },
+        "test_utility": {
+          "mean": 0.28390187599313926,
+          "std": 0.007235022174804782
+        },
+        "test_A_utility": {
+          "mean": 0.30055778954155254,
+          "std": 0.00011453655591834328
+        },
+        "test_B_utility": {
+          "mean": 0.256581574791097,
+          "std": 0.019110138146218106
+        },
+        "test_auroc": {
+          "mean": 0.7114628052154867,
+          "std": 0.0009889656572235083
+        },
+        "test_auprc": {
+          "mean": 0.06775556278768119,
+          "std": 0.0003610716027510192
+        },
+        "test_B_auroc": {
+          "mean": 0.702360302476681,
+          "std": 0.0015819333886592422
+        }
+      }
+    },
+    "sage/all_hospitals": {
+      "clinical": {
+        "n_seeds": 3,
+        "dev_utility": {
+          "mean": 0.3246318774963261,
+          "std": 0.0019874972342760542
+        },
+        "test_utility": {
+          "mean": 0.3189623141201506,
+          "std": 0.0020338961733256436
+        },
+        "test_A_utility": {
+          "mean": 0.3201135091112699,
+          "std": 0.0016209793901760072
+        },
+        "test_B_utility": {
+          "mean": 0.31707403619361646,
+          "std": 0.003999405445954093
+        },
+        "test_auroc": {
+          "mean": 0.7418813721605346,
+          "std": 0.002743087121799764
+        },
+        "test_auprc": {
+          "mean": 0.07411643058763522,
+          "std": 0.00039239887167842326
+        },
+        "test_B_auroc": {
+          "mean": 0.745365788388297,
+          "std": 0.004883898734052092
+        }
+      },
+      "correlation": {
+        "n_seeds": 3,
+        "dev_utility": {
+          "mean": 0.3194684048241694,
+          "std": 0.0012409572449700787
+        },
+        "test_utility": {
+          "mean": 0.30113181493574226,
+          "std": 0.0003492872106707997
+        },
+        "test_A_utility": {
+          "mean": 0.31326139332858305,
+          "std": 0.003952263152979361
+        },
+        "test_B_utility": {
+          "mean": 0.2812359542744228,
+          "std": 0.005686452153515293
+        },
+        "test_auroc": {
+          "mean": 0.7297975015257644,
+          "std": 0.0034305949868053015
+        },
+        "test_auprc": {
+          "mean": 0.07218500004366868,
+          "std": 0.00028251578643153014
+        },
+        "test_B_auroc": {
+          "mean": 0.7287198707777144,
+          "std": 0.005680995281553602
+        }
+      },
+      "hybrid": {
+        "n_seeds": 3,
+        "dev_utility": {
+          "mean": 0.3055163082367338,
+          "std": 0.0012738909427583316
+        },
+        "test_utility": {
+          "mean": 0.29783202759573113,
+          "std": 0.0017125444953030107
+        },
+        "test_A_utility": {
+          "mean": 0.3078608028776006,
+          "std": 0.003954451879300659
+        },
+        "test_B_utility": {
+          "mean": 0.281382064608598,
+          "std": 0.001970059837164086
+        },
+        "test_auroc": {
+          "mean": 0.7404913525925005,
+          "std": 0.0028149578726848474
+        },
+        "test_auprc": {
+          "mean": 0.07249227446508322,
+          "std": 0.00028966778894654494
+        },
+        "test_B_auroc": {
+          "mean": 0.7327932134149061,
+          "std": 0.004648775918927484
+        }
+      }
+    }
+  }
+}

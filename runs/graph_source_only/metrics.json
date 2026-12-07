@@ -1,0 +1,3567 @@
+{
+  "results": {
+    "A_to_B": {
+      "self": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 0,
+          "best_epoch": 8,
+          "threshold": 0.585,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.490308751361271,
+              "dev_utility": 0.05163889768768114,
+              "threshold": 0.385
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3771908964219288,
+              "dev_utility": 0.19083813747228554,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3205972062082993,
+              "dev_utility": 0.2254216027874578,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2997462088503817,
+              "dev_utility": 0.24584478935698567,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.290909984035066,
+              "dev_utility": 0.2585416534684833,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2873624718286456,
+              "dev_utility": 0.26555590750712743,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2862880749345635,
+              "dev_utility": 0.2700994615140962,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2689618822640594,
+              "dev_utility": 0.2755603420969279,
+              "threshold": 0.585
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.277604045163977,
+              "dev_utility": 0.2736268609439345,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2647876594609198,
+              "dev_utility": 0.2741577446943307,
+              "threshold": 0.58
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 8,
+            "train_loss": 1.2689618822640594,
+            "dev_utility": 0.2755603420969279,
+            "threshold": 0.585,
+            "utility": 0.2755603420969279
+          },
+          "test": {
+            "A": {
+              "utility": 0.28183726967321654,
+              "threshold": 0.585,
+              "auprc": 0.07917617400919856,
+              "auroc": 0.7177948859539944,
+              "hour_sensitivity": 0.37338551859099806,
+              "fp_per_100_nonseptic_hours": 3.454803137376718,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.17346427602329448,
+              "threshold": 0.585,
+              "auprc": 0.047639205747365465,
+              "auroc": 0.6820238189161614,
+              "hour_sensitivity": 0.2640801001251564,
+              "fp_per_100_nonseptic_hours": 2.8579690587498194,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24079119002632643,
+            "threshold": 0.585,
+            "auprc": 0.06434590259546452,
+            "auroc": 0.7089012981656909,
+            "hour_sensitivity": 0.33132675174572596,
+            "fp_per_100_nonseptic_hours": 3.155333936283922,
+            "patients": 6048
+          },
+          "minutes": 1.96
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 0,
+          "best_epoch": 10,
+          "threshold": 0.55,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4286776771315721,
+              "dev_utility": 0.13078365536902437,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3346872731065382,
+              "dev_utility": 0.20385809312638717,
+              "threshold": 0.39
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3029109482616659,
+              "dev_utility": 0.23554640481469796,
+              "threshold": 0.34500000000000003
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3029330309049845,
+              "dev_utility": 0.24926069052898375,
+              "threshold": 0.375
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2676146231791303,
+              "dev_utility": 0.26389737092176213,
+              "threshold": 0.425
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3168814000476061,
+              "dev_utility": 0.27262971175166356,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2550667932605282,
+              "dev_utility": 0.2736826100728548,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.259034670036899,
+              "dev_utility": 0.2723877098511254,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2505064657939928,
+              "dev_utility": 0.2721609122584738,
+              "threshold": 0.48
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2965011546339311,
+              "dev_utility": 0.2752993348115307,
+              "threshold": 0.55
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.2965011546339311,
+            "dev_utility": 0.2752993348115307,
+            "threshold": 0.55,
+            "utility": 0.2752993348115307
+          },
+          "test": {
+            "A": {
+              "utility": 0.28297108826224227,
+              "threshold": 0.55,
+              "auprc": 0.07882727630131209,
+              "auroc": 0.7167227584608477,
+              "hour_sensitivity": 0.3831702544031311,
+              "fp_per_100_nonseptic_hours": 4.0634464549196245,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.18383184787826945,
+              "threshold": 0.55,
+              "auprc": 0.0483472638442739,
+              "auroc": 0.6844654157145319,
+              "hour_sensitivity": 0.285982478097622,
+              "fp_per_100_nonseptic_hours": 3.3138946455250857,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24542227633149763,
+            "threshold": 0.55,
+            "auprc": 0.06446841183817542,
+            "auroc": 0.7092592254337673,
+            "hour_sensitivity": 0.3457741391764989,
+            "fp_per_100_nonseptic_hours": 3.68734916159237,
+            "patients": 6048
+          },
+          "minutes": 1.85
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 0,
+          "best_epoch": 3,
+          "threshold": 0.58,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3807966744642333,
+              "dev_utility": 0.23309977827051134,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3094334496511122,
+              "dev_utility": 0.2551979727589491,
+              "threshold": 0.35000000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3188710429068067,
+              "dev_utility": 0.2863313272093767,
+              "threshold": 0.58
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2573125110804444,
+              "dev_utility": 0.27607475451377944,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2836909554974014,
+              "dev_utility": 0.2713018688628452,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.272455110318047,
+              "dev_utility": 0.2787481786506179,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2653277206103974,
+              "dev_utility": 0.2761875197972763,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2894340159952211,
+              "dev_utility": 0.2772036743744065,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.29551569957646,
+              "dev_utility": 0.28142920494140056,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2667597101017907,
+              "dev_utility": 0.2798200823566684,
+              "threshold": 0.545
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 3,
+            "train_loss": 1.3188710429068067,
+            "dev_utility": 0.2863313272093767,
+            "threshold": 0.58,
+            "utility": 0.2863313272093767
+          },
+          "test": {
+            "A": {
+              "utility": 0.2888794156571316,
+              "threshold": 0.58,
+              "auprc": 0.07728694108468061,
+              "auroc": 0.7192711842680676,
+              "hour_sensitivity": 0.39882583170254404,
+              "fp_per_100_nonseptic_hours": 4.761396287955269,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2195453881316663,
+              "threshold": 0.58,
+              "auprc": 0.05160732004114984,
+              "auroc": 0.6957174853347862,
+              "hour_sensitivity": 0.31289111389236546,
+              "fp_per_100_nonseptic_hours": 2.9659260687262035,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.262619275374923,
+            "threshold": 0.58,
+            "auprc": 0.06506713125644367,
+            "auroc": 0.7158719355561289,
+            "hour_sensitivity": 0.36575969178906814,
+            "fp_per_100_nonseptic_hours": 3.8604959349200283,
+            "patients": 6048
+          },
+          "minutes": 1.9
+        }
+      },
+      "clinical": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 47,
+          "best_epoch": 8,
+          "threshold": 0.59,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4804906861406315,
+              "dev_utility": 0.06541780171048611,
+              "threshold": 0.36
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3689472554780169,
+              "dev_utility": 0.16782515045929805,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3142452472024344,
+              "dev_utility": 0.19211276528349805,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3021059110295543,
+              "dev_utility": 0.2150700031675655,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2926999832888328,
+              "dev_utility": 0.21925752296484097,
+              "threshold": 0.43
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2939346208387617,
+              "dev_utility": 0.26221349382325093,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.29865725057208,
+              "dev_utility": 0.2652264808362377,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2790264295661218,
+              "dev_utility": 0.27439847956921215,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2924329839406634,
+              "dev_utility": 0.27170605004751414,
+              "threshold": 0.61
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.280469073557099,
+              "dev_utility": 0.27255242318657025,
+              "threshold": 0.65
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 8,
+            "train_loss": 1.2790264295661218,
+            "dev_utility": 0.27439847956921215,
+            "threshold": 0.59,
+            "utility": 0.27439847956921215
+          },
+          "test": {
+            "A": {
+              "utility": 0.2822966507177042,
+              "threshold": 0.59,
+              "auprc": 0.07817458324374356,
+              "auroc": 0.7301191458586913,
+              "hour_sensitivity": 0.42309197651663405,
+              "fp_per_100_nonseptic_hours": 7.353226683233673,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.18538687929199144,
+              "threshold": 0.59,
+              "auprc": 0.05268837924329818,
+              "auroc": 0.7071870505335673,
+              "hour_sensitivity": 0.30037546933667086,
+              "fp_per_100_nonseptic_hours": 4.2006843703311,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24559224621125406,
+            "threshold": 0.59,
+            "auprc": 0.06610412145636207,
+            "auroc": 0.7265929261525546,
+            "hour_sensitivity": 0.3758728629906092,
+            "fp_per_100_nonseptic_hours": 5.771397894187008,
+            "patients": 6048
+          },
+          "minutes": 1.86
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 47,
+          "best_epoch": 10,
+          "threshold": 0.585,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4162436914610774,
+              "dev_utility": 0.13362686094393605,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3246177230571934,
+              "dev_utility": 0.19734684827367852,
+              "threshold": 0.425
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.2992148560153536,
+              "dev_utility": 0.2376306620209068,
+              "threshold": 0.37
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3033388320005832,
+              "dev_utility": 0.24417991764333316,
+              "threshold": 0.4
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2661511881939298,
+              "dev_utility": 0.26463984795692197,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3205650491129513,
+              "dev_utility": 0.2559290465631939,
+              "threshold": 0.615
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2693550337789974,
+              "dev_utility": 0.27435540069686476,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2653498264935508,
+              "dev_utility": 0.27264238200823654,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.263663414802301,
+              "dev_utility": 0.2762153943617364,
+              "threshold": 0.43
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3099429321154332,
+              "dev_utility": 0.2772695597085851,
+              "threshold": 0.585
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3099429321154332,
+            "dev_utility": 0.2772695597085851,
+            "threshold": 0.585,
+            "utility": 0.2772695597085851
+          },
+          "test": {
+            "A": {
+              "utility": 0.2790097220808309,
+              "threshold": 0.585,
+              "auprc": 0.07770525432939371,
+              "auroc": 0.7281325257532695,
+              "hour_sensitivity": 0.41682974559686886,
+              "fp_per_100_nonseptic_hours": 7.18626232818203,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2004571166169199,
+              "threshold": 0.585,
+              "auprc": 0.054180342393019894,
+              "auroc": 0.7079907494893902,
+              "hour_sensitivity": 0.304755944931164,
+              "fp_per_100_nonseptic_hours": 3.6811412598197504,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24925806171092565,
+            "threshold": 0.585,
+            "auprc": 0.06665127265666711,
+            "auroc": 0.7261856293881925,
+            "hour_sensitivity": 0.3737057548759933,
+            "fp_per_100_nonseptic_hours": 5.427522598555821,
+            "patients": 6048
+          },
+          "minutes": 1.93
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 47,
+          "best_epoch": 10,
+          "threshold": 0.55,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3784408175649272,
+              "dev_utility": 0.2298802660753891,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3070905468751175,
+              "dev_utility": 0.25194171681976685,
+              "threshold": 0.355
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3134083780137407,
+              "dev_utility": 0.2842990180551156,
+              "threshold": 0.585
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2544815160370966,
+              "dev_utility": 0.2672701932214137,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.278252684929113,
+              "dev_utility": 0.2619106746911631,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2790158002078027,
+              "dev_utility": 0.2818131137155532,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2702709586907313,
+              "dev_utility": 0.2744668989547046,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.299214067799582,
+              "dev_utility": 0.2817649667405771,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.29774912215341,
+              "dev_utility": 0.2842977510294591,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.276701590292525,
+              "dev_utility": 0.2850630345264496,
+              "threshold": 0.55
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.276701590292525,
+            "dev_utility": 0.2850630345264496,
+            "threshold": 0.55,
+            "utility": 0.2850630345264496
+          },
+          "test": {
+            "A": {
+              "utility": 0.29857731853812547,
+              "threshold": 0.55,
+              "auprc": 0.08051373060153191,
+              "auroc": 0.7313722300184896,
+              "hour_sensitivity": 0.436399217221135,
+              "fp_per_100_nonseptic_hours": 6.85621651005669,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2107725062096893,
+              "threshold": 0.55,
+              "auprc": 0.052096628386178664,
+              "auroc": 0.7028485530988833,
+              "hour_sensitivity": 0.3285356695869837,
+              "fp_per_100_nonseptic_hours": 4.081160537857246,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2653214011842567,
+            "threshold": 0.55,
+            "auprc": 0.06705555133167716,
+            "auroc": 0.7256257880429412,
+            "hour_sensitivity": 0.3948952564411269,
+            "fp_per_100_nonseptic_hours": 5.46379636391776,
+            "patients": 6048
+          },
+          "minutes": 1.93
+        }
+      },
+      "correlation": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 98,
+          "best_epoch": 10,
+          "threshold": 0.67,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4867217851002583,
+              "dev_utility": 0.0708039277795409,
+              "threshold": 0.38
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3725875960760294,
+              "dev_utility": 0.19194044979411,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3199736214375304,
+              "dev_utility": 0.21698321191004208,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3122603693797996,
+              "dev_utility": 0.23918530250237655,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2950008414559944,
+              "dev_utility": 0.25095597085841,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2966789728166936,
+              "dev_utility": 0.26963699714919265,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3085657367997503,
+              "dev_utility": 0.27803611023123265,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.287497383253687,
+              "dev_utility": 0.27853785239151135,
+              "threshold": 0.645
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3055072330987902,
+              "dev_utility": 0.28132530883750456,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.288953268895104,
+              "dev_utility": 0.2850072853975297,
+              "threshold": 0.67
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.288953268895104,
+            "dev_utility": 0.2850072853975297,
+            "threshold": 0.67,
+            "utility": 0.2850072853975297
+          },
+          "test": {
+            "A": {
+              "utility": 0.29273007227934483,
+              "threshold": 0.67,
+              "auprc": 0.08002894034084615,
+              "auroc": 0.7350211809831313,
+              "hour_sensitivity": 0.45401174168297453,
+              "fp_per_100_nonseptic_hours": 8.580220548264347,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2008286543238224,
+              "threshold": 0.67,
+              "auprc": 0.053991506274631694,
+              "auroc": 0.7114206694484313,
+              "hour_sensitivity": 0.32102628285356694,
+              "fp_per_100_nonseptic_hours": 4.092727360354716,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.25792257279059005,
+            "threshold": 0.67,
+            "auprc": 0.06793916824749442,
+            "auroc": 0.7314293535037496,
+            "hour_sensitivity": 0.402841319528052,
+            "fp_per_100_nonseptic_hours": 6.328562930146401,
+            "patients": 6048
+          },
+          "minutes": 1.9
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 98,
+          "best_epoch": 9,
+          "threshold": 0.46,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4211274351715208,
+              "dev_utility": 0.14449920810896705,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3349154359682742,
+              "dev_utility": 0.20177636997149273,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3056457348317747,
+              "dev_utility": 0.23503072537218866,
+              "threshold": 0.365
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.322986885814503,
+              "dev_utility": 0.2450731707317077,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.280309396336429,
+              "dev_utility": 0.2604231865695286,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3389870128164167,
+              "dev_utility": 0.2641000950269249,
+              "threshold": 0.655
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2866314250366382,
+              "dev_utility": 0.27333797909407703,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.271794321730881,
+              "dev_utility": 0.27342286981311453,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2787817055918993,
+              "dev_utility": 0.2774418751979732,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.320298808721728,
+              "dev_utility": 0.2759366487171368,
+              "threshold": 0.645
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.2787817055918993,
+            "dev_utility": 0.2774418751979732,
+            "threshold": 0.46,
+            "utility": 0.2774418751979732
+          },
+          "test": {
+            "A": {
+              "utility": 0.28545250941667544,
+              "threshold": 0.46,
+              "auprc": 0.07594005196667063,
+              "auroc": 0.7289701617923231,
+              "hour_sensitivity": 0.4414872798434442,
+              "fp_per_100_nonseptic_hours": 8.182224120524968,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.17855309023356805,
+              "threshold": 0.46,
+              "auprc": 0.05643200864411792,
+              "auroc": 0.7078838896583894,
+              "hour_sensitivity": 0.2665832290362954,
+              "fp_per_100_nonseptic_hours": 2.7770013012675308,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24496454349252592,
+            "threshold": 0.46,
+            "auprc": 0.06684366465215627,
+            "auroc": 0.7265675372544594,
+            "hour_sensitivity": 0.374187334457019,
+            "fp_per_100_nonseptic_hours": 5.470083816580496,
+            "patients": 6048
+          },
+          "minutes": 1.94
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 98,
+          "best_epoch": 9,
+          "threshold": 0.545,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3823225853479266,
+              "dev_utility": 0.23083687044662793,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3156770566149896,
+              "dev_utility": 0.2537573645866337,
+              "threshold": 0.38
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3152736480939313,
+              "dev_utility": 0.27473930947101716,
+              "threshold": 0.63
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2666211025157157,
+              "dev_utility": 0.2744276211593288,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2882156400940619,
+              "dev_utility": 0.2734596135571749,
+              "threshold": 0.655
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2870071172139224,
+              "dev_utility": 0.2823832752613246,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2759382768950764,
+              "dev_utility": 0.27853531834019724,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3119334088422028,
+              "dev_utility": 0.2834589800443463,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2984574800296853,
+              "dev_utility": 0.2860829901805521,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2873893118604518,
+              "dev_utility": 0.2849528032942675,
+              "threshold": 0.545
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.2984574800296853,
+            "dev_utility": 0.2860829901805521,
+            "threshold": 0.545,
+            "utility": 0.2860829901805521
+          },
+          "test": {
+            "A": {
+              "utility": 0.31085080932505366,
+              "threshold": 0.545,
+              "auprc": 0.07942638661949017,
+              "auroc": 0.7305984302597596,
+              "hour_sensitivity": 0.5111545988258317,
+              "fp_per_100_nonseptic_hours": 11.146812145686107,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.21223360955144138,
+              "threshold": 0.545,
+              "auprc": 0.05216369089229451,
+              "auroc": 0.698268475032882,
+              "hour_sensitivity": 0.344180225281602,
+              "fp_per_100_nonseptic_hours": 4.549616849004772,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2734997193520596,
+            "threshold": 0.545,
+            "auprc": 0.06673560025749965,
+            "auroc": 0.7239056339756057,
+            "hour_sensitivity": 0.44690585119190945,
+            "fp_per_100_nonseptic_hours": 7.8365842687934375,
+            "patients": 6048
+          },
+          "minutes": 1.93
+        }
+      },
+      "hybrid": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 115,
+          "best_epoch": 10,
+          "threshold": 0.6900000000000001,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4805804536010012,
+              "dev_utility": 0.08138105796642676,
+              "threshold": 0.37
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.363165212486494,
+              "dev_utility": 0.1892416851441252,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3204376580626394,
+              "dev_utility": 0.20999809946151463,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.318174082475703,
+              "dev_utility": 0.23516122901488812,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3041837757228263,
+              "dev_utility": 0.24325625593918326,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3016699375781342,
+              "dev_utility": 0.26765917009819457,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.311706063602216,
+              "dev_utility": 0.27802470700031734,
+              "threshold": 0.615
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2945908677300568,
+              "dev_utility": 0.2774292049414007,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3055285613810896,
+              "dev_utility": 0.2805980361102324,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2934049129680667,
+              "dev_utility": 0.2871726322458034,
+              "threshold": 0.6900000000000001
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.2934049129680667,
+            "dev_utility": 0.2871726322458034,
+            "threshold": 0.6900000000000001,
+            "utility": 0.2871726322458034
+          },
+          "test": {
+            "A": {
+              "utility": 0.2815013234246161,
+              "threshold": 0.6900000000000001,
+              "auprc": 0.07971766895932966,
+              "auroc": 0.7354470887447786,
+              "hour_sensitivity": 0.4344422700587084,
+              "fp_per_100_nonseptic_hours": 8.141453754756542,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.19835938967626113,
+              "threshold": 0.6900000000000001,
+              "auprc": 0.0565668956547271,
+              "auroc": 0.7119789784165601,
+              "hour_sensitivity": 0.30350438047559447,
+              "fp_per_100_nonseptic_hours": 3.520169646729963,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2500114630849146,
+            "threshold": 0.6900000000000001,
+            "auprc": 0.0679896017112542,
+            "auroc": 0.7319492394741802,
+            "hour_sensitivity": 0.3840597158680472,
+            "fp_per_100_nonseptic_hours": 5.822664815898549,
+            "patients": 6048
+          },
+          "minutes": 1.93
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 115,
+          "best_epoch": 7,
+          "threshold": 0.45,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4114891152458247,
+              "dev_utility": 0.14533164396579196,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3301708306716427,
+              "dev_utility": 0.19979474184352314,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.300759813617289,
+              "dev_utility": 0.23636617041495162,
+              "threshold": 0.365
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3166431845093312,
+              "dev_utility": 0.24668736141906908,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2767115063329604,
+              "dev_utility": 0.277562242635414,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3325209868886552,
+              "dev_utility": 0.2631029458346535,
+              "threshold": 0.635
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2876096237464734,
+              "dev_utility": 0.2845752296484005,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2741760288764303,
+              "dev_utility": 0.28057142857142886,
+              "threshold": 0.425
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.28735649808999,
+              "dev_utility": 0.28333987963256324,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.322775865497344,
+              "dev_utility": 0.2836490338929367,
+              "threshold": 0.5750000000000001
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 7,
+            "train_loss": 1.2876096237464734,
+            "dev_utility": 0.2845752296484005,
+            "threshold": 0.45,
+            "utility": 0.2845752296484005
+          },
+          "test": {
+            "A": {
+              "utility": 0.3032373002137844,
+              "threshold": 0.45,
+              "auprc": 0.07641459997932984,
+              "auroc": 0.7312652058691018,
+              "hour_sensitivity": 0.5221135029354207,
+              "fp_per_100_nonseptic_hours": 12.9814786052652,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.19413888830908616,
+              "threshold": 0.45,
+              "auprc": 0.05789206304393233,
+              "auroc": 0.7128388340290792,
+              "hour_sensitivity": 0.3122653316645807,
+              "fp_per_100_nonseptic_hours": 4.127427827847125,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2619164696860707,
+            "threshold": 0.45,
+            "auprc": 0.06724367316624329,
+            "auroc": 0.7298530034992713,
+            "hour_sensitivity": 0.44136768601011317,
+            "fp_per_100_nonseptic_hours": 8.538844366200589,
+            "patients": 6048
+          },
+          "minutes": 1.94
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 115,
+          "best_epoch": 6,
+          "threshold": 0.5700000000000001,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3792439737167572,
+              "dev_utility": 0.23010959771935505,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3165151180608907,
+              "dev_utility": 0.25515869496357346,
+              "threshold": 0.38
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.314513271481778,
+              "dev_utility": 0.27894076655052336,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2647293173625778,
+              "dev_utility": 0.2769046563192907,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.286782606398291,
+              "dev_utility": 0.2787228381374726,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2899208054928912,
+              "dev_utility": 0.2861678808995886,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.278184722953086,
+              "dev_utility": 0.27800823566677324,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3155215415475574,
+              "dev_utility": 0.28355780804561354,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3031749357210602,
+              "dev_utility": 0.2858612606905293,
+              "threshold": 0.625
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2892769777196584,
+              "dev_utility": 0.2845448210326263,
+              "threshold": 0.635
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 6,
+            "train_loss": 1.2899208054928912,
+            "dev_utility": 0.2861678808995886,
+            "threshold": 0.5700000000000001,
+            "utility": 0.2861678808995886
+          },
+          "test": {
+            "A": {
+              "utility": 0.2834330143540675,
+              "threshold": 0.5700000000000001,
+              "auprc": 0.07719783545784202,
+              "auroc": 0.7310006275952784,
+              "hour_sensitivity": 0.42113502935420744,
+              "fp_per_100_nonseptic_hours": 7.1396676244466875,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.16984908889770178,
+              "threshold": 0.5700000000000001,
+              "auprc": 0.057842827511738075,
+              "auroc": 0.7151272958157672,
+              "hour_sensitivity": 0.2528160200250313,
+              "fp_per_100_nonseptic_hours": 2.6034989638054844,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24041330350296142,
+            "threshold": 0.5700000000000001,
+            "auprc": 0.06743271784081263,
+            "auroc": 0.7307664118602016,
+            "hour_sensitivity": 0.35636888995906574,
+            "fp_per_100_nonseptic_hours": 4.863586459728865,
+            "patients": 6048
+          },
+          "minutes": 1.94
+        }
+      },
+      "fully_connected": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 561,
+          "best_epoch": 10,
+          "threshold": 0.735,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4883299092142461,
+              "dev_utility": 0.05336585365854076,
+              "threshold": 0.385
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3799785879255702,
+              "dev_utility": 0.15691732657586527,
+              "threshold": 0.48
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3313495096360168,
+              "dev_utility": 0.15176940133037858,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3290816491069308,
+              "dev_utility": 0.16793411466582314,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3152254149725149,
+              "dev_utility": 0.1681393728223011,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3119852160451149,
+              "dev_utility": 0.18852201457079584,
+              "threshold": 0.655
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3215745277167783,
+              "dev_utility": 0.22729173265758731,
+              "threshold": 0.7000000000000001
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3045991095343052,
+              "dev_utility": 0.23197212543554122,
+              "threshold": 0.6950000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3257614048845063,
+              "dev_utility": 0.23692746278112212,
+              "threshold": 0.715
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3113341550494673,
+              "dev_utility": 0.2421095977193545,
+              "threshold": 0.735
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3113341550494673,
+            "dev_utility": 0.2421095977193545,
+            "threshold": 0.735,
+            "utility": 0.2421095977193545
+          },
+          "test": {
+            "A": {
+              "utility": 0.25678636872645905,
+              "threshold": 0.735,
+              "auprc": 0.07689938180619527,
+              "auroc": 0.7178491038062914,
+              "hour_sensitivity": 0.47788649706457925,
+              "fp_per_100_nonseptic_hours": 13.676516269317387,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.11383247406541641,
+              "threshold": 0.735,
+              "auprc": 0.04989274325979149,
+              "auroc": 0.6926180792911928,
+              "hour_sensitivity": 0.3723404255319149,
+              "fp_per_100_nonseptic_hours": 10.803412212636754,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.20264283399081412,
+            "threshold": 0.735,
+            "auprc": 0.06340175760593253,
+            "auroc": 0.7120310335115791,
+            "hour_sensitivity": 0.43727425957139415,
+            "fp_per_100_nonseptic_hours": 12.234899231479824,
+            "patients": 6048
+          },
+          "minutes": 1.91
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 561,
+          "best_epoch": 8,
+          "threshold": 0.485,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4304430750926564,
+              "dev_utility": 0.1241267025657302,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3373586517746978,
+              "dev_utility": 0.17545264491606125,
+              "threshold": 0.43
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3048299890194937,
+              "dev_utility": 0.160310421286032,
+              "threshold": 0.42
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3250015271401838,
+              "dev_utility": 0.1562065251821362,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2945012757313377,
+              "dev_utility": 0.1825061767500811,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3453904263558172,
+              "dev_utility": 0.18380234399746648,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2994109478589808,
+              "dev_utility": 0.1906113398796338,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2865559271512168,
+              "dev_utility": 0.2017611656636059,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.292345642259894,
+              "dev_utility": 0.19673107380424565,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.340305467312084,
+              "dev_utility": 0.20122901488755268,
+              "threshold": 0.77
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 8,
+            "train_loss": 1.2865559271512168,
+            "dev_utility": 0.2017611656636059,
+            "threshold": 0.485,
+            "utility": 0.2017611656636059
+          },
+          "test": {
+            "A": {
+              "utility": 0.24386261834470224,
+              "threshold": 0.485,
+              "auprc": 0.07099363297292119,
+              "auroc": 0.7035067590697511,
+              "hour_sensitivity": 0.5416829745596868,
+              "fp_per_100_nonseptic_hours": 19.552302554942923,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.07353524389989602,
+              "threshold": 0.485,
+              "auprc": 0.046766698483696176,
+              "auroc": 0.6892374273795112,
+              "hour_sensitivity": 0.4311639549436796,
+              "fp_per_100_nonseptic_hours": 15.49279483348595,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.1793514265611527,
+            "threshold": 0.485,
+            "auprc": 0.0607416653540428,
+            "auroc": 0.7027498868417332,
+            "hour_sensitivity": 0.4991572357332049,
+            "fp_per_100_nonseptic_hours": 17.51539216776858,
+            "patients": 6048
+          },
+          "minutes": 1.93
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 561,
+          "best_epoch": 2,
+          "threshold": 0.365,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3864886402264887,
+              "dev_utility": 0.23215711118150292,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3159408478423238,
+              "dev_utility": 0.25333417801710567,
+              "threshold": 0.365
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3210464950877594,
+              "dev_utility": 0.25259930313588946,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2703213644632463,
+              "dev_utility": 0.20619195438707735,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2947542490481538,
+              "dev_utility": 0.18552169781438219,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.299820011061029,
+              "dev_utility": 0.20020399113082074,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2894344100434798,
+              "dev_utility": 0.2064745011086486,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3311299781771195,
+              "dev_utility": 0.2003167564143189,
+              "threshold": 0.6
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3140267521573246,
+              "dev_utility": 0.2133519163763073,
+              "threshold": 0.6900000000000001
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3078829732342103,
+              "dev_utility": 0.23208235666772345,
+              "threshold": 0.655
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 2,
+            "train_loss": 1.3159408478423238,
+            "dev_utility": 0.25333417801710567,
+            "threshold": 0.365,
+            "utility": 0.25333417801710567
+          },
+          "test": {
+            "A": {
+              "utility": 0.2748511147307348,
+              "threshold": 0.365,
+              "auprc": 0.06716575662049398,
+              "auroc": 0.7057861414452007,
+              "hour_sensitivity": 0.4774951076320939,
+              "fp_per_100_nonseptic_hours": 12.194222256736818,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.18326827944645072,
+              "threshold": 0.365,
+              "auprc": 0.05244960397208275,
+              "auroc": 0.7033834067980854,
+              "hour_sensitivity": 0.30350438047559447,
+              "fp_per_100_nonseptic_hours": 4.3443057496746835,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24016427786517974,
+            "threshold": 0.365,
+            "auprc": 0.06010077896282897,
+            "auroc": 0.7103317248108212,
+            "hour_sensitivity": 0.41054659282446426,
+            "fp_per_100_nonseptic_hours": 8.255425346172634,
+            "patients": 6048
+          },
+          "minutes": 1.95
+        }
+      }
+    },
+    "B_to_A": {
+      "self": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 0,
+          "best_epoch": 7,
+          "threshold": 0.4,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4437148583514974,
+              "dev_utility": 0.08665311102074778,
+              "threshold": 0.41500000000000004
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3808645746235002,
+              "dev_utility": 0.17003456689711438,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3709953673821107,
+              "dev_utility": 0.23270841805612122,
+              "threshold": 0.315
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3373415712018912,
+              "dev_utility": 0.2832208214721431,
+              "threshold": 0.395
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2974820637997873,
+              "dev_utility": 0.30098007320048836,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3106709242796686,
+              "dev_utility": 0.2991093940626267,
+              "threshold": 0.34
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3552024425817837,
+              "dev_utility": 0.31654331028873545,
+              "threshold": 0.4
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.286529764552847,
+              "dev_utility": 0.312834485563237,
+              "threshold": 0.445
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3196884778995248,
+              "dev_utility": 0.3101098007320049,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3079990462104547,
+              "dev_utility": 0.31493086620577454,
+              "threshold": 0.335
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 7,
+            "train_loss": 1.3552024425817837,
+            "dev_utility": 0.31654331028873545,
+            "threshold": 0.4,
+            "utility": 0.31654331028873545
+          },
+          "test": {
+            "A": {
+              "utility": 0.2117543011300015,
+              "threshold": 0.4,
+              "auprc": 0.058348827625725366,
+              "auroc": 0.6908932111042052,
+              "hour_sensitivity": 0.6410958904109589,
+              "fp_per_100_nonseptic_hours": 29.500271802438455,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2533511448788327,
+              "threshold": 0.4,
+              "auprc": 0.05899486828391706,
+              "auroc": 0.728398293662486,
+              "hour_sensitivity": 0.5156445556946183,
+              "fp_per_100_nonseptic_hours": 10.171092582775074,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2275090321203557,
+            "threshold": 0.4,
+            "auprc": 0.0576296388421841,
+            "auroc": 0.7144893015748552,
+            "hour_sensitivity": 0.5928244642427161,
+            "fp_per_100_nonseptic_hours": 19.80160668598043,
+            "patients": 6048
+          },
+          "minutes": 1.83
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 0,
+          "best_epoch": 8,
+          "threshold": 0.335,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4603333932959655,
+              "dev_utility": 0.09828182187881855,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.427425939762118,
+              "dev_utility": 0.2007116714111445,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.330029585594069,
+              "dev_utility": 0.264615697437983,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3246505788252878,
+              "dev_utility": 0.2923078487189915,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.317744858421863,
+              "dev_utility": 0.29959333062220445,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.305040355358237,
+              "dev_utility": 0.3073647824318831,
+              "threshold": 0.37
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3044704089658126,
+              "dev_utility": 0.3119926799512001,
+              "threshold": 0.495
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2711644097792232,
+              "dev_utility": 0.31318422122814155,
+              "threshold": 0.335
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3179117607655915,
+              "dev_utility": 0.30860512403416024,
+              "threshold": 0.375
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2923352093076532,
+              "dev_utility": 0.3109821065473772,
+              "threshold": 0.54
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 8,
+            "train_loss": 1.2711644097792232,
+            "dev_utility": 0.31318422122814155,
+            "threshold": 0.335,
+            "utility": 0.31318422122814155
+          },
+          "test": {
+            "A": {
+              "utility": 0.20573653669958317,
+              "threshold": 0.335,
+              "auprc": 0.05729451745917323,
+              "auroc": 0.6846884434360133,
+              "hour_sensitivity": 0.6070450097847359,
+              "fp_per_100_nonseptic_hours": 27.504465325774635,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.263568431818656,
+              "threshold": 0.335,
+              "auprc": 0.059625495922876574,
+              "auroc": 0.7251832693335454,
+              "hour_sensitivity": 0.49687108886107634,
+              "fp_per_100_nonseptic_hours": 8.949828907417224,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.22764026467867898,
+            "threshold": 0.335,
+            "auprc": 0.056925704649514214,
+            "auroc": 0.7096697332693779,
+            "hour_sensitivity": 0.5646520587527089,
+            "fp_per_100_nonseptic_hours": 18.194437055344093,
+            "patients": 6048
+          },
+          "minutes": 1.84
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 0,
+          "best_epoch": 9,
+          "threshold": 0.45,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3723476646081054,
+              "dev_utility": 0.19543310288735408,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.337622437416479,
+              "dev_utility": 0.2591398942659624,
+              "threshold": 0.34500000000000003
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3276858569898473,
+              "dev_utility": 0.3019174461163076,
+              "threshold": 0.4
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2982778237659138,
+              "dev_utility": 0.30763928426189496,
+              "threshold": 0.38
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.340477515304987,
+              "dev_utility": 0.3127836518910129,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2964568876112508,
+              "dev_utility": 0.310813338755592,
+              "threshold": 0.5
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2794315173512727,
+              "dev_utility": 0.3158153721024806,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.318254725838716,
+              "dev_utility": 0.3143737291581942,
+              "threshold": 0.465
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2691513729200024,
+              "dev_utility": 0.3173566490443269,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3138475596014463,
+              "dev_utility": 0.3154859699064661,
+              "threshold": 0.45
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.2691513729200024,
+            "dev_utility": 0.3173566490443269,
+            "threshold": 0.45,
+            "utility": 0.3173566490443269
+          },
+          "test": {
+            "A": {
+              "utility": 0.23120100783874553,
+              "threshold": 0.45,
+              "auprc": 0.06742892378286473,
+              "auroc": 0.6956985303018421,
+              "hour_sensitivity": 0.5628180039138944,
+              "fp_per_100_nonseptic_hours": 21.588879397375166,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2734162683420647,
+              "threshold": 0.45,
+              "auprc": 0.05959302084027432,
+              "auroc": 0.7230030857848776,
+              "hour_sensitivity": 0.4618272841051314,
+              "fp_per_100_nonseptic_hours": 6.780085787266856,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24718996308096186,
+            "threshold": 0.45,
+            "auprc": 0.0634221767313098,
+            "auroc": 0.7148406613411323,
+            "hour_sensitivity": 0.5239585841560318,
+            "fp_per_100_nonseptic_hours": 14.158376096072276,
+            "patients": 6048
+          },
+          "minutes": 1.85
+        }
+      },
+      "clinical": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 47,
+          "best_epoch": 9,
+          "threshold": 0.5750000000000001,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4319900458814665,
+              "dev_utility": 0.0902114680764578,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.347319317973456,
+              "dev_utility": 0.19173851159007824,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3418904575203094,
+              "dev_utility": 0.24731394875965937,
+              "threshold": 0.37
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3049500948258872,
+              "dev_utility": 0.2540727938186263,
+              "threshold": 0.455
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.259387043841265,
+              "dev_utility": 0.28013420089467267,
+              "threshold": 0.585
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2939546409291292,
+              "dev_utility": 0.2965229768198455,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.334015430393886,
+              "dev_utility": 0.30597600650670986,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2777451990577722,
+              "dev_utility": 0.3037067913786094,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3045609520452368,
+              "dev_utility": 0.3167202114680765,
+              "threshold": 0.5750000000000001
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3100655653164663,
+              "dev_utility": 0.3156344042293619,
+              "threshold": 0.44
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.3045609520452368,
+            "dev_utility": 0.3167202114680765,
+            "threshold": 0.5750000000000001,
+            "utility": 0.3167202114680765
+          },
+          "test": {
+            "A": {
+              "utility": 0.2535134378499453,
+              "threshold": 0.5750000000000001,
+              "auprc": 0.06812954754911335,
+              "auroc": 0.7119520804094527,
+              "hour_sensitivity": 0.6230919765166341,
+              "fp_per_100_nonseptic_hours": 25.050477595713286,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2816422801561293,
+              "threshold": 0.5750000000000001,
+              "auprc": 0.06844899614340484,
+              "auroc": 0.7568870042238321,
+              "hour_sensitivity": 0.4981226533166458,
+              "fp_per_100_nonseptic_hours": 8.135331823220396,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2641671871170762,
+            "threshold": 0.5750000000000001,
+            "auprc": 0.06750104841681757,
+            "auroc": 0.7383325720912328,
+            "hour_sensitivity": 0.5750060197447628,
+            "fp_per_100_nonseptic_hours": 16.56308491446646,
+            "patients": 6048
+          },
+          "minutes": 1.87
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 47,
+          "best_epoch": 7,
+          "threshold": 0.62,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4400151043176326,
+              "dev_utility": 0.10260268401789735,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.4065955213538772,
+              "dev_utility": 0.19845872305815426,
+              "threshold": 0.65
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.297975413997704,
+              "dev_utility": 0.24056730378202593,
+              "threshold": 0.595
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.350673438458961,
+              "dev_utility": 0.2862627084180561,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3178305983663448,
+              "dev_utility": 0.26777348515656807,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.296496157211279,
+              "dev_utility": 0.2933875559170394,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.294516503481744,
+              "dev_utility": 0.30947539650264305,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2723431472251987,
+              "dev_utility": 0.29800528670191145,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3207848398089657,
+              "dev_utility": 0.3050915006100044,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2643957955446938,
+              "dev_utility": 0.2998698657991056,
+              "threshold": 0.725
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 7,
+            "train_loss": 1.294516503481744,
+            "dev_utility": 0.30947539650264305,
+            "threshold": 0.62,
+            "utility": 0.30947539650264305
+          },
+          "test": {
+            "A": {
+              "utility": 0.22925531914893738,
+              "threshold": 0.62,
+              "auprc": 0.061029729962766954,
+              "auroc": 0.7029147706499548,
+              "hour_sensitivity": 0.6657534246575343,
+              "fp_per_100_nonseptic_hours": 30.133183194843518,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2725604792418963,
+              "threshold": 0.62,
+              "auprc": 0.06793809246411107,
+              "auroc": 0.7545856959609942,
+              "hour_sensitivity": 0.49436795994993743,
+              "fp_per_100_nonseptic_hours": 8.449563834401658,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24565707193283545,
+            "threshold": 0.62,
+            "auprc": 0.061701553036475024,
+            "auroc": 0.7322837222881589,
+            "hour_sensitivity": 0.5998073681675897,
+            "fp_per_100_nonseptic_hours": 19.253147353707906,
+            "patients": 6048
+          },
+          "minutes": 1.86
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 47,
+          "best_epoch": 9,
+          "threshold": 0.56,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.366812674121495,
+              "dev_utility": 0.18884709231395103,
+              "threshold": 0.515
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3094145365138257,
+              "dev_utility": 0.26641114274095234,
+              "threshold": 0.435
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.2878609085257218,
+              "dev_utility": 0.2866754778365196,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2685310870740996,
+              "dev_utility": 0.3045831638877595,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3124082230932215,
+              "dev_utility": 0.302903619357462,
+              "threshold": 0.645
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2860699758602103,
+              "dev_utility": 0.30467873119154154,
+              "threshold": 0.615
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.270159641026441,
+              "dev_utility": 0.3198718991459942,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3030860063288905,
+              "dev_utility": 0.32247458316388766,
+              "threshold": 0.5650000000000001
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2590508692541913,
+              "dev_utility": 0.32513013420089476,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.289296197314356,
+              "dev_utility": 0.3223098820658804,
+              "threshold": 0.465
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.2590508692541913,
+            "dev_utility": 0.32513013420089476,
+            "threshold": 0.56,
+            "utility": 0.32513013420089476
+          },
+          "test": {
+            "A": {
+              "utility": 0.2708083070345119,
+              "threshold": 0.56,
+              "auprc": 0.07184187004727187,
+              "auroc": 0.7158885495230517,
+              "hour_sensitivity": 0.5835616438356165,
+              "fp_per_100_nonseptic_hours": 20.360914809350003,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.29073451752280377,
+              "threshold": 0.56,
+              "auprc": 0.06793125103830948,
+              "auroc": 0.7544984541760009,
+              "hour_sensitivity": 0.46808510638297873,
+              "fp_per_100_nonseptic_hours": 6.378138705479782,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.27835532401002666,
+            "threshold": 0.56,
+            "auprc": 0.0696092351114417,
+            "auroc": 0.7393325471831792,
+            "hour_sensitivity": 0.5391283409583434,
+            "fp_per_100_nonseptic_hours": 13.344876451555177,
+            "patients": 6048
+          },
+          "minutes": 1.88
+        }
+      },
+      "correlation": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 86,
+          "best_epoch": 10,
+          "threshold": 0.52,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.415803293123803,
+              "dev_utility": 0.12579097193981686,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3479508519871781,
+              "dev_utility": 0.19513216754778479,
+              "threshold": 0.52
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3488222651725623,
+              "dev_utility": 0.25026433509556756,
+              "threshold": 0.34500000000000003
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.313995242539826,
+              "dev_utility": 0.27999593330622186,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.2842440317843211,
+              "dev_utility": 0.30037616917446097,
+              "threshold": 0.63
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3045299916411488,
+              "dev_utility": 0.3104880032533548,
+              "threshold": 0.49
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3464225840489348,
+              "dev_utility": 0.32872102480683224,
+              "threshold": 0.5700000000000001
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2881065090405714,
+              "dev_utility": 0.3225579503863357,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3027529491130827,
+              "dev_utility": 0.3342761285075232,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.320852057501942,
+              "dev_utility": 0.3348393655957708,
+              "threshold": 0.52
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.320852057501942,
+            "dev_utility": 0.3348393655957708,
+            "threshold": 0.52,
+            "utility": 0.3348393655957708
+          },
+          "test": {
+            "A": {
+              "utility": 0.2544780107910015,
+              "threshold": 0.52,
+              "auprc": 0.06578501754458597,
+              "auroc": 0.7085784348652318,
+              "hour_sensitivity": 0.6234833659491194,
+              "fp_per_100_nonseptic_hours": 24.82429913799798,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2627126427184873,
+              "threshold": 0.52,
+              "auprc": 0.06652794576098228,
+              "auroc": 0.7438063794497044,
+              "hour_sensitivity": 0.47434292866082606,
+              "fp_per_100_nonseptic_hours": 7.8596558870307005,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2575968630675225,
+            "threshold": 0.52,
+            "auprc": 0.06498358299161548,
+            "auroc": 0.7301049669961336,
+            "hour_sensitivity": 0.5660967974957862,
+            "fp_per_100_nonseptic_hours": 16.312070458161838,
+            "patients": 6048
+          },
+          "minutes": 1.86
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 86,
+          "best_epoch": 9,
+          "threshold": 0.48,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4415841990536635,
+              "dev_utility": 0.10515860105734529,
+              "threshold": 0.53
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.4105685554516643,
+              "dev_utility": 0.17884302562017235,
+              "threshold": 0.665
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3048397236164453,
+              "dev_utility": 0.23716958113054154,
+              "threshold": 0.605
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3242535706415464,
+              "dev_utility": 0.2989467263115088,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.322052318692114,
+              "dev_utility": 0.2883387555917037,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.300012580743014,
+              "dev_utility": 0.32543716958113056,
+              "threshold": 0.47000000000000003
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.301091236343092,
+              "dev_utility": 0.3292639284261897,
+              "threshold": 0.63
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2720411884984446,
+              "dev_utility": 0.3311488409922732,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3281188389002057,
+              "dev_utility": 0.3353985359902397,
+              "threshold": 0.48
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.2740098812008371,
+              "dev_utility": 0.32382879219194816,
+              "threshold": 0.7000000000000001
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.3281188389002057,
+            "dev_utility": 0.3353985359902397,
+            "threshold": 0.48,
+            "utility": 0.3353985359902397
+          },
+          "test": {
+            "A": {
+              "utility": 0.23265804743968319,
+              "threshold": 0.48,
+              "auprc": 0.06579642804001078,
+              "auroc": 0.7038794247860378,
+              "hour_sensitivity": 0.6219178082191781,
+              "fp_per_100_nonseptic_hours": 26.543449561233206,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2612515393767347,
+              "threshold": 0.48,
+              "auprc": 0.06673293961560467,
+              "auroc": 0.7458993713731555,
+              "hour_sensitivity": 0.46057571964956195,
+              "fp_per_100_nonseptic_hours": 7.378668851510916,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.24348778193259835,
+            "threshold": 0.48,
+            "auprc": 0.06480073042114956,
+            "auroc": 0.7284108190772628,
+            "hour_sensitivity": 0.5598362629424513,
+            "fp_per_100_nonseptic_hours": 16.927273518700336,
+            "patients": 6048
+          },
+          "minutes": 1.86
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 86,
+          "best_epoch": 10,
+          "threshold": 0.49,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3566116685348824,
+              "dev_utility": 0.22395282635217748,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3165588263469,
+              "dev_utility": 0.27900366002440014,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.307443600505022,
+              "dev_utility": 0.30316998779991916,
+              "threshold": 0.48
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2959719815214563,
+              "dev_utility": 0.3265636437576251,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3318122784924007,
+              "dev_utility": 0.3141785278568523,
+              "threshold": 0.685
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2994617781903064,
+              "dev_utility": 0.3110939406262708,
+              "threshold": 0.675
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2907342918189513,
+              "dev_utility": 0.33328385522570164,
+              "threshold": 0.655
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3322821122976676,
+              "dev_utility": 0.3410309068727126,
+              "threshold": 0.555
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2737163702124081,
+              "dev_utility": 0.34605124034160223,
+              "threshold": 0.555
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3107745180821604,
+              "dev_utility": 0.3479625864172427,
+              "threshold": 0.49
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3107745180821604,
+            "dev_utility": 0.3479625864172427,
+            "threshold": 0.49,
+            "utility": 0.3479625864172427
+          },
+          "test": {
+            "A": {
+              "utility": 0.2477094573959086,
+              "threshold": 0.49,
+              "auprc": 0.072096177883264,
+              "auroc": 0.7115500008437364,
+              "hour_sensitivity": 0.6191780821917808,
+              "fp_per_100_nonseptic_hours": 24.810709016075172,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2677743221524137,
+              "threshold": 0.49,
+              "auprc": 0.06602760143970937,
+              "auroc": 0.742064976907888,
+              "hour_sensitivity": 0.4693366708385482,
+              "fp_per_100_nonseptic_hours": 7.375777145886548,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2553089894302464,
+            "threshold": 0.49,
+            "auprc": 0.06877262743404038,
+            "auroc": 0.730984361807047,
+            "hour_sensitivity": 0.5615217914760414,
+            "fp_per_100_nonseptic_hours": 16.062506952471693,
+            "patients": 6048
+          },
+          "minutes": 1.88
+        }
+      },
+      "hybrid": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 109,
+          "best_epoch": 10,
+          "threshold": 0.51,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4132766604894693,
+              "dev_utility": 0.11971939812932335,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3469579773680718,
+              "dev_utility": 0.1942537616917456,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3485989081800378,
+              "dev_utility": 0.23853802358682463,
+              "threshold": 0.35000000000000003
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3157012447766518,
+              "dev_utility": 0.264036193574624,
+              "threshold": 0.525
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.282816428584374,
+              "dev_utility": 0.27624237494916604,
+              "threshold": 0.625
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3131983560879312,
+              "dev_utility": 0.3052033346888979,
+              "threshold": 0.48
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3477211290483264,
+              "dev_utility": 0.3132574217161449,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2930486631048919,
+              "dev_utility": 0.30315372102480714,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3094074956831683,
+              "dev_utility": 0.31677104514030074,
+              "threshold": 0.625
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3288869391183453,
+              "dev_utility": 0.31752541683611224,
+              "threshold": 0.51
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3288869391183453,
+            "dev_utility": 0.31752541683611224,
+            "threshold": 0.51,
+            "utility": 0.31752541683611224
+          },
+          "test": {
+            "A": {
+              "utility": 0.25146594726661975,
+              "threshold": 0.51,
+              "auprc": 0.06475044640751888,
+              "auroc": 0.7090946165454762,
+              "hour_sensitivity": 0.6673189823874756,
+              "fp_per_100_nonseptic_hours": 28.41500349460278,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2763468241875225,
+              "threshold": 0.51,
+              "auprc": 0.06806264858114731,
+              "auroc": 0.7488799962788134,
+              "hour_sensitivity": 0.5006257822277848,
+              "fp_per_100_nonseptic_hours": 8.43606920815461,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.26088953538931137,
+            "threshold": 0.51,
+            "auprc": 0.0640459899972856,
+            "auroc": 0.7323111240965889,
+            "hour_sensitivity": 0.60317842523477,
+            "fp_per_100_nonseptic_hours": 18.390315388298568,
+            "patients": 6048
+          },
+          "minutes": 1.87
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 109,
+          "best_epoch": 8,
+          "threshold": 0.44,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4203262943580606,
+              "dev_utility": 0.135628304188698,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.4271640028373203,
+              "dev_utility": 0.19257218381455934,
+              "threshold": 0.65
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.304480711115719,
+              "dev_utility": 0.23158194387962622,
+              "threshold": 0.64
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3536574010565392,
+              "dev_utility": 0.2961305408702729,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3340435967425264,
+              "dev_utility": 0.27065880439202933,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3016568804992927,
+              "dev_utility": 0.3101504676697843,
+              "threshold": 0.47500000000000003
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.29989600156579,
+              "dev_utility": 0.31664497763318444,
+              "threshold": 0.63
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.281469947965331,
+              "dev_utility": 0.3176189507930051,
+              "threshold": 0.44
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3299608409424615,
+              "dev_utility": 0.3111285075233837,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.276346714174059,
+              "dev_utility": 0.30432696217974825,
+              "threshold": 0.72
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 8,
+            "train_loss": 1.281469947965331,
+            "dev_utility": 0.3176189507930051,
+            "threshold": 0.44,
+            "utility": 0.3176189507930051
+          },
+          "test": {
+            "A": {
+              "utility": 0.24607299195765106,
+              "threshold": 0.44,
+              "auprc": 0.062401523141235773,
+              "auroc": 0.7052969980292233,
+              "hour_sensitivity": 0.663013698630137,
+              "fp_per_100_nonseptic_hours": 28.657684243224352,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.2681208123734582,
+              "threshold": 0.44,
+              "auprc": 0.06720874636903505,
+              "auroc": 0.7478390164992001,
+              "hour_sensitivity": 0.4899874843554443,
+              "fp_per_100_nonseptic_hours": 8.505470143139428,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2544235649403533,
+            "threshold": 0.44,
+            "auprc": 0.06216419383456562,
+            "auroc": 0.7295161427967104,
+            "hour_sensitivity": 0.5964363111004093,
+            "fp_per_100_nonseptic_hours": 18.546050754252494,
+            "patients": 6048
+          },
+          "minutes": 1.9
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 109,
+          "best_epoch": 10,
+          "threshold": 0.455,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.355503642428891,
+              "dev_utility": 0.2137535583570575,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3135676308191089,
+              "dev_utility": 0.2713054087027251,
+              "threshold": 0.43
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3010947312007999,
+              "dev_utility": 0.2953131354209033,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.2870913545510334,
+              "dev_utility": 0.3142517283448558,
+              "threshold": 0.51
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3269050741055421,
+              "dev_utility": 0.3048454656364379,
+              "threshold": 0.675
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.2999271908385863,
+              "dev_utility": 0.3036030906872716,
+              "threshold": 0.6950000000000001
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.289402322629898,
+              "dev_utility": 0.32727328182187904,
+              "threshold": 0.645
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3275275953835237,
+              "dev_utility": 0.3295343635624239,
+              "threshold": 0.555
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2737078667828396,
+              "dev_utility": 0.3336234241561612,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3079978310366362,
+              "dev_utility": 0.33366409109394085,
+              "threshold": 0.455
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3079978310366362,
+            "dev_utility": 0.33366409109394085,
+            "threshold": 0.455,
+            "utility": 0.33366409109394085
+          },
+          "test": {
+            "A": {
+              "utility": 0.253118955512573,
+              "threshold": 0.455,
+              "auprc": 0.07089190876800855,
+              "auroc": 0.7142866463495812,
+              "hour_sensitivity": 0.6653620352250489,
+              "fp_per_100_nonseptic_hours": 28.115050089306514,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.27283808887682875,
+              "threshold": 0.455,
+              "auprc": 0.06837144352535816,
+              "auroc": 0.7479916248332271,
+              "hour_sensitivity": 0.49937421777221525,
+              "fp_per_100_nonseptic_hours": 8.427394091281508,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.2605875423936518,
+            "threshold": 0.455,
+            "auprc": 0.0686137226361341,
+            "auroc": 0.7350237488185699,
+            "hour_sensitivity": 0.6014928967011799,
+            "fp_per_100_nonseptic_hours": 18.23651462316394,
+            "patients": 6048
+          },
+          "minutes": 1.87
+        }
+      },
+      "fully_connected": {
+        "230": {
+          "parameters": 18184,
+          "undirected_edges": 561,
+          "best_epoch": 10,
+          "threshold": 0.52,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4333249129358412,
+              "dev_utility": 0.10946116307442354,
+              "threshold": 0.56
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.3669926910381254,
+              "dev_utility": 0.14033346888979487,
+              "threshold": 0.71
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3706074479370778,
+              "dev_utility": 0.18985563237088338,
+              "threshold": 0.39
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3341096633930714,
+              "dev_utility": 0.1911793411956095,
+              "threshold": 0.55
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.289513755695522,
+              "dev_utility": 0.20358479056527212,
+              "threshold": 0.65
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.3178624895098463,
+              "dev_utility": 0.23598617324115553,
+              "threshold": 0.54
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.3715822599916832,
+              "dev_utility": 0.25371899145994364,
+              "threshold": 0.59
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3020539297425637,
+              "dev_utility": 0.23120780805205463,
+              "threshold": 0.665
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.320057790031411,
+              "dev_utility": 0.2644570963806435,
+              "threshold": 0.65
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3502612040507047,
+              "dev_utility": 0.27695404636031024,
+              "threshold": 0.52
+            }
+          ],
+          "seed": 230,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3502612040507047,
+            "dev_utility": 0.27695404636031024,
+            "threshold": 0.52,
+            "utility": 0.27695404636031024
+          },
+          "test": {
+            "A": {
+              "utility": 0.21939962333299545,
+              "threshold": 0.52,
+              "auprc": 0.04510672714623087,
+              "auroc": 0.6844925754299183,
+              "hour_sensitivity": 0.6555772994129159,
+              "fp_per_100_nonseptic_hours": 30.151626931738758,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.23679475672629396,
+              "threshold": 0.52,
+              "auprc": 0.05323606477049541,
+              "auroc": 0.7438323009076535,
+              "hour_sensitivity": 0.5244055068836045,
+              "fp_per_100_nonseptic_hours": 11.49742156248494,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.22598799933593253,
+            "threshold": 0.52,
+            "auprc": 0.04546046469930262,
+            "auroc": 0.7180670195430852,
+            "hour_sensitivity": 0.6051047435588731,
+            "fp_per_100_nonseptic_hours": 20.79163865525897,
+            "patients": 6048
+          },
+          "minutes": 1.86
+        },
+        "231": {
+          "parameters": 18184,
+          "undirected_edges": 561,
+          "best_epoch": 9,
+          "threshold": 0.535,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.4379752134285484,
+              "dev_utility": 0.0918523790158639,
+              "threshold": 0.635
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.449788053892313,
+              "dev_utility": 0.10785888572590749,
+              "threshold": 0.775
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3211719117150593,
+              "dev_utility": 0.15355835705571486,
+              "threshold": 0.635
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.3625352146910814,
+              "dev_utility": 0.20181984546563758,
+              "threshold": 0.62
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3380458066338974,
+              "dev_utility": 0.1830744204961382,
+              "threshold": 0.6900000000000001
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.309849655592066,
+              "dev_utility": 0.22517283448556435,
+              "threshold": 0.485
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.316510707458759,
+              "dev_utility": 0.24601464009760154,
+              "threshold": 0.65
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.2851609882129253,
+              "dev_utility": 0.23993493289955328,
+              "threshold": 0.45
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.3327519274416446,
+              "dev_utility": 0.2475376169174465,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.281856332262292,
+              "dev_utility": 0.2281089873932506,
+              "threshold": 0.8300000000000001
+            }
+          ],
+          "seed": 231,
+          "source_dev": {
+            "epoch": 9,
+            "train_loss": 1.3327519274416446,
+            "dev_utility": 0.2475376169174465,
+            "threshold": 0.535,
+            "utility": 0.2475376169174465
+          },
+          "test": {
+            "A": {
+              "utility": 0.20585615392446457,
+              "threshold": 0.535,
+              "auprc": 0.039296805412137495,
+              "auroc": 0.6765403411121578,
+              "hour_sensitivity": 0.636399217221135,
+              "fp_per_100_nonseptic_hours": 29.654616758561776,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.21962679246070793,
+              "threshold": 0.535,
+              "auprc": 0.04823644946069662,
+              "auroc": 0.7429470449415325,
+              "hour_sensitivity": 0.5381727158948686,
+              "fp_per_100_nonseptic_hours": 13.052195286519833,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.21107175891155974,
+            "threshold": 0.535,
+            "auprc": 0.04007393609667709,
+            "auroc": 0.7132956841926836,
+            "hour_sensitivity": 0.5986034192150252,
+            "fp_per_100_nonseptic_hours": 21.324137530772244,
+            "patients": 6048
+          },
+          "minutes": 1.87
+        },
+        "232": {
+          "parameters": 18184,
+          "undirected_edges": 561,
+          "best_epoch": 10,
+          "threshold": 0.48,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 1.3630103549889814,
+              "dev_utility": 0.16545343635624493,
+              "threshold": 0.61
+            },
+            {
+              "epoch": 2,
+              "train_loss": 1.325706812917308,
+              "dev_utility": 0.21065067100447432,
+              "threshold": 0.46
+            },
+            {
+              "epoch": 3,
+              "train_loss": 1.3079061910122962,
+              "dev_utility": 0.2189568930459543,
+              "threshold": 0.545
+            },
+            {
+              "epoch": 4,
+              "train_loss": 1.288611108623618,
+              "dev_utility": 0.23060187067913834,
+              "threshold": 0.505
+            },
+            {
+              "epoch": 5,
+              "train_loss": 1.3397841009455111,
+              "dev_utility": 0.209377795851973,
+              "threshold": 0.6900000000000001
+            },
+            {
+              "epoch": 6,
+              "train_loss": 1.303428873962645,
+              "dev_utility": 0.2065900772671832,
+              "threshold": 0.645
+            },
+            {
+              "epoch": 7,
+              "train_loss": 1.2957119218721547,
+              "dev_utility": 0.2344855632370891,
+              "threshold": 0.73
+            },
+            {
+              "epoch": 8,
+              "train_loss": 1.3331362863014555,
+              "dev_utility": 0.26194591297275377,
+              "threshold": 0.585
+            },
+            {
+              "epoch": 9,
+              "train_loss": 1.2853617475530503,
+              "dev_utility": 0.2710410736071578,
+              "threshold": 0.535
+            },
+            {
+              "epoch": 10,
+              "train_loss": 1.3121509622463539,
+              "dev_utility": 0.2751240341602284,
+              "threshold": 0.48
+            }
+          ],
+          "seed": 232,
+          "source_dev": {
+            "epoch": 10,
+            "train_loss": 1.3121509622463539,
+            "dev_utility": 0.2751240341602284,
+            "threshold": 0.48,
+            "utility": 0.2751240341602284
+          },
+          "test": {
+            "A": {
+              "utility": 0.22146874681869155,
+              "threshold": 0.48,
+              "auprc": 0.05068687316913755,
+              "auroc": 0.688747452029289,
+              "hour_sensitivity": 0.637573385518591,
+              "fp_per_100_nonseptic_hours": 28.585850741632367,
+              "patients": 3048
+            },
+            "B": {
+              "utility": 0.25131186207184497,
+              "threshold": 0.48,
+              "auprc": 0.05737077354947571,
+              "auroc": 0.7424635604270037,
+              "hour_sensitivity": 0.5219023779724656,
+              "fp_per_100_nonseptic_hours": 10.696419104535158,
+              "patients": 3000
+            }
+          },
+          "test_overall": {
+            "utility": 0.23277177393215515,
+            "threshold": 0.48,
+            "auprc": 0.05072043887438682,
+            "auroc": 0.7194933087147481,
+            "hour_sensitivity": 0.593065254033229,
+            "fp_per_100_nonseptic_hours": 19.609597554664564,
+            "patients": 6048
+          },
+          "minutes": 1.86
+        }
+      }
+    }
+  },
+  "config": {
+    "hidden": 64,
+    "heads": 4,
+    "n_layers": 2,
+    "dropout": 0.307,
+    "lr": 0.0017077672618510144,
+    "weight_decay": 0.0,
+    "batch_size": 64,
+    "noise_std": 0.0,
+    "pos_weight_scale": 1.0,
+    "negative_slope": 0.2,
+    "pool": "mean",
+    "activation": "silu"
+  },
+  "epochs": 10,
+  "protocol": "normalization, imputation medians, class weight, and correlation edges fit on source-hospital training stays only; epoch and threshold chosen on source dev; target hospital scored once on test",
+  "corr_rule": "|r| >= 0.15, >= 500 joint observations",
+  "edge_counts": {
+    "A": {
+      "self": 0,
+      "clinical": 47,
+      "correlation": 98,
+      "hybrid": 115,
+      "fully_connected": 561
+    },
+    "B": {
+      "self": 0,
+      "clinical": 47,
+      "correlation": 86,
+      "hybrid": 109,
+      "fully_connected": 561
+    }
+  },
+  "summary": {
+    "A_to_B": {
+      "self": {
+        "n_seeds": 3,
+        "edges": 0,
+        "source_dev_utility": {
+          "mean": 0.27906366803927846,
+          "std": 0.006295330297950434
+        },
+        "source_test_utility": {
+          "mean": 0.28456259119753013,
+          "std": 0.0037812188788094747
+        },
+        "target_test_utility": {
+          "mean": 0.19228050401107674,
+          "std": 0.024174409323164437
+        },
+        "source_test_auroc": {
+          "mean": 0.7179296095609699,
+          "std": 0.0012795434191278882
+        },
+        "target_test_auroc": {
+          "mean": 0.6874022399884931,
+          "std": 0.007303959721153938
+        },
+        "target_test_auprc": {
+          "mean": 0.04919792987759641,
+          "std": 0.0021164137797983745
+        },
+        "target_fp_per_100": {
+          "mean": 3.0459299243337026,
+          "std": 0.23825930800944994
+        }
+      },
+      "clinical": {
+        "n_seeds": 3,
+        "edges": 47,
+        "source_dev_utility": {
+          "mean": 0.27891035793474894,
+          "std": 0.005518364542436584
+        },
+        "source_test_utility": {
+          "mean": 0.2866278971122202,
+          "std": 0.010478190648980739
+        },
+        "target_test_utility": {
+          "mean": 0.19887216737286686,
+          "std": 0.012766814856525675
+        },
+        "source_test_auroc": {
+          "mean": 0.7298746338768168,
+          "std": 0.0016336341430937137
+        },
+        "target_test_auroc": {
+          "mean": 0.7060087843739469,
+          "std": 0.0027661849697400227
+        },
+        "target_test_auprc": {
+          "mean": 0.05298845000749891,
+          "std": 0.00107377738066258
+        },
+        "target_fp_per_100": {
+          "mean": 3.987662056002699,
+          "std": 0.27209876056641813
+        }
+      },
+      "correlation": {
+        "n_seeds": 3,
+        "edges": 98,
+        "source_dev_utility": {
+          "mean": 0.28284405025868503,
+          "std": 0.004709236321845264
+        },
+        "source_test_utility": {
+          "mean": 0.2963444636736913,
+          "std": 0.013079230803935898
+        },
+        "target_test_utility": {
+          "mean": 0.19720511803627727,
+          "std": 0.0171301446812564
+        },
+        "source_test_auroc": {
+          "mean": 0.7315299243450712,
+          "std": 0.0031312089095284503
+        },
+        "target_test_auroc": {
+          "mean": 0.7058576780465676,
+          "std": 0.006806188699118812
+        },
+        "target_test_auprc": {
+          "mean": 0.05419573527034804,
+          "std": 0.002141475243763325
+        },
+        "target_fp_per_100": {
+          "mean": 3.8064485035423394,
+          "std": 0.9203304612547063
+        }
+      },
+      "hybrid": {
+        "n_seeds": 3,
+        "edges": 115,
+        "source_dev_utility": {
+          "mean": 0.2859719142645975,
+          "std": 0.00130974320184194
+        },
+        "source_test_utility": {
+          "mean": 0.2893905459974893,
+          "std": 0.012030474188767274
+        },
+        "target_test_utility": {
+          "mean": 0.1874491222943497,
+          "std": 0.015387463716282896
+        },
+        "source_test_auroc": {
+          "mean": 0.7325709740697196,
+          "std": 0.00249429892631419
+        },
+        "target_test_auroc": {
+          "mean": 0.7133150360871355,
+          "std": 0.0016272835990110228
+        },
+        "target_test_auprc": {
+          "mean": 0.05743392873679917,
+          "std": 0.0007512761199872903
+        },
+        "target_fp_per_100": {
+          "mean": 3.4170321461275237,
+          "std": 0.7671817279417569
+        }
+      },
+      "fully_connected": {
+        "n_seeds": 3,
+        "edges": 561,
+        "source_dev_utility": {
+          "mean": 0.23240164713335534,
+          "std": 0.027122446962593742
+        },
+        "source_test_utility": {
+          "mean": 0.25850003393396537,
+          "std": 0.015565160243291801
+        },
+        "target_test_utility": {
+          "mean": 0.1235453324705877,
+          "std": 0.0555075624249934
+        },
+        "source_test_auroc": {
+          "mean": 0.7090473347737477,
+          "std": 0.007707285487125869
+        },
+        "target_test_auroc": {
+          "mean": 0.6950796378229298,
+          "std": 0.0073872617546393154
+        },
+        "target_test_auprc": {
+          "mean": 0.049703015238523475,
+          "std": 0.00284619943767549
+        },
+        "target_fp_per_100": {
+          "mean": 10.213504265265795,
+          "std": 5.597606252028031
+        }
+      }
+    },
+    "B_to_A": {
+      "self": {
+        "n_seeds": 3,
+        "edges": 0,
+        "source_dev_utility": {
+          "mean": 0.3156947268537346,
+          "std": 0.002211867729982445
+        },
+        "source_test_utility": {
+          "mean": 0.26344528167985115,
+          "std": 0.010033128593125967
+        },
+        "target_test_utility": {
+          "mean": 0.21623061522277673,
+          "std": 0.013309314914457165
+        },
+        "source_test_auroc": {
+          "mean": 0.7255282162603031,
+          "std": 0.002714094378860385
+        },
+        "target_test_auroc": {
+          "mean": 0.6904267282806869,
+          "std": 0.005519846724932888
+        },
+        "target_test_auprc": {
+          "mean": 0.061024089622587784,
+          "std": 0.005571742810585551
+        },
+        "target_fp_per_100": {
+          "mean": 26.197872175196085,
+          "std": 4.1143555622451204
+        }
+      },
+      "clinical": {
+        "n_seeds": 3,
+        "edges": 47,
+        "source_dev_utility": {
+          "mean": 0.31710858072387144,
+          "std": 0.007834591636416083
+        },
+        "source_test_utility": {
+          "mean": 0.2816457589736098,
+          "std": 0.009087019639881979
+        },
+        "target_test_utility": {
+          "mean": 0.25119235467779816,
+          "std": 0.02087350643456184
+        },
+        "source_test_auroc": {
+          "mean": 0.7553237181202759,
+          "std": 0.0013545480292118024
+        },
+        "target_test_auroc": {
+          "mean": 0.710251800194153,
+          "std": 0.006651913196209682
+        },
+        "target_test_auprc": {
+          "mean": 0.06700038251971739,
+          "std": 0.005493801375136124
+        },
+        "target_fp_per_100": {
+          "mean": 25.181525199968934,
+          "std": 4.887452041244483
+        }
+      },
+      "correlation": {
+        "n_seeds": 3,
+        "edges": 86,
+        "source_dev_utility": {
+          "mean": 0.339400162667751,
+          "std": 0.007420545345990835
+        },
+        "source_test_utility": {
+          "mean": 0.2639128347492119,
+          "std": 0.0034230132146450785
+        },
+        "target_test_utility": {
+          "mean": 0.24494850520886446,
+          "std": 0.01116892308584748
+        },
+        "source_test_auroc": {
+          "mean": 0.7439235759102493,
+          "std": 0.0019198818939173902
+        },
+        "target_test_auroc": {
+          "mean": 0.708002620165002,
+          "std": 0.0038675710970821585
+        },
+        "target_test_auprc": {
+          "mean": 0.06789254115595358,
+          "std": 0.0036404606647025095
+        },
+        "target_fp_per_100": {
+          "mean": 25.392819238435454,
+          "std": 0.9964982577303969
+        }
+      },
+      "hybrid": {
+        "n_seeds": 3,
+        "edges": 109,
+        "source_dev_utility": {
+          "mean": 0.322936152907686,
+          "std": 0.00929078470562905
+        },
+        "source_test_utility": {
+          "mean": 0.2724352418126031,
+          "std": 0.004127775661194262
+        },
+        "target_test_utility": {
+          "mean": 0.2502192982456146,
+          "std": 0.0036846982156618913
+        },
+        "source_test_auroc": {
+          "mean": 0.7482368792037469,
+          "std": 0.0005621583452064066
+        },
+        "target_test_auroc": {
+          "mean": 0.7095594203080936,
+          "std": 0.0045128124417302875
+        },
+        "target_test_auprc": {
+          "mean": 0.06601462610558774,
+          "std": 0.00438409337886233
+        },
+        "target_fp_per_100": {
+          "mean": 28.395912609044547,
+          "std": 0.27182035001647703
+        }
+      },
+      "fully_connected": {
+        "n_seeds": 3,
+        "edges": 561,
+        "source_dev_utility": {
+          "mean": 0.2665385658126617,
+          "std": 0.016480724509318374
+        },
+        "source_test_utility": {
+          "mean": 0.2359111370862823,
+          "std": 0.015861005542424186
+        },
+        "target_test_utility": {
+          "mean": 0.21557484135871718,
+          "std": 0.008479975358648728
+        },
+        "source_test_auroc": {
+          "mean": 0.74308096875873,
+          "std": 0.000694128458897863
+        },
+        "target_test_auroc": {
+          "mean": 0.6832601228571217,
+          "std": 0.006196175735397664
+        },
+        "target_test_auprc": {
+          "mean": 0.04503013524250197,
+          "std": 0.005695420144032457
+        },
+        "target_fp_per_100": {
+          "mean": 29.464031477310968,
+          "std": 0.8000973887272153
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+device cpu  checkpoint all_hospitals_clinical.pt  threshold 0.635
+
+all clinical edges (47 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.3005    0.0719    0.7387   0.485      8.35
+A             3048    0.3075    0.0804    0.7297   0.516     11.85
+B             3000    0.2890    0.0637    0.7351   0.436      4.87
+
+without circulation (39 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.2971    0.0710    0.7315   0.442      6.06
+A             3048    0.3163    0.0799    0.7247   0.480      8.56
+B             3000    0.2656    0.0628    0.7251   0.381      3.57
+
+without respiration (30 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.2863    0.0698    0.7265   0.406      4.59
+A             3048    0.3027    0.0801    0.7225   0.431      6.05
+B             3000    0.2594    0.0606    0.7175   0.367      3.14
+
+without kidney (43 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.3042    0.0719    0.7394   0.473      7.42
+A             3048    0.3120    0.0804    0.7299   0.504     10.55
+B             3000    0.2914    0.0637    0.7363   0.425      4.31
+
+without liver (42 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.3045    0.0724    0.7396   0.482      7.95
+A             3048    0.3113    0.0813    0.7312   0.513     11.29
+B             3000    0.2933    0.0639    0.7354   0.434      4.63
+
+without blood (42 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.3068    0.0719    0.7388   0.459      6.55
+A             3048    0.3227    0.0806    0.7303   0.494      9.10
+B             3000    0.2806    0.0629    0.7341   0.404      4.02
+
+without electrolytes (44 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.2999    0.0719    0.7378   0.455      6.65
+A             3048    0.3153    0.0808    0.7290   0.487      9.17
+B             3000    0.2746    0.0632    0.7347   0.402      4.15
+
+without shock (42 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.3013    0.0714    0.7350   0.475      7.71
+A             3048    0.3073    0.0805    0.7270   0.502     10.87
+B             3000    0.2914    0.0616    0.7300   0.432      4.57
+
+no edges (self-loops only) (0 edges)
+group     patients   utility     AUPRC     AUROC    sens    FP/100
+all           6048    0.2290    0.0654    0.6990   0.281      1.11
+A             3048    0.2575    0.0776    0.6982   0.306      0.76
+B             3000    0.1823    0.0530    0.6852   0.242      1.45
+
+collecting attention weights on test hours
+
+layer-1 edges whose attention changes most in septic hours
+              SaO2 <- Resp             respiration  other 0.165  septic 0.244  diff +0.079
+               SBP <- HR               circulation  other 0.202  septic 0.280  diff +0.078
+              Resp <- SaO2             respiration  other 0.303  septic 0.225  diff -0.078
+         TroponinI <- HR               circulation  other 0.322  septic 0.399  diff +0.078
+         TroponinI <- TroponinI        self         other 0.678  septic 0.601  diff -0.078
+             O2Sat <- Resp             respiration  other 0.168  septic 0.246  diff +0.077
+             EtCO2 <- Resp             respiration  other 0.189  septic 0.262  diff +0.073
+               DBP <- HR               circulation  other 0.302  septic 0.371  diff +0.069
+              Resp <- Temp             respiration  other 0.134  septic 0.201  diff +0.067
+                HR <- Temp             circulation  other 0.161  septic 0.225  diff +0.064
+               MAP <- HR               circulation  other 0.168  septic 0.232  diff +0.064
+               WBC <- Temp             blood        other 0.434  septic 0.492  diff +0.058
+               WBC <- WBC              self         other 0.566  septic 0.508  diff -0.058
+             PaCO2 <- Resp             respiration  other 0.126  septic 0.183  diff +0.057
+              SaO2 <- FiO2             respiration  other 0.240  septic 0.187  diff -0.053
+
+ablation summary (test)
+  all clinical edges               edges  47  utility 0.3005 (+0.0000)  AUROC 0.7387 (+0.0000)
+  without circulation              edges  39  utility 0.2971 (-0.0034)  AUROC 0.7315 (-0.0072)
+  without respiration              edges  30  utility 0.2863 (-0.0142)  AUROC 0.7265 (-0.0122)
+  without kidney                   edges  43  utility 0.3042 (+0.0037)  AUROC 0.7394 (+0.0006)
+  without liver                    edges  42  utility 0.3045 (+0.0040)  AUROC 0.7396 (+0.0009)
+  without blood                    edges  42  utility 0.3068 (+0.0063)  AUROC 0.7388 (+0.0000)
+  without electrolytes             edges  44  utility 0.2999 (-0.0006)  AUROC 0.7378 (-0.0009)
+  without shock                    edges  42  utility 0.3013 (+0.0008)  AUROC 0.7350 (-0.0037)
+  no edges (self-loops only)       edges   0  utility 0.2290 (-0.0715)  AUROC 0.6990 (-0.0397)
+
+wrote /Users/chantal.le/Downloads/EarlySepsisDetection-main/runs/attention_ablation
