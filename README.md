@@ -110,7 +110,23 @@ Requires Python 3.10+, PyTorch, NumPy, scikit-learn, numba, and matplotlib and P
 
 ### Get the data
 
-The original PhysioNet 2019 training data is included in this repo as `PhysioNet_2019_Full_Training_Data.zip` (45.9 MB, all 40,336 stays from hospitals A and B; see [Data](#data) for the license). `make_split.py` reads it directly; there is no need to unzip it.
+The data is public on PhysioNet: [PhysioNet/CinC Challenge 2019, v1.0.0](https://physionet.org/content/challenge-2019/1.0.0/) (open access, no account needed; see [Data](#data) for the license). We use the training folder: 40,336 stays (`training_setA`, hospital A, and `training_setB`, hospital B), about 42 MB.
+
+**Quickest:** download the exact ZIP we used, [`PhysioNet_2019_Full_Training_Data.zip`](https://drive.google.com/file/d/1Zea6yb0VGRaoBdAGTX_PA2aC65O9Jq0M/view?usp=sharing) (45.9 MB, Google Drive, the unchanged PhysioNet training data), and put it in the repo folder. From the command line:
+
+```bash
+pip install gdown
+gdown 1Zea6yb0VGRaoBdAGTX_PA2aC65O9Jq0M   # saves PhysioNet_2019_Full_Training_Data.zip
+```
+
+**From PhysioNet directly:** download the training folder and pack it into the single ZIP that `make_split.py` reads:
+
+```bash
+wget -r -N -c -np https://physionet.org/files/challenge-2019/1.0.0/training/
+(cd physionet.org/files/challenge-2019/1.0.0 && zip -qr - training) > PhysioNet_2019_Full_Training_Data.zip
+```
+
+`make_split.py` only needs a ZIP whose `.psv` files sit under `training_setA/` and `training_setB/` folders, so a ZIP of the training folder from any other PhysioNet download method works too.
 
 ### Run the experiments
 
@@ -144,7 +160,6 @@ Every multi-run script saves after each run and skips finished runs when restart
 | `dataset.py` | Causal preprocessing and node features |
 | `utility.py` | Official normalized utility and threshold choice |
 | `make_split.py` | Patient split from the PhysioNet ZIP |
-| `PhysioNet_2019_Full_Training_Data.zip` | The original PhysioNet 2019 training data (input to `make_split.py`) |
 | `figures/` | Every blog figure and table; `figures/scripts/` rebuilds them |
 | `train_cnn_baseline.py`, `train_lstm.py`, `winner_data.py` | Shared helpers for metrics, seeding, per-hospital scoring, and raw data loading |
 | `logs/` | Console output of the multi-seed and attention runs |
@@ -185,4 +200,4 @@ Figure scripts are in `figures/scripts/`. Numbers are mean ± sample standard de
 
 ## Data
 
-PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0. Reyna et al., DOI 10.13026/v64v-d857. License: CC BY 4.0. [Dataset and license](https://physionet.org/content/challenge-2019/1.0.0/). The original training data is redistributed unchanged in `PhysioNet_2019_Full_Training_Data.zip` under that license; please cite the dataset and Reyna et al. (2020), *Early Prediction of Sepsis From Clinical Data: The PhysioNet/Computing in Cardiology Challenge 2019*, Critical Care Medicine 48(2):210–217. The generated `data/` folder is not tracked in Git; run `make_split.py` to rebuild it.
+PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0. Reyna et al., DOI 10.13026/v64v-d857. License: CC BY 4.0. [Dataset and license](https://physionet.org/content/challenge-2019/1.0.0/). Please cite the dataset and Reyna et al. (2020), *Early Prediction of Sepsis From Clinical Data: The PhysioNet/Computing in Cardiology Challenge 2019*, Critical Care Medicine 48(2):210–217. The generated `data/` folder is not tracked in Git; run `make_split.py` to rebuild it.
