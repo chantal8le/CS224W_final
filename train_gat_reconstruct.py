@@ -35,6 +35,7 @@ RUN = Path(__file__).resolve().parent / "runs" / "gat_reconstruct"
 
 
 def build(predict_values: bool) -> PhysioGAT:
+    """Build the GAT, optionally with an extra head that predicts hidden measurement values."""
     return PhysioGAT(
         hidden=CONFIG["hidden"],
         heads=CONFIG["heads"],
@@ -64,6 +65,7 @@ def hide_observed(features: torch.Tensor, probability: float) -> tuple[torch.Ten
 
 
 def sepsis_logits(model, features, edge_index):
+    """Sepsis logits only, whether or not the model also returns reconstructed values."""
     output = model(features, edge_index)
     if isinstance(output, tuple):
         return output[0]
@@ -71,6 +73,7 @@ def sepsis_logits(model, features, edge_index):
 
 
 def train_epoch(model, loader, optimizer, pos_weight, edge_index, reconstruct: bool, device) -> dict:
+    """One epoch of sepsis BCE, plus the masked-value reconstruction loss when enabled."""
     model.train()
     total = 0.0
     total_bce = 0.0
@@ -140,6 +143,7 @@ def reconstruction_mse(model, dataset, edge_index, device) -> float:
 
 
 def fit_one(name: str, reconstruct: bool, train_set, dev_set, dev_labels, edge_index, pos_weight, device) -> dict:
+    """Train one model and keep the epoch with the best dev utility."""
     set_seed(SEED)
     generator = torch.Generator()
     generator.manual_seed(SEED)
@@ -204,6 +208,7 @@ def fit_one(name: str, reconstruct: bool, train_set, dev_set, dev_labels, edge_i
 
 
 def score_model(state, reconstruct: bool, threshold: float, edge_index, device) -> dict:
+    """Score a trained model on train, dev and test, overall and per hospital."""
     model = build(reconstruct).to(device)
     model.load_state_dict(state)
     model.eval()
@@ -230,6 +235,7 @@ def score_model(state, reconstruct: bool, threshold: float, edge_index, device) 
 
 
 def main() -> None:
+    """Train the clinical GAT with and without the reconstruction loss and compare them."""
     torch.set_float32_matmul_precision("high")
     meta = prepare()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

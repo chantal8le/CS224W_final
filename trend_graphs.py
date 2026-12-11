@@ -100,6 +100,7 @@ class TrendGAT(PhysioGAT):
 
 
 def build_trend_model(config: dict) -> TrendGAT:
+    """Build a TrendGAT with the same hyperparameters as the main GAT."""
     return TrendGAT(
         hidden=config["hidden"],
         heads=config["heads"],
@@ -112,6 +113,7 @@ def build_trend_model(config: dict) -> TrendGAT:
 
 
 def main() -> None:
+    """Train the trend-feature GAT on the chosen graphs and seeds, saving to runs/graph_trend/."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--seeds", type=int, nargs="+", default=DEFAULT_SEEDS)
     parser.add_argument("--graphs", nargs="+", choices=cgs.GRAPH_NAMES, default=DEFAULT_GRAPHS)

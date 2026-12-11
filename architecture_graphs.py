@@ -109,6 +109,7 @@ class PhysioGraphNet(nn.Module):
 
 
 def main() -> None:
+    """Train GCN and/or GraphSAGE on the chosen graphs and seeds, saving to runs/graph_arch/."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--archs", nargs="+", choices=ARCHS, default=ARCHS)
     parser.add_argument("--seeds", type=int, nargs="+", default=DEFAULT_SEEDS)

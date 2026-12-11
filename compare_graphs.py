@@ -95,6 +95,7 @@ class IndexedStayDataset(Dataset):
 
 
 def clinical_edges() -> torch.Tensor:
+    """Build the 47-edge clinical graph from CLINICAL_GROUPS as a directed edge_index (both directions)."""
     index = {name: i for i, name in enumerate(PHYSIO)}
     src: list[int] = []
     dst: list[int] = []
@@ -112,22 +113,26 @@ def clinical_edges() -> torch.Tensor:
 
 
 def hospital_indices(split: str, hospital: str) -> np.ndarray:
+    """Positions of the stays from one hospital ('A' or 'B') within a split."""
     names = hospital_names(split)
     return np.array([i for i, name in enumerate(names) if name == hospital], dtype=np.int64)
 
 
 def subset_labels(split: str, indices: np.ndarray) -> list[np.ndarray]:
+    """Hourly label sequences for the chosen stays of a split."""
     labels = load_label_sequences(split)
     return [labels[int(i)] for i in indices]
 
 
 def positive_weight(labels: list[np.ndarray]) -> float:
+    """Class weight for BCE: number of negative hours divided by positive hours."""
     positive = sum(int(row.sum()) for row in labels)
     hours = sum(int(row.size) for row in labels)
     return (hours - positive) / positive
 
 
 def score(model, dataset, labels, names, threshold, edge_index, device):
+    """Predict a split and return overall metrics plus metrics per hospital at a fixed alarm threshold."""
     probabilities = predict_ordered(model, dataset, 128, edge_index, device)
     overall = operating_metrics(labels, probabilities, threshold)
     overall["patients"] = len(labels)
@@ -136,6 +141,7 @@ def score(model, dataset, labels, names, threshold, edge_index, device):
 
 
 def train_one(name, edge_index, train_set, dev_set, dev_labels, pos_weight_value, device) -> dict:
+    """Train one GAT on one graph and keep the epoch (and alarm threshold) with the best dev utility."""
     set_seed(SEED)
     generator = torch.Generator()
     generator.manual_seed(SEED)
@@ -189,6 +195,7 @@ def train_one(name, edge_index, train_set, dev_set, dev_labels, pos_weight_value
 
 
 def main() -> None:
+    """Train every graph in both regimes (pooled, train-on-A) for one seed and save metrics and checkpoints."""
     torch.set_float32_matmul_precision("high")
     meta = prepare()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

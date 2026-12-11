@@ -74,6 +74,7 @@ OTHER = {"A": "B", "B": "A"}
 # ---------------------------------------------------------------------------
 
 def source_dir(source: str) -> Path:
+    """Folder for features preprocessed with statistics from one source hospital only."""
     return DATA / f"processed_source_{source}"
 
 
@@ -255,17 +256,20 @@ class DirStayDataset(Dataset):
 
 
 def dir_labels(folder: Path, split: str) -> list[np.ndarray]:
+    """Hourly label sequences for a split from a preprocessed folder."""
     labels = np.load(folder / f"{split}_labels.npy", mmap_mode="r")
     offsets = np.load(folder / f"{split}_offsets.npy")
     return [np.array(labels[int(a) : int(b)], dtype=np.int32) for a, b in zip(offsets[:-1], offsets[1:])]
 
 
 def dir_hospitals(folder: Path, split: str) -> list[str]:
+    """Hospital of each stay in a split, in the order of a preprocessed folder."""
     with (folder / f"{split}_index.csv").open(newline="", encoding="utf-8") as handle:
         return [row["hospital"] for row in csv.DictReader(handle)]
 
 
 def source_graphs(source: str) -> dict[str, torch.Tensor]:
+    """Build the five graphs, with correlation edges computed on the source hospital only."""
     corr = np.load(source_dir(source) / "correlation.npy")
     correlation = edges_for(corr, CORR_THRESHOLD)
     clinical = cg.clinical_edges()
@@ -284,10 +288,12 @@ def source_graphs(source: str) -> dict[str, torch.Tensor]:
 # ---------------------------------------------------------------------------
 
 def load_results() -> dict:
+    """Load saved results so finished runs can be skipped."""
     return json.loads(METRICS.read_text(encoding="utf-8")) if METRICS.exists() else {}
 
 
 def save(payload: dict) -> None:
+    """Write results atomically (temporary file, then rename)."""
     RUN.mkdir(parents=True, exist_ok=True)
     tmp = METRICS.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, indent=2), encoding="utf-8")
@@ -295,6 +301,7 @@ def save(payload: dict) -> None:
 
 
 def summarize(payload: dict) -> dict:
+    """Mean and std over seeds of source and target utility/AUROC for each direction and graph."""
     summary = {}
     for direction, graphs in payload.get("results", {}).items():
         source, target = direction.split("_to_")
@@ -321,7 +328,9 @@ def summarize(payload: dict) -> dict:
 
 
 def print_summary(summary: dict) -> None:
+    """Print the summary table for each transfer direction."""
     def fmt(cell):
+        """Format one summary cell as 'mean±std'."""
         if cell["mean"] is None:
             return "    n/a     "
         std = f"{cell['std']:.3f}" if cell["std"] is not None else "  -  "
@@ -341,6 +350,7 @@ def print_summary(summary: dict) -> None:
 
 
 def main() -> None:
+    """Train on one hospital, test on the other (A->B and B->A) for every graph and seed not already saved."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--sources", nargs="+", choices=["A", "B"], default=["A", "B"])
     parser.add_argument("--seeds", type=int, nargs="+", default=DEFAULT_SEEDS)

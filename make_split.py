@@ -44,6 +44,7 @@ def summarize_psv(raw: bytes) -> tuple[int, int]:
 
 
 def load_patients(zf: zipfile.ZipFile) -> list[dict]:
+    """Read every stay in the ZIP and record its hospital, length and whether it is ever septic."""
     patients = []
     members = [
         name
@@ -72,6 +73,7 @@ def load_patients(zf: zipfile.ZipFile) -> list[dict]:
 
 
 def assign_duration_quintiles(patients: list[dict]) -> None:
+    """Bin stays into five groups by length, used for stratification."""
     order = sorted(
         range(len(patients)),
         key=lambda i: (patients[i]["n_hours"], patients[i]["hospital"], patients[i]["patient_id"]),
@@ -101,6 +103,7 @@ def allocate(n: int) -> tuple[int, int, int]:
 
 
 def assign_splits(patients: list[dict]) -> None:
+    """Assign stays to train/dev/test (70/15/15) within each hospital x sepsis x length group."""
     groups: dict[tuple, list[int]] = defaultdict(list)
     for i, p in enumerate(patients):
         key = (p["hospital"], p["sepsis"], p["duration_quintile"])
@@ -119,6 +122,7 @@ def assign_splits(patients: list[dict]) -> None:
 
 
 def write_manifests(patients: list[dict]) -> None:
+    """Write one CSV per split listing its stays (data/manifests/)."""
     fields = [
         "split",
         "patient_id",
@@ -143,6 +147,7 @@ def write_manifests(patients: list[dict]) -> None:
 
 
 def extract_splits(zf: zipfile.ZipFile, patients: list[dict]) -> None:
+    """Copy each stay's .psv file from the ZIP into data/<split>/."""
     for split in SPLITS:
         for hospital in ("A", "B"):
             (DATA / split / f"training_set{hospital}").mkdir(parents=True, exist_ok=True)
@@ -156,10 +161,12 @@ def extract_splits(zf: zipfile.ZipFile, patients: list[dict]) -> None:
 
 
 def _rate(num: int, den: int) -> float:
+    """Percentage, or NaN when the denominator is 0."""
     return 100.0 * num / den if den else float("nan")
 
 
 def write_summary(patients: list[dict]) -> None:
+    """Write a text summary of the split (patients, septic share, hospital share, lengths)."""
     lines = []
     lines.append("Patient-level split of PhysioNet/CinC 2019 training stays.")
     lines.append(f"Seed {SEED}. Fractions {TRAIN_FRAC:.0%}/{DEV_FRAC:.0%}/{TEST_FRAC:.0%}.")
@@ -224,6 +231,7 @@ def write_summary(patients: list[dict]) -> None:
 
 
 def main() -> None:
+    """Create the fixed patient-level split from the PhysioNet ZIP."""
     parser = argparse.ArgumentParser(description="Create the fixed patient-level split from the public PhysioNet 2019 training ZIP.")
     parser.add_argument("zip_path", type=Path, help="Path to PhysioNet_2019_Full_Training_Data.zip")
     zip_path = parser.parse_args().zip_path.expanduser()

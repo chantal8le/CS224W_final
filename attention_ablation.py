@@ -63,6 +63,7 @@ def layer_attention(layer, nodes: torch.Tensor, adjacency: torch.Tensor) -> torc
 
 
 def adjacency_for(edge_index: torch.Tensor, device) -> torch.Tensor:
+    """Boolean 34 x 34 adjacency matrix with self-loops for an edge_index."""
     adjacency = torch.zeros(N_PHYSIO, N_PHYSIO, dtype=torch.bool, device=device)
     adjacency.fill_diagonal_(True)
     if edge_index.numel():
@@ -135,6 +136,7 @@ def edge_table(att: dict, layer: int) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 def edges_without(group: str | None) -> torch.Tensor:
+    """Clinical graph with one edge group removed (or the full clinical graph if group is None)."""
     keep = {g: pairs for g, pairs in cg.CLINICAL_GROUPS.items() if g != group}
     index = {name: i for i, name in enumerate(PHYSIO)}
     src, dst = [], []
@@ -151,6 +153,7 @@ def edges_without(group: str | None) -> torch.Tensor:
 # ---------------------------------------------------------------------------
 
 def make_figures(att: dict, ablation: dict) -> None:
+    """Draw the attention heatmaps and the ablation bar chart into runs/attention_ablation/."""
     try:
         import matplotlib
         matplotlib.use("Agg")
@@ -195,6 +198,7 @@ def make_figures(att: dict, ablation: dict) -> None:
 
 
 def main() -> None:
+    """Load the clinical GAT checkpoint, record attention in septic vs other hours, and score each edge-group removal."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--checkpoint", type=Path, default=DEFAULT_CHECKPOINT)
     parser.add_argument("--threshold", type=float, default=None, help="default: the dev threshold saved by compare_graphs.py")

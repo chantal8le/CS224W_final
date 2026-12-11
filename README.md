@@ -97,7 +97,7 @@ Uses the seed-230 pooled clinical GAT (`runs/graph_compare/all_hospitals_clinica
 | Kidney, liver, blood, or electrolytes (each) | 42 to 44 | 0.300 to 0.307 | 0.738 to 0.740 |
 | All edges | 0 | 0.229 | 0.699 |
 
-`attention_heatmap.png` compares mean attention in septic and non-septic hours; `ablation_bars.png` plots the table above.
+`runs/attention_ablation/attention_heatmap.png` compares mean attention in septic and non-septic hours; `ablation_bars.png` plots the table above. The blog versions are Figures 10 and 11 in `figures/`.
 
 ### Other experiments
 
@@ -108,10 +108,16 @@ For reference, window-feature XGBoost from the team's CS230 project reaches 0.39
 
 ## Reproduce
 
-Requires Python 3.10+, PyTorch, NumPy, scikit-learn, numba, and matplotlib (for the figures). A GPU is optional; a free Colab T4 runs one training run in about 2 to 3 minutes, a laptop CPU in about 17 to 35.
+Requires Python 3.10+, PyTorch, NumPy, scikit-learn, numba, and matplotlib and Pillow (for the figures). A GPU is optional; a free Colab T4 runs one training run in about 2 to 3 minutes, a laptop CPU in about 17 to 35.
+
+### Get the data
+
+The original PhysioNet 2019 training data is included in this repo as `PhysioNet_2019_Full_Training_Data.zip` (45.9 MB, all 40,336 stays from hospitals A and B; see [Data](#data) for the license). `make_split.py` reads it directly; there is no need to unzip it.
+
+### Run the experiments
 
 ```bash
-python make_split.py /path/to/PhysioNet_2019_Full_Training_Data.zip   # writes data/
+python make_split.py PhysioNet_2019_Full_Training_Data.zip   # patient split, writes data/
 python train_gat.py              # correlation matrix and edge rule (cached in runs/gat/)
 python search_gat.py             # optional: GAT hyperparameter search
 python compare_graphs.py         # first graph comparison, seed 230 (checkpoints used by attention_ablation.py)
@@ -140,10 +146,45 @@ Every multi-run script saves after each run and skips finished runs when restart
 | `dataset.py` | Causal preprocessing and node features |
 | `utility.py` | Official normalized utility and threshold choice |
 | `make_split.py` | Patient split from the PhysioNet ZIP |
+| `PhysioNet_2019_Full_Training_Data.zip` | The original PhysioNet 2019 training data (input to `make_split.py`) |
+| `figures/` | Every blog figure and table; `figures/scripts/` rebuilds them |
 | `train_cnn_baseline.py`, `train_lstm.py`, `winner_data.py` | Shared helpers for metrics, seeding, per-hospital scoring, and raw data loading |
 | `logs/` | Console output of the multi-seed and attention runs |
 | `224w_milestone/` | Project milestone (compile the `.tex` with `neurips_2022.sty`) |
 
+## Reproduce the blog figures
+
+`figures/` holds every figure and table in the blog post, and `figures/scripts/` holds the code that draws them from the saved results in `runs/`. To rebuild all of them:
+
+```bash
+python figures/scripts/make_all.py
+```
+
+This takes under a minute on a laptop and needs no GPU or retraining. Figures 1 and 2 show one real ICU stay (`p000283`, hospital A, training split), so run `make_split.py` first; every other figure only reads `runs/`. Each script can also be run on its own, for example `python figures/scripts/results.py`.
+
+The charts use the Inter font and the tables use Source Serif 4 (both free). If they are not installed, or placed in `figures/scripts/fonts/`, matplotlib falls back to its default font; the content is the same.
+
+## Where each blog result comes from
+
+| Blog figure or table | What it shows | Experiment script | Saved results | Figure script |
+|---|---|---|---|---|
+| Figure 1 | One ICU stay as an hourly 34-node graph (animation) | – (data only) | `data/train/training_setA/p000283.psv` | `overview.py` |
+| Figure 2 | Which variables are measured each hour | – (data only) | same stay | `stay.py` |
+| Figure 3 | The utility score's reward over time | `utility.py` (score parameters) | – | `utility_fig.py` |
+| Figure 4 | Pipeline: hourly record to graph to prediction | – (diagram) | – | `diagrams.py` |
+| Figure 5 | The five graph structures | `compare_graphs.py` (clinical edges), `train_gat.py` (correlation edges) | `runs/gat/correlation.npy` | `graphs.py` |
+| Figure 6 | How GAT attention works, on lactate's neighbors | `attention_ablation.py` | `runs/attention_ablation/attention_layer1.npz` | `gif_attention.py` |
+| Figure 7 | Graph comparison, both hospitals pooled (5 seeds) | `compare_graphs_seeds.py` | `runs/graph_compare_seeds/metrics.json` | `results.py` |
+| Figure 8 | Source-only transfer A→B and B→A, GAT (3 seeds) | `source_only_graphs.py` | `runs/graph_source_only/metrics.json` | `results.py` |
+| Figure 9 | GCN vs GraphSAGE vs GAT (3 seeds) | `architecture_graphs.py`, `compare_graphs_seeds.py` | `runs/graph_arch/metrics.json`, `runs/graph_compare_seeds/metrics.json` | `results.py` |
+| Figure 10 | Attention in septic vs non-septic hours | `attention_ablation.py` | `runs/attention_ablation/attention_layer1.npz` | `attention.py` |
+| Figure 11 | AUROC drop when each clinical edge group is removed | `attention_ablation.py` | `runs/attention_ablation/results.json` | `attention.py` |
+| Table 1 | Graph comparison, pooled (same numbers as Figure 7) | `compare_graphs_seeds.py` | `runs/graph_compare_seeds/metrics.json` | `tables.py` |
+| Table 2 | GraphSAGE source-only transfer A→B | `source_only_graphs.py --arch sage` | `runs/graph_source_only_sage/metrics.json` | `tables.py` |
+| Table 3 | Trend features vs no trends | `trend_graphs.py`, `compare_graphs_seeds.py` | `runs/graph_trend/metrics.json` | `tables.py` |
+
+Figure scripts are in `figures/scripts/`. Numbers are mean ± sample standard deviation over seeds, as in the tables above.
+
 ## Data
 
-PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0. Reyna et al., DOI 10.13026/v64v-d857. License: CC BY 4.0. [Dataset and license](https://physionet.org/content/challenge-2019/1.0.0/). Patient files and the generated `data/` folder are not tracked in Git; download the data from PhysioNet and run `make_split.py`.
+PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0. Reyna et al., DOI 10.13026/v64v-d857. License: CC BY 4.0. [Dataset and license](https://physionet.org/content/challenge-2019/1.0.0/). The original training data is redistributed unchanged in `PhysioNet_2019_Full_Training_Data.zip` under that license; please cite the dataset and Reyna et al. (2020), *Early Prediction of Sepsis From Clinical Data: The PhysioNet/Computing in Cardiology Challenge 2019*, Critical Care Medicine 48(2):210–217. The generated `data/` folder is not tracked in Git; run `make_split.py` to rebuild it.

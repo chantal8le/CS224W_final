@@ -66,6 +66,7 @@ def ensure_raw() -> dict:
 
 
 def load_raw(split: str):
+    """Raw (unnormalized) hourly values, labels and per-stay offsets for a split."""
     values = np.load(PROCESSED / f"raw_{split}_values.npy", mmap_mode="r")
     labels = np.load(PROCESSED / f"raw_{split}_labels.npy", mmap_mode="r")
     offsets = np.load(PROCESSED / f"raw_{split}_offsets.npy")

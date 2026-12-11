@@ -46,6 +46,7 @@ CNN_RUN = Path(__file__).resolve().parent / "runs" / "cnn_regularized" / "model.
 
 
 def augment(features: torch.Tensor) -> torch.Tensor:
+    """Add Gaussian noise to measured values only (training-time augmentation)."""
     observed = features[:, N_PHYSIO : 2 * N_PHYSIO]
     noise = torch.randn_like(features[:, :N_PHYSIO]) * NOISE_STD
     out = features.clone()
@@ -54,6 +55,7 @@ def augment(features: torch.Tensor) -> torch.Tensor:
 
 
 def train_epoch(model, loader, optimizer, pos_weight, device) -> float:
+    """One training epoch with masked BCE over real hours."""
     model.train()
     total = 0.0
     hours = 0
@@ -75,6 +77,7 @@ def train_epoch(model, loader, optimizer, pos_weight, device) -> float:
 
 @torch.no_grad()
 def split_loss(model, loader, pos_weight, device) -> float:
+    """Mean masked BCE loss per hour on a split, without training."""
     model.eval()
     total = 0.0
     hours = 0
@@ -91,6 +94,7 @@ def split_loss(model, loader, pos_weight, device) -> float:
 
 
 def hospital_names(split: str) -> list[str]:
+    """Hospital ('A' or 'B') of each stay in a split, in dataset order."""
     index = PROCESSED / f"{split}_index.csv"
     if index.exists():
         with index.open(newline="", encoding="utf-8") as handle:
@@ -99,6 +103,7 @@ def hospital_names(split: str) -> list[str]:
 
 
 def by_hospital(label_seqs, probability_seqs, hospitals, threshold: float) -> dict:
+    """Metrics computed separately for each hospital."""
     if len(label_seqs) != len(hospitals):
         raise RuntimeError("hospital list does not match the patient order")
     report = {}
@@ -113,6 +118,7 @@ def by_hospital(label_seqs, probability_seqs, hospitals, threshold: float) -> di
 
 
 def score_split(model, split: str, threshold: float, device) -> tuple[dict, dict]:
+    """Score a split overall and per hospital at a fixed alarm threshold."""
     loader = DataLoader(StayDataset(split), batch_size=CONFIG["batch_size"], shuffle=False, collate_fn=collate)
     labels = load_label_sequences(split)
     probs = predict(model, loader, device)
@@ -123,6 +129,7 @@ def score_split(model, split: str, threshold: float, device) -> tuple[dict, dict
 
 
 def print_scores(title: str, overall: dict, hospitals: dict) -> None:
+    """Print a metrics table: overall, then one row per hospital."""
     print(f"\n{title}", flush=True)
     print(f"{'group':<8}{'patients':>10}{'utility':>10}{'AUPRC':>10}{'AUROC':>10}{'sens':>8}{'FP/100':>10}", flush=True)
     rows = [("all", overall)] + [(name, hospitals[name]) for name in hospitals]
@@ -137,6 +144,7 @@ def print_scores(title: str, overall: dict, hospitals: dict) -> None:
 
 
 def regularized_cnn_test(device) -> dict | None:
+    """Test scores of the saved regularized CNN, if it exists, for comparison."""
     if not CNN_RUN.exists():
         return None
     saved = torch.load(CNN_RUN, map_location=device, weights_only=False)
@@ -156,6 +164,7 @@ def regularized_cnn_test(device) -> dict | None:
 
 
 def main() -> None:
+    """Train the causal LSTM and score it (CS230 baseline)."""
     meta = prepare()
     set_seed(SEED)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

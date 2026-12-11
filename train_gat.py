@@ -31,6 +31,7 @@ RUN = Path(__file__).resolve().parent / "runs" / "gat"
 
 
 def augment(features: torch.Tensor) -> torch.Tensor:
+    """Add Gaussian noise to measured values only (training-time augmentation)."""
     observed = features[:, N_PHYSIO : 2 * N_PHYSIO]
     noise = torch.randn_like(features[:, :N_PHYSIO]) * NOISE_STD
     out = features.clone()
@@ -39,6 +40,7 @@ def augment(features: torch.Tensor) -> torch.Tensor:
 
 
 def correlation_matrix() -> tuple[np.ndarray, np.ndarray]:
+    """Pearson correlation between the 34 variables on jointly observed training hours (cached in runs/gat/)."""
     cached = RUN / "correlation.npy"
     support_path = RUN / "pair_counts.npy"
     if cached.exists() and support_path.exists():
@@ -72,6 +74,7 @@ def correlation_matrix() -> tuple[np.ndarray, np.ndarray]:
 
 
 def edges_for(corr: np.ndarray, threshold: float) -> torch.Tensor:
+    """Correlation graph: connect two variables when |r| >= threshold, as a directed edge_index."""
     src, dst = np.where(np.triu(np.abs(corr) >= threshold, k=1))
     if src.size == 0:
         return torch.zeros(2, 0, dtype=torch.long)
@@ -80,6 +83,7 @@ def edges_for(corr: np.ndarray, threshold: float) -> torch.Tensor:
 
 
 def train_epoch(model, loader, optimizer, pos_weight, edge_index, device) -> float:
+    """One training epoch with masked BCE over real (non-padded) hours; returns mean loss per hour."""
     model.train()
     total = 0.0
     hours = 0
@@ -101,6 +105,7 @@ def train_epoch(model, loader, optimizer, pos_weight, edge_index, device) -> flo
 
 @torch.no_grad()
 def split_loss(model, loader, pos_weight, edge_index, device) -> float:
+    """Mean masked BCE loss per hour on a split, without training."""
     model.eval()
     total = 0.0
     hours = 0
@@ -118,6 +123,7 @@ def split_loss(model, loader, pos_weight, edge_index, device) -> float:
 
 @torch.no_grad()
 def predict_gat(model, loader, edge_index, device) -> list[np.ndarray]:
+    """Sepsis probability for every real hour of every stay, one array per stay."""
     model.eval()
     sequences = []
     for features, _labels, mask in loader:
@@ -131,6 +137,7 @@ def predict_gat(model, loader, edge_index, device) -> list[np.ndarray]:
 
 
 def score_split(model, split: str, threshold: float, edge_index, device) -> tuple[dict, dict]:
+    """Score a split overall and per hospital at a fixed alarm threshold."""
     loader = DataLoader(StayDataset(split), batch_size=64, shuffle=False, collate_fn=collate)
     labels = load_label_sequences(split)
     probs = predict_gat(model, loader, edge_index, device)
@@ -141,6 +148,7 @@ def score_split(model, split: str, threshold: float, edge_index, device) -> tupl
 
 
 def train_one(threshold: float, edge_index, loaders, pos_weight, dev_labels, device) -> dict:
+    """Train the GAT on one correlation graph and record loss and dev utility per epoch."""
     set_seed(SEED)
     model = PhysioGAT(hidden=64, dropout=0.4).to(device)
     optimizer = torch.optim.Adam(model.parameters(), lr=0.00022868030122031387, weight_decay=1e-3)
@@ -180,6 +188,7 @@ def train_one(threshold: float, edge_index, loaders, pos_weight, dev_labels, dev
 
 
 def main() -> None:
+    """Compute correlations, try each correlation threshold, keep the best graph on dev, and score it."""
     meta = prepare()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"device {device}", flush=True)

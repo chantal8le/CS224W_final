@@ -150,6 +150,7 @@ def _reference_utility(labels, predictions) -> float:
 
 
 def self_check() -> None:
+    """Check the utility code against the official example and the official reference loop."""
     labels = np.array([0, 0, 0, 0, 1, 1])
     predictions = np.array([0, 0, 1, 1, 1, 1])
     got = prediction_utility(labels, predictions)

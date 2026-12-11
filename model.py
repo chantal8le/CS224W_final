@@ -15,6 +15,7 @@ import torch.nn.functional as F
 
 
 class CausalConv1d(nn.Module):
+    """1D convolution padded on the left so each hour only sees the current and past hours."""
     def __init__(self, in_channels: int, out_channels: int, kernel_size: int, dilation: int = 1):
         super().__init__()
         self.pad = (kernel_size - 1) * dilation
@@ -42,6 +43,7 @@ class SWInSiLU(nn.Module):
 
 
 class SimpleCausalCNN(nn.Module):
+    """Stack of causal 1D convolutions over time (CS230 baseline, not a GNN)."""
     def __init__(
         self,
         in_channels: int,
@@ -132,6 +134,7 @@ class FeatureTimeCNN(nn.Module):
 
 
 class CausalAttentionBlock(nn.Module):
+    """Transformer block with causal self-attention over hours (CS230 baseline)."""
     def __init__(self, hidden: int, heads: int, dropout: float, ffn_ratio: int = 2):
         super().__init__()
         self.attention = nn.MultiheadAttention(hidden, heads, dropout=dropout, batch_first=True)
@@ -155,6 +158,7 @@ class CausalAttentionBlock(nn.Module):
 
 
 class LocalCausalBlock(nn.Module):
+    """Transformer block that attends only to a recent window of past hours (CS230 baseline)."""
     def __init__(self, hidden: int, heads: int, dropout: float):
         super().__init__()
         self.attention = nn.MultiheadAttention(hidden, heads, dropout=dropout, batch_first=True)
@@ -202,6 +206,7 @@ class LocalCausalTransformer(nn.Module):
         self.dropout = nn.Dropout(dropout)
 
     def _positions(self, length: int, device: torch.device) -> torch.Tensor:
+        """Sinusoidal position encoding for each hour."""
         position = torch.arange(length, device=device, dtype=torch.float32)
         frequency = torch.exp(torch.arange(0, self.hidden, 2, device=device, dtype=torch.float32) * -(math.log(10000.0) / self.hidden))
         angles = position[:, None] * frequency[None, :]
@@ -211,6 +216,7 @@ class LocalCausalTransformer(nn.Module):
         return encoding
 
     def _mask(self, length: int, device: torch.device) -> torch.Tensor:
+        """Attention mask that blocks future hours and hours older than the window."""
         index = torch.arange(length, device=device)
         age = index[:, None] - index[None, :]
         return (age < 0) | (age >= self.window)

@@ -67,6 +67,7 @@ def edges_from_pairs(pairs: set[tuple[int, int]]) -> torch.Tensor:
 
 
 def build_graphs() -> dict[str, torch.Tensor]:
+    """Build all five graphs: self-loops only, clinical, correlation, hybrid (union), fully connected."""
     corr, _support = correlation_matrix()
     correlation = edges_for(corr, 0.15)
     n_corr = len(undirected_pairs(correlation))
@@ -85,12 +86,14 @@ def build_graphs() -> dict[str, torch.Tensor]:
 
 
 def load_results() -> dict:
+    """Load saved results so finished runs can be skipped."""
     if METRICS.exists():
         return json.loads(METRICS.read_text(encoding="utf-8"))
     return {}
 
 
 def save(payload: dict) -> None:
+    """Write results atomically (temporary file, then rename) so a crash never leaves a half-written file."""
     RUN.mkdir(parents=True, exist_ok=True)
     tmp = METRICS.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, indent=2), encoding="utf-8")
@@ -124,7 +127,9 @@ def summarize(payload: dict) -> dict:
 
 
 def print_summary(summary: dict) -> None:
+    """Print the mean ± std table produced by summarize()."""
     def fmt(cell):
+        """Format one summary cell as 'mean±std'."""
         if cell["mean"] is None:
             return "   n/a      "
         std = f"{cell['std']:.3f}" if cell["std"] is not None else "  -  "
@@ -142,6 +147,7 @@ def print_summary(summary: dict) -> None:
 
 
 def main() -> None:
+    """Run every (seed, regime, graph) combination not already saved, or just print the summary."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--seeds", type=int, nargs="+", default=DEFAULT_SEEDS)
     parser.add_argument("--graphs", nargs="+", choices=GRAPH_NAMES, default=GRAPH_NAMES)

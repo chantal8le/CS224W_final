@@ -54,6 +54,7 @@ class LengthBatchSampler(Sampler[list[int]]):
 
 
 def sample_config(rng: np.random.Generator, thresholds: list[float]) -> dict:
+    """Draw one random GAT configuration (width, heads, layers, activation, dropout, learning rate, ...)."""
     hidden = 64
     heads = 4
     for _ in range(30):
@@ -84,6 +85,7 @@ def sample_config(rng: np.random.Generator, thresholds: list[float]) -> dict:
 
 
 def activation_module(config: dict) -> nn.Module:
+    """Activation layer named in a config."""
     name = config["activation"]
     if name == "elu":
         return nn.ELU()
@@ -101,6 +103,7 @@ def activation_module(config: dict) -> nn.Module:
 
 
 def build_model(config: dict) -> PhysioGAT:
+    """Build a PhysioGAT from a config dictionary."""
     return PhysioGAT(
         hidden=config["hidden"],
         heads=config["heads"],
@@ -113,6 +116,7 @@ def build_model(config: dict) -> PhysioGAT:
 
 
 def augment(features: torch.Tensor, noise_std: float) -> torch.Tensor:
+    """Add Gaussian noise to measured values only (training-time augmentation)."""
     if noise_std == 0:
         return features
     observed = features[:, N_PHYSIO : 2 * N_PHYSIO]
@@ -123,6 +127,7 @@ def augment(features: torch.Tensor, noise_std: float) -> torch.Tensor:
 
 
 def train_epoch(model, loader, optimizer, pos_weight, edge_index, noise_std, device) -> float:
+    """One training epoch with masked BCE over real hours; returns mean loss per hour."""
     model.train()
     total = 0.0
     hours = 0
@@ -165,6 +170,7 @@ def predict_ordered(model, dataset: StayDataset, batch_size: int, edge_index, de
 
 
 def run_trial(trial: int, config: dict, train_set, dev_set, dev_labels, edge_index, pos_weight_value: float, device, max_epochs: int) -> dict:
+    """Train one configuration and return its best dev utility, epoch and threshold."""
     set_seed(SEED + trial)
     generator = torch.Generator()
     generator.manual_seed(SEED + trial)
@@ -231,6 +237,7 @@ def run_trial(trial: int, config: dict, train_set, dev_set, dev_labels, edge_ind
 
 
 def score_split(model, dataset, split: str, threshold: float, edge_index, device):
+    """Score a split overall and per hospital at a fixed alarm threshold."""
     labels = load_label_sequences(split)
     probabilities = predict_ordered(model, dataset, 128, edge_index, device)
     overall = operating_metrics(labels, probabilities, threshold)
@@ -240,6 +247,7 @@ def score_split(model, dataset, split: str, threshold: float, edge_index, device
 
 
 def main() -> None:
+    """Random search over GAT configurations within a time budget, then score the best on test."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--smoke", action="store_true", help="Train one epoch of one trial and stop.")
     args = parser.parse_args()

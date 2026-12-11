@@ -36,6 +36,7 @@ N_FEATURES = N_PHYSIO * 3 + 7
 
 
 def read_stay(path: Path) -> np.ndarray:
+    """Read one PhysioNet .psv stay file into a float array (hours x columns)."""
     lines = path.read_bytes().splitlines()
     if lines[0].decode("utf-8").strip().split("|") != HEADER:
         raise ValueError(f"unexpected header in {path}")
@@ -46,16 +47,19 @@ def read_stay(path: Path) -> np.ndarray:
 
 
 def manifest_rows(split: str) -> list[dict]:
+    """Rows of data/manifests/<split>.csv written by make_split.py."""
     path = DATA / "manifests" / f"{split}.csv"
     with path.open(newline="", encoding="utf-8") as handle:
         return list(csv.DictReader(handle))
 
 
 def stay_path(split: str, row: dict) -> Path:
+    """Path of a stay's .psv file inside data/<split>/."""
     return DATA / split / row["filename"]
 
 
 def _unit_one_hot(unit1: float, unit2: float) -> tuple[float, float, float]:
+    """One-hot ICU unit: MICU, SICU, or unknown."""
     if unit1 == 1.0:
         return 1.0, 0.0, 0.0
     if unit2 == 1.0:
@@ -93,6 +97,7 @@ def transform_stay(raw: np.ndarray, stats: dict) -> tuple[np.ndarray, np.ndarray
 
 
 def _fit_stats(rows: list[dict]) -> dict:
+    """Fit normalization mean/std, imputation medians and the class weight on training stays only."""
     chunks = [[] for _ in range(N_PHYSIO)]
     ages = []
     hosps = []
@@ -142,6 +147,7 @@ def _fit_stats(rows: list[dict]) -> dict:
 
 
 def _write_split(split: str, rows: list[dict], stats: dict) -> None:
+    """Build node and context features for every hour of a split and write them as memory-mapped arrays."""
     n_hours = sum(int(row["n_hours"]) for row in rows)
     features = np.lib.format.open_memmap(
         PROCESSED / f"{split}_features.npy", mode="w+", dtype=np.float32, shape=(n_hours, N_FEATURES)
@@ -183,6 +189,7 @@ def _write_split(split: str, rows: list[dict], stats: dict) -> None:
 
 
 def prepare(force: bool = False) -> dict:
+    """Build and cache the processed features once (data/processed/); later calls just load the metadata."""
     marker = PROCESSED / "READY"
     if marker.exists() and not force:
         meta = json.loads(marker.read_text(encoding="utf-8"))
@@ -222,6 +229,7 @@ def prepare(force: bool = False) -> dict:
 
 
 class StayDataset(Dataset):
+    """One item per ICU stay: (features x hours, hourly labels), read from the cached arrays."""
     def __init__(self, split: str):
         self.features = np.load(PROCESSED / f"{split}_features.npy", mmap_mode="r")
         self.labels = np.load(PROCESSED / f"{split}_labels.npy", mmap_mode="r")
@@ -239,6 +247,7 @@ class StayDataset(Dataset):
 
 
 def collate(batch):
+    """Pad stays in a batch to the longest one and return features, labels and a mask of real hours."""
     xs, ys = zip(*batch)
     lengths = [int(y.shape[0]) for y in ys]
     max_len = max(lengths)
@@ -254,6 +263,7 @@ def collate(batch):
 
 
 def load_label_sequences(split: str) -> list[np.ndarray]:
+    """Hourly SepsisLabel sequence of every stay in a split."""
     labels = np.load(PROCESSED / f"{split}_labels.npy", mmap_mode="r")
     offsets = np.load(PROCESSED / f"{split}_offsets.npy")
     return [np.array(labels[int(a) : int(b)], dtype=np.int32) for a, b in zip(offsets[:-1], offsets[1:])]

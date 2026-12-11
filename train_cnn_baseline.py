@@ -28,12 +28,14 @@ RUN = Path(__file__).resolve().parent / "runs" / "cnn_baseline"
 
 
 def set_seed(seed: int) -> None:
+    """Seed NumPy and PyTorch (CPU and GPU)."""
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
 
 
 def operating_metrics(label_seqs, probability_seqs, threshold: float) -> dict:
+    """Utility, AUROC, AUPRC, hourly sensitivity and false alarms at a fixed alarm threshold."""
     y_parts = []
     p_parts = []
     tp = 0
@@ -67,6 +69,7 @@ def operating_metrics(label_seqs, probability_seqs, threshold: float) -> dict:
 
 @torch.no_grad()
 def predict(model, loader, device) -> list[np.ndarray]:
+    """Sepsis probability for every real hour of every stay (sequence models without a graph)."""
     model.eval()
     sequences = []
     for features, _labels, mask in loader:
@@ -80,6 +83,7 @@ def predict(model, loader, device) -> list[np.ndarray]:
 
 
 def train_epoch(model, loader, optimizer, pos_weight, device) -> float:
+    """One training epoch with masked BCE over real hours."""
     model.train()
     total = 0.0
     hours = 0
@@ -100,6 +104,7 @@ def train_epoch(model, loader, optimizer, pos_weight, device) -> float:
 
 
 def main() -> None:
+    """Train the causal CNN baseline and score it (CS230 baseline)."""
     set_seed(SEED)
     self_check()
     meta = prepare()
