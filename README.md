@@ -104,8 +104,6 @@ Uses the seed-230 pooled clinical GAT (`runs/graph_compare/all_hospitals_clinica
 - Trend features (`trend_graphs.py`, `runs/graph_trend/`, 3 seeds, pooled): adding 6 h and 24 h changes and 24 h mean, min, and max to each node did not help (test utility self 0.286, clinical 0.301, hybrid 0.289).
 - Masked-value reconstruction (`train_gat_reconstruct.py`, `runs/gat_reconstruct/`): adding a loss for predicting hidden values gave test utility 0.298 vs 0.300 without it.
 
-For reference, window-feature XGBoost from the team's CS230 project reaches 0.397 test utility on the same split. It sees a window of past hours, while these GNNs see one hour at a time, so it is a reference point rather than a controlled comparison.
-
 ## Reproduce
 
 Requires Python 3.10+, PyTorch, NumPy, scikit-learn, numba, and matplotlib and Pillow (for the figures). A GPU is optional; a free Colab T4 runs one training run in about 2 to 3 minutes, a laptop CPU in about 17 to 35.

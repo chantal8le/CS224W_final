@@ -104,7 +104,7 @@ def train_epoch(model, loader, optimizer, pos_weight, device) -> float:
 
 
 def main() -> None:
-    """Train the causal CNN baseline and score it (CS230 baseline)."""
+    """Train the causal CNN baseline and score it (non-graph baseline)."""
     set_seed(SEED)
     self_check()
     meta = prepare()

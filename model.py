@@ -43,7 +43,7 @@ class SWInSiLU(nn.Module):
 
 
 class SimpleCausalCNN(nn.Module):
-    """Stack of causal 1D convolutions over time (CS230 baseline, not a GNN)."""
+    """Stack of causal 1D convolutions over time (non-graph baseline, not a GNN)."""
     def __init__(
         self,
         in_channels: int,
@@ -134,7 +134,7 @@ class FeatureTimeCNN(nn.Module):
 
 
 class CausalAttentionBlock(nn.Module):
-    """Transformer block with causal self-attention over hours (CS230 baseline)."""
+    """Transformer block with causal self-attention over hours (non-graph baseline)."""
     def __init__(self, hidden: int, heads: int, dropout: float, ffn_ratio: int = 2):
         super().__init__()
         self.attention = nn.MultiheadAttention(hidden, heads, dropout=dropout, batch_first=True)
@@ -158,7 +158,7 @@ class CausalAttentionBlock(nn.Module):
 
 
 class LocalCausalBlock(nn.Module):
-    """Transformer block that attends only to a recent window of past hours (CS230 baseline)."""
+    """Transformer block that attends only to a recent window of past hours (non-graph baseline)."""
     def __init__(self, hidden: int, heads: int, dropout: float):
         super().__init__()
         self.attention = nn.MultiheadAttention(hidden, heads, dropout=dropout, batch_first=True)

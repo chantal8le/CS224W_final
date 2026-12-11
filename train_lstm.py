@@ -164,7 +164,7 @@ def regularized_cnn_test(device) -> dict | None:
 
 
 def main() -> None:
-    """Train the causal LSTM and score it (CS230 baseline)."""
+    """Train the causal LSTM and score it (non-graph baseline)."""
     meta = prepare()
     set_seed(SEED)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
